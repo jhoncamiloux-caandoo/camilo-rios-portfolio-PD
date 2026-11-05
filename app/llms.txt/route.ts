@@ -26,7 +26,7 @@ export function GET() {
     ...CASES.map(([t, h, d]) => `- [${t}](${SITE}${h}): ${d}`),
     "",
     "## Blog",
-    ...sorted.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}) (${CATEGORIES[p.category]}, ${p.date}): ${p.description}`),
+    ...sorted.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}) (${CATEGORIES[p.category]}, ${p.date}): ${p.summary?.join(" ") ?? p.description}`),
     "",
   ].join("\n");
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });

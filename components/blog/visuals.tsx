@@ -64,14 +64,14 @@ function UxKpiMap() {
   );
 }
 
-/* Formulário longo → curto, conversão sobe 17% (exemplo do artigo) */
+/* Formulário longo → curto, menos atrito até a conversão (exemplo ilustrativo) */
 function CheckoutFields() {
   const { view, t: ta, reduce } = useAnim();
   const t = useT();
   const fields = [0, 1, 2, 3, 4, 5, 6, 7];
   const keep = [0, 3, 6];
   return (
-    <svg viewBox="0 0 600 300" className="h-auto w-full" role="img" aria-label={t("Formulário de checkout com 8 campos reduzido para 3, e barra de conversão subindo 17% no exemplo")}>
+    <svg viewBox="0 0 600 300" className="h-auto w-full" role="img" aria-label={t("Formulário de checkout com 8 campos reduzido para 3, e barra de conversão subindo, em exemplo ilustrativo")}>
       <Label x={40} y={34}>{t("CHECKOUT")}</Label>
       <rect x={30} y={44} width={250} height={232} rx={14} fill="rgba(255,255,255,0.04)" stroke={MUTED} />
       {fields.map((f) => {
@@ -101,7 +101,7 @@ function CheckoutFields() {
       <rect x={330} y={200} width={240} height={18} rx={9} fill={MUTED} />
       <motion.rect x={330} y={200} height={18} rx={9} fill={P} initial={{ width: reduce ? 140 : 120 }} whileInView={{ width: 140 }} viewport={view} transition={ta(0.9, 1)} />
       <motion.g initial={{ opacity: reduce ? 1 : 0 }} whileInView={{ opacity: 1 }} viewport={view} transition={ta(1.6, 0.4)}>
-        <Label x={570} y={256} anchor="end" color={P2} size={22}>+17%</Label>
+        <Label x={570} y={256} anchor="end" color={P2} size={22}>↑</Label>
       </motion.g>
     </svg>
   );
@@ -125,7 +125,7 @@ function RetentionCurve() {
         <Label x={575} y={232} anchor="end" size={10}>{t("antes")}</Label>
         <Label x={575} y={170} anchor="end" color={P2} size={10}>{t("novo onboarding")}</Label>
         <line x1={480} x2={480} y1={182} y2={230} stroke={P2} strokeWidth={1.5} />
-        <Label x={470} y={212} anchor="end" color={TXT} size={14}>+20%</Label>
+        <Label x={470} y={212} anchor="end" color={TXT} size={14}>↑</Label>
       </motion.g>
     </svg>
   );
@@ -191,6 +191,7 @@ function BeforeAfter() {
 
 import { GENERIC, type VisualData } from "./visuals-kit";
 import { PROMPT_VISUALS } from "./prompt-visuals";
+import { PURPOSE_VISUALS } from "./purpose-visuals";
 import { METRIC_VISUALS } from "./metric-visuals";
 import { LOTTIE_VISUALS } from "./lottie-demo";
 export type { VisualData };
@@ -202,6 +203,7 @@ const VISUALS: Record<string, React.FC> = {
   "referral-loop": ReferralLoop,
   "before-after": BeforeAfter,
   ...PROMPT_VISUALS,
+  ...PURPOSE_VISUALS,
   ...METRIC_VISUALS,
   ...LOTTIE_VISUALS,
 };

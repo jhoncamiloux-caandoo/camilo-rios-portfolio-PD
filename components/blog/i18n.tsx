@@ -7,7 +7,7 @@ import { useLocale } from "@/lib/i18n/locale-context";
 import type { Locale } from "@/lib/i18n/types";
 import type { Block, Category } from "@/lib/blog/posts";
 
-export type PostI18n = { slug: string; title: string; description: string; updateNote?: string; related: { title: string; body: string }; blocks: Block[] };
+export type PostI18n = { slug: string; title: string; description: string; updateNote?: string; summary?: string[]; related: { title: string; body: string }; blocks: Block[] };
 type Index = Record<string, { title: string; description: string }>;
 
 const cache = new Map<string, Promise<unknown>>();
@@ -83,4 +83,23 @@ const fill = (s: string, v?: Vars) => (v ? s.replace(/\{(\w+)\}/g, (m, k) => (k 
 export function useT() {
   const dict = useJson<Record<string, string>>((l) => `/blog-i18n/${l}/ui.json`);
   return (pt: string, v?: Vars) => fill(dict?.[pt] ?? pt, v);
+}
+
+/* "Em resumo": as respostas curtas do artigo, no topo (também vão para o JSON-LD como abstract). */
+export function ArticleSummary({ pt }: { pt: string[] }) {
+  const t = useArticleI18n();
+  const list = t?.summary?.length === pt.length ? t.summary : pt;
+  return (
+    <section aria-label="Em resumo" className="mt-8 rounded-2xl border border-ink/[0.08] bg-canvas p-5 md:p-6">
+      <p className="font-mono text-xs uppercase tracking-[0.18em] text-link"><L pt="Em resumo" en="In short" es="En resumen" /></p>
+      <ul className="mt-3 space-y-2.5">
+        {list.map((s) => (
+          <li key={s} className="flex gap-3 text-[15px] leading-relaxed text-ink/80">
+            <span aria-hidden="true" className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#622FFD]" />
+            <span>{s}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }

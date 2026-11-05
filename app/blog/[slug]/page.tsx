@@ -7,7 +7,7 @@ import { CaseFooter } from "@/components/case-lp/case-footer";
 import { CoverArt } from "@/components/blog/visuals-kit";
 import { SeriesBar, SeriesEnd, Widen } from "@/components/blog/series";
 import { ArticleBlocks, ArticleTitle, type LinkInfo } from "@/components/blog/article-body";
-import { ArticleField, ArticleI18nProvider, CategoryLabel, L, PostDate } from "@/components/blog/i18n";
+import { ArticleField, ArticleI18nProvider, ArticleSummary, CategoryLabel, L, PostDate } from "@/components/blog/i18n";
 import { coverSmall, postBySlug, seriesOf } from "@/lib/blog/series";
 import { CATEGORIES, getPost, posts } from "@/lib/blog/posts";
 
@@ -21,9 +21,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = getPost(slug);
   if (!p) return {};
+  // O layout acrescenta " | Jhon Camilo Rios"; títulos longos vão sem o sufixo para não serem cortados.
+  const seo = p.seoTitle ?? p.title;
   return {
-    title: p.title,
-    description: p.description,
+    title: seo.length > 41 ? { absolute: seo } : seo,
+    description: p.seoDescription ?? p.description,
     keywords: p.tags,
     alternates: { canonical: `/blog/${p.slug}` },
     openGraph: { title: p.title, description: p.description, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date, authors: ["Jhon Camilo Rios"], tags: p.tags, locale: "pt_BR", ...(p.cover ? { images: [{ url: p.cover }] } : {}) },
@@ -42,6 +44,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       "@type": "BlogPosting",
       headline: p.title,
       description: p.description,
+      ...(p.summary ? { abstract: p.summary.join(" ") } : {}),
       datePublished: p.date,
       dateModified: p.updated ?? p.date,
       articleSection: CATEGORIES[p.category],
@@ -101,7 +104,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <div className="mt-10"><CoverArt icons={p.coverArt.icons} label={CATEGORIES[p.category]} size="hero" /></div>
           ) : p.cover ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={p.cover} srcSet={`${p.cover.replace(/\.webp$/, "-800.webp")} 800w, ${p.cover} 1600w`} sizes="(min-width: 768px) 720px, 100vw" width={1600} height={800} fetchPriority="high" decoding="async" alt="" className="mt-10 aspect-[2/1] w-full rounded-3xl object-cover" />
+            <img src={p.cover} srcSet={`${p.cover.replace(/\.webp$/, "-800.webp")} 800w, ${p.cover} 1600w`} sizes="(min-width: 768px) 720px, 100vw" width={1600} height={800} fetchPriority="high" decoding="async" alt={p.title} className="mt-10 aspect-[2/1] w-full rounded-3xl object-cover" />
           ) : null}
 
           <SeriesBar slug={p.slug} />
@@ -109,6 +112,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {p.updateNote && (
             <p className="mt-8 rounded-2xl border border-[#622FFD]/20 bg-[#622FFD]/[0.05] px-5 py-4 text-sm leading-relaxed text-ink/80"><ArticleField field="updateNote" pt={p.updateNote} /></p>
           )}
+
+          {p.summary && <ArticleSummary pt={p.summary} />}
 
           <ArticleBlocks blocks={p.blocks} links={links} />
 
