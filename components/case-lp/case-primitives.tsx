@@ -122,7 +122,11 @@ export function useCountUp(
     enabled?: boolean;
   } = {}
 ) {
-  const [value, setValue] = useState(0);
+  // Valor final no HTML do servidor; no navegador volta a 0 até a animação começar.
+  const [value, setValue] = useState(target);
+  useEffect(() => {
+    setValue(0);
+  }, []);
 
   useEffect(() => {
     if (!enabled) return;

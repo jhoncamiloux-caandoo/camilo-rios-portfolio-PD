@@ -22,7 +22,12 @@ const metricsBase: Omit<Metric, "label">[] = [
 function Counter({ metric }: { metric: Metric }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
-  const [display, setDisplay] = useState(0);
+  // O HTML do servidor já traz o valor final (buscadores e IA leem o número certo); no navegador volta a 0 e conta.
+  const [display, setDisplay] = useState(metric.value);
+  useEffect(() => {
+    if (!inView) setDisplay(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     if (!inView) return;
