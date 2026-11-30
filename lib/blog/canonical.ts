@@ -68,6 +68,11 @@ export const ON_PRIMARY = new Set<string>([
   "transformar-dados-em-decisao",
   "ux-e-growth-nao-deveriam-trabalhar-separados",
   "whiteboard-challenge-ux-product-design",
+  "design-system-preparado-para-ia",
+  "ia-resume-entrevistas-entender-usuarios",
+  "processo-de-design-nao-e-receita",
+  "product-designer-precisa-entender-codigo",
+  "time-adotou-ia-mudou-forma-de-construir-produto",
 ]);
 
 export const isOnPrimary = (slug: string) => ON_PRIMARY.has(slug);
