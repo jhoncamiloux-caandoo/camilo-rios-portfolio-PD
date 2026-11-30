@@ -361,6 +361,11 @@ export const mediumPosts: Post[] = [
     "text": "Imagina estar em uma sala com todos os olhos voltados para você, como se cada traço no quadro definisse seu futuro profissional. Essa pressão é natural, ninguém espera que você tenha a solução perfeita logo de cara. O foco está no seu raciocínio e na sua habilidade de lidar com o inesperado. Assim como em um brainstorming com amigos, onde cada ideia é bem-vinda, o importante é demonstrar como você chega a uma solução, mesmo que ela precise de ajustes no decorrer do processo. Erros e correções são parte do aprendizado e podem, inclusive, contar pontos a seu favor."
    },
    {
+    "type": "visual",
+    "id": "process-over-answer",
+    "caption": "No whiteboard, quase tudo que é avaliado acontece antes da tela final: perguntas, escolhas e correções de rota."
+   },
+   {
     "type": "h2",
     "text": "Exemplos do cotidiano: transformando desafios em oportunidades"
    },
@@ -471,13 +476,13 @@ export const mediumPosts: Post[] = [
     "text": "E você, já enfrentou um whiteboard challenge? Como foi a experiência e quais dicas você tem para compartilhar? Deixe seu comentário e vamos continuar essa conversa, afinal, cada desafio é uma chance de evoluir no mundo do ux/product design!"
    }
   ],
-  "updated": "2026-10-01",
+  "updated": "2026-11-05",
   "lab": true
  },
  {
   "slug": "design-alem-do-design-produto-growth-negocio",
   "title": "Design além do design: conectando produto, growth e negócio",
-  "description": "Design não é só estética: como conectar design, produto e growth, com exemplos de Airbnb, Dropbox e Duolingo e o impacto direto em KPIs.",
+  "description": "Design não é só estética: como conectar design, produto e growth, com exemplos de Airbnb, Dropbox e Duolingo e o que muda quando a IA acelera os testes.",
   "date": "2025-03-12",
   "category": "growth",
   "tags": [
@@ -487,7 +492,7 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/design-alem-do-design-produto-growth-negocio.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/design-al%C3%A9m-do-design-conectando-produto-growth-e-neg%C3%B3cio-8b4f9b25fc2c",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "related": {
    "href": "/cases/whatsapp-next",
    "title": "WhatsApp Next",
@@ -500,11 +505,11 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Quando falamos em design, muita gente ainda pensa em algo meramente visual, focado em criar interfaces bonitas e bem organizadas. Mas no mundo dos produtos digitais, o design vai muito além disso. Ele está no centro da estratégia de produto, impulsiona o crescimento e impacta diretamente os resultados do negócio."
+    "text": "Quando falamos em design, muita gente ainda pensa em algo visual, focado em interfaces bonitas e organizadas. Em produto digital, o design vai muito além disso. Ele está no centro da estratégia de produto, ajuda a puxar o crescimento e mexe direto nos resultados do negócio."
    },
    {
     "type": "p",
-    "text": "Se você é UX/UI Designer, Product Designer ou trabalha com produtos digitais, precisa entender como conectar design, produto e growth. Isso significa ir além dos pixels e mergulhar fundo em métricas, comportamento do usuário e otimização para conversão. Vamos nessa?"
+    "text": "Se você é UX/UI Designer, Product Designer ou trabalha com produto digital, precisa saber conectar design, produto e growth. Isso significa ir além dos pixels e entender métricas, comportamento do usuário e otimização de conversão. Bora?"
    },
    {
     "type": "h2",
@@ -512,7 +517,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "O design é a interface entre o usuário e o produto. Mas se essa interface não for pensada estrategicamente, não adianta ser bonita. Ela precisa ser eficiente, reduzir fricção e facilitar a experiência do usuário."
+    "text": "O design é a ponte entre a pessoa e o produto. Se essa ponte não for pensada com estratégia, não adianta ser bonita. Ela precisa ser eficiente, reduzir atrito e deixar o caminho óbvio."
    },
    {
     "type": "scene",
@@ -554,7 +559,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Pense no Spotify: a interface intuitiva e fluida não é apenas uma questão de estética, mas uma ferramenta para aumentar o tempo de uso, incentivar descobertas e, claro, converter mais assinantes Premium."
+    "text": "Pense em um app de streaming de música. A interface não está ali só para ficar bonita: ela existe para a pessoa achar rápido o que quer ouvir, descobrir coisas novas e ter motivo para voltar. Em um produto por assinatura, cada uma dessas coisas pesa na decisão de continuar pagando."
    },
    {
     "type": "p",
@@ -563,14 +568,14 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Como tornamos a experiência mais fluida e engajante?",
-     "Onde os usuários abandonam o fluxo e como podemos reduzir isso?",
-     "Como podemos testar soluções para aumentar conversão e retenção?"
+     "Como deixamos a experiência mais fluida e engajante?",
+     "Onde os usuários abandonam o fluxo e como reduzimos isso?",
+     "Como testamos soluções para aumentar conversão e retenção?"
     ]
    },
    {
     "type": "p",
-    "text": "Aqui entra a necessidade de se aprofundar em pesquisas, testes A/B e análises de métricas para criar interfaces que impactam diretamente o crescimento do produto."
+    "text": "Por isso o designer precisa se aproximar de pesquisa, testes A/B e análise de métricas. É assim que a interface deixa de ser opinião e passa a mover o crescimento do produto."
    },
    {
     "type": "h2",
@@ -578,7 +583,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Growth Design é a interseção entre UX e marketing orientado a dados. Ele se baseia em testes e otimização contínua para escalar o crescimento de um produto."
+    "text": "Growth design é o encontro entre UX e experimentação orientada a dados. A ideia é testar e otimizar continuamente as partes da jornada que fazem o produto crescer: chegada, ativação, uso recorrente e indicação."
    },
    {
     "type": "visual",
@@ -587,38 +592,38 @@ export const mediumPosts: Post[] = [
      "items": [
       {
        "title": "Airbnb",
-       "body": "Fotos profissionais aumentaram a confiança e as reservas.",
+       "body": "Ofereceu fotos profissionais aos anfitriões para aumentar a confiança nos anúncios.",
        "icon": "image"
       },
       {
        "title": "Dropbox",
-       "body": "Indicação com espaço extra explodiu o crescimento.",
+       "body": "Programa de indicação que dava espaço extra a quem convidava e a quem entrava.",
        "icon": "users"
       },
       {
        "title": "Duolingo",
-       "body": "Gamificação e notificações aumentaram a retenção.",
+       "body": "Sequências diárias e lembretes que transformam estudo em hábito.",
        "icon": "sparkles"
       }
      ]
     },
-    "caption": "Três exemplos clássicos de Growth Design citados no artigo."
+    "caption": "Três exemplos conhecidos de growth design."
    },
    {
     "type": "scene",
     "id": "flip-cases",
     "data": {
-     "lead": "Alguns exemplos clássicos de Growth Design na prática:",
+     "lead": "Alguns exemplos conhecidos de growth design na prática:",
      "items": [
-      "Airbnb: percebeu que usuários não confiavam em acomodações com fotos ruins. Solução? Mandar fotógrafos profissionais para os anfitriões, aumentando reservas.",
-      "Dropbox: implementou um sistema de indicação em que usuários ganhavam espaço extra ao convidar amigos. Resultado? Explosão no crescimento.",
-      "Duolingo: usa gamificação e notificações personalizadas para aumentar retenção. Mais tempo no app, mais chances de conversão para o plano pago."
+      "Airbnb: no começo, os fundadores perceberam que anúncios com fotos ruins passavam pouca confiança. A resposta foi fotografar os imóveis com qualidade profissional, e isso virou um programa de fotografia para anfitriões.",
+      "Dropbox: criou um programa de indicação em que quem convidava um amigo e o amigo que entrava ganhavam espaço extra. A indicação virou um dos motores de crescimento do produto.",
+      "Duolingo: usa sequências diárias (streaks), metas e lembretes para manter o estudo como hábito. Mais retenção significa mais chances de a pessoa assinar o plano pago."
      ]
     }
    },
    {
     "type": "quote",
-    "text": "O design tem papel fundamental em todas essas estratégias. Pequenas mudanças na interface, nos fluxos ou na comunicação com o usuário podem gerar resultados gigantes para o produto."
+    "text": "O design tem papel central em todas essas estratégias. Mudanças na interface, nos fluxos ou na forma de falar com o usuário podem ter efeito grande no produto."
    },
    {
     "type": "h2",
@@ -630,15 +635,40 @@ export const mediumPosts: Post[] = [
     "data": {
      "lead": "O design afeta diretamente KPIs essenciais para o negócio, como:",
      "items": [
-      "Conversão (exemplo: melhorar o onboarding pode aumentar conversão em 20%)",
-      "Retenção (exemplo: reduzir fricções melhora o engajamento e evita churn)",
-      "Lifetime Value (LTV) (exemplo: experiências otimizadas fazem usuários ficarem mais tempo e gastarem mais)"
+      "Conversão (exemplo: um onboarding mais claro leva mais gente a chegar ao primeiro valor)",
+      "Retenção (exemplo: reduzir atritos melhora o engajamento e evita churn)",
+      "Lifetime Value (LTV) (exemplo: experiências melhores fazem usuários ficarem mais tempo e expandirem o uso)"
      ]
     }
    },
    {
     "type": "p",
-    "text": "Empresas como Netflix, Amazon e Nubank entendem que design não é só interface, mas uma ferramenta de estratégia. Por isso, investem pesado em pesquisas, testes e personalização para criar experiências que geram resultados reais para o negócio."
+    "text": "A Netflix é um bom exemplo público disso. O time de tecnologia da empresa já contou que testa e personaliza até as imagens de capa dos títulos, porque a arte certa influencia o que a pessoa decide assistir. É design tratado como alavanca de negócio, medido com experimentos."
+   },
+   {
+    "type": "h2",
+    "text": "O que mudou com a IA no growth design"
+   },
+   {
+    "type": "p",
+    "text": "Quando escrevi este texto pela primeira vez, montar um teste A/B dava trabalho: desenhar a variação, esperar o desenvolvimento, publicar. Hoje, agentes de IA geram telas, textos e até o código de uma variação a partir do contexto do produto. Dá para ter várias versões de um onboarding no mesmo dia."
+   },
+   {
+    "type": "p",
+    "text": "Parece que isso resolve tudo. Não resolve. Quando gerar variação fica barato, o gargalo muda de lugar:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "A hipótese vale mais que a tela: testar dez variações sem uma pergunta clara só gera ruído. Comece pelo comportamento que você quer mudar.",
+     "O tráfego continua limitado: mais variações dividem o mesmo público e cada teste demora mais para dar resposta confiável. Escolha poucas, bem pensadas.",
+     "Medir direito ficou mais importante: com tanta coisa mudando ao mesmo tempo, sem métrica principal e métricas de proteção definidas antes, ninguém sabe o que funcionou.",
+     "Personalização tem limite ético: a IA permite adaptar a experiência a cada pessoa, mas growth que engana ou pressiona destrói confiança e vira churn lá na frente."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "O papel do designer aqui é ser o filtro: decidir o que merece ser testado, garantir coerência com o design system e ler o resultado com senso crítico."
    },
    {
     "type": "h2",
@@ -646,7 +676,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Se você quer se destacar no mercado, precisa ir além do design tradicional. Algumas ações que você pode tomar hoje:"
+    "text": "Se você quer se destacar, precisa ir além do design tradicional. Algumas ações para começar hoje:"
    },
    {
     "type": "visual",
@@ -677,10 +707,10 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Acompanhar e analisar métricas como conversão, retenção e churn.",
-     "Fazer testes A/B para validar soluções com base em dados.",
-     "Trabalhar mais próximo de times de Growth, Produto e Marketing.",
-     "Estudar estratégias de Growth Design e otimização de produto.",
+     "Acompanhar e analisar métricas como ativação, conversão, retenção e churn.",
+     "Fazer testes A/B para validar soluções com dados, definindo antes o que conta como sucesso.",
+     "Trabalhar mais perto dos times de Growth, Produto e Marketing.",
+     "Usar IA para explorar e prototipar mais rápido, sem terceirizar o critério.",
      "Aplicar um pensamento de impacto: “Essa decisão de design melhora quais KPIs?”"
     ]
    },
@@ -690,10 +720,22 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "E você, como tem integrado o design à estratégia do seu produto? Compartilhe suas ideias nos comentários! ↓"
+    "text": "E você, como tem integrado o design à estratégia do seu produto? Me conta! ↓"
    }
   ],
-  "lab": true
+  "lab": true,
+  "updateNote": "Revisado em novembro de 2026: exemplos conferidos, números sem fonte removidos e uma seção nova sobre growth design com IA.",
+  "summary": [
+   "Design de produto é parte da estratégia de crescimento: decisões de interface afetam ativação, conversão, retenção e receita.",
+   "Exemplos conhecidos mostram isso: o Airbnb ofereceu fotos profissionais aos anfitriões, o Dropbox deu espaço extra por indicação e o Duolingo usa sequências e lembretes para criar hábito.",
+   "Com a IA gerando variações e protótipos a partir de contexto, o gargalo saiu da produção e foi para a hipótese, a medição e o critério de decisão.",
+   "Para pensar como estrategista, o designer acompanha métricas, testa com rigor, trabalha junto de growth e produto e pergunta qual KPI cada decisão deve mover."
+  ],
+  "sources": [
+   "Netflix Technology Blog, Artwork Personalization at Netflix, 2017.",
+   "Ron Kohavi, Diane Tang e Ya Xu, Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing, 2020."
+  ],
+  "updated": "2026-11-05"
  },
  {
   "slug": "ia-na-user-interface-futuro-do-design",
@@ -1406,7 +1448,7 @@ export const mediumPosts: Post[] = [
  {
   "slug": "ia-na-gestao-de-produtos",
   "title": "O futuro da gestão de produtos: como a IA está transformando o jogo",
-  "description": "As tendências que a IA traz para a gestão de produtos digitais: automação, prototipagem rápida, personalização, análise preditiva e ferramentas para cada etapa.",
+  "description": "As tendências que a IA traz para a gestão de produtos: agentes, automação, design a partir de contexto, análise preditiva e ferramentas para cada etapa.",
   "date": "2025-02-23",
   "category": "ai",
   "tags": [
@@ -1416,33 +1458,33 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/ia-na-gestao-de-produtos.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/o-futuro-da-gest%C3%A3o-de-produtos-como-a-ia-est%C3%A1-transformando-o-jogo-905851ffbc4c",
-  "readMinutes": 3,
+  "readMinutes": 7,
   "related": {
    "href": "/cases/intelligence",
    "title": "Clint Intelligence",
    "body": "Na prática: agentes de IA que agem dentro do CRM e deixam a pessoa no controle."
   },
-  "updateNote": "Nota de atualização (2026): este texto foi escrito antes da nova geração de modelos e agentes. Hoje a IA já gera interfaces, código e fluxos inteiros a partir de contexto. O ponto central continua o mesmo: a IA acelera a produção, e a decisão sobre o que é bom para o usuário segue sendo do designer.",
+  "updateNote": "Revisado em novembro de 2026: atualizei o panorama de ferramentas para a era dos agentes, corrigi o v0 (gera interfaces, não roadmap) e o Galileo AI (hoje Stitch, do Google).",
   "blocks": [
    {
     "type": "p",
-    "text": "Imagine um mundo onde decisões estratégicas são tomadas em segundos, fluxos de trabalho se ajustam sozinhos e interfaces se personalizam em tempo real. Parece ficção científica? Pois essa revolução já está em curso, e a inteligência artificial (IA) é a grande protagonista."
+    "text": "Imagine um mundo em que decisões são tomadas em minutos, fluxos de trabalho se ajustam sozinhos e uma interface sai de uma descrição em texto. Quando escrevi a primeira versão deste artigo, isso parecia promessa. Hoje, em novembro de 2026, boa parte já é rotina em times de produto."
    },
    {
     "type": "p",
-    "text": "Em 2025, a IA está integrada a cada etapa do ciclo de vida do produto, desde a ideia inicial até a entrega e otimização contínua. Mas essa evolução vai muito além da automação: exige que product managers, designers e equipes de tecnologia saibam utilizar essas ferramentas estrategicamente."
+    "text": "A IA está em cada etapa do ciclo de vida do produto, da ideia à otimização. E a grande mudança dos últimos anos foi a chegada dos agentes: em vez de só sugerir, eles executam tarefas de várias etapas, leem o contexto do projeto e entregam código, telas ou análises. Isso exige que product managers, designers e devs saibam usar essas ferramentas com critério."
    },
    {
     "type": "p",
-    "text": "Vamos explorar as principais tendências que estão moldando o futuro da gestão de produtos digitais."
+    "text": "Vamos às tendências que estão moldando a gestão de produtos digitais. Um aviso: ferramenta muda rápido. Cito só as que conheço e que existem hoje; olhe mais para a função de cada uma do que para o nome."
    },
    {
     "type": "h2",
-    "text": "1. Automação Inteligente: O Fim das Tarefas Repetitivas"
+    "text": "1. Automação inteligente: o fim das tarefas repetitivas"
    },
    {
     "type": "p",
-    "text": "Tarefas operacionais como atualização de planilhas, gestão de backlog e sincronização de dados podem consumir um tempo precioso. A IA já permite que esses processos sejam automatizados, permitindo que as equipes foquem em estratégia e inovação."
+    "text": "Atualizar planilha, organizar backlog e sincronizar dados entre sistemas consome um tempo precioso. Hoje dá para automatizar boa parte disso, inclusive com etapas em que um modelo de IA lê, classifica ou resume antes de passar adiante."
    },
    {
     "type": "visual",
@@ -1476,48 +1518,49 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "n8n: Cria fluxos de trabalho automatizados sem precisar de código, conectando sistemas e eliminando retrabalho.",
-     "VZero: Facilita a gestão de entregas e dependências, garantindo um roadmap mais fluido."
+     "n8n: monta fluxos automatizados conectando sistemas, com nós de IA para classificar, resumir ou decidir o próximo passo.",
+     "MCP (Model Context Protocol): padrão aberto lançado pela Anthropic em 2024 que deixa assistentes como o Claude acessarem ferramentas e dados do time (Figma, Jira, repositório) sem integração sob medida."
     ]
    },
    {
     "type": "h2",
-    "text": "2. Design e Prototipagem em Velocidade Máxima"
+    "text": "2. Design e prototipagem a partir de contexto"
    },
    {
     "type": "p",
-    "text": "A IA está acelerando o design de interfaces e a criação de protótipos, ajudando designers a testar ideias mais rapidamente e iterar de forma inteligente."
+    "text": "Aqui foi onde mais mudou. Antes, a IA sugeria layout e gerava texto de exemplo. Agora ela gera telas inteiras, e muitas vezes o código delas, a partir de um briefing, de um print ou do seu design system. O protótipo deixou de ser o gargalo; o gargalo virou saber o que pedir e julgar o que voltou."
    },
    {
     "type": "ul",
     "items": [
-     "Relume AI: Gera wireframes e componentes baseados em briefings de design.",
-     "Galileo AI: Cria interfaces automaticamente a partir de descrições em texto.",
-     "Figma com AI Plugins: Sugere layouts, ajusta espaçamentos e gera textos placeholder de forma natural."
+     "Figma Make: gera protótipos funcionais a partir de prompt dentro do Figma, partindo dos seus próprios frames.",
+     "v0 (Vercel): gera interfaces e código React a partir de texto ou imagem. Na versão anterior deste texto eu o tratei como ferramenta de roadmap, o que estava errado.",
+     "Stitch (Google): nasceu do Galileo AI, comprado pelo Google em 2025. Gera interfaces a partir de descrições e exporta para o Figma ou para código.",
+     "Relume: gera sitemap e wireframes de sites a partir de um briefing."
     ]
    },
    {
     "type": "h2",
-    "text": "3. Personalização em Escala: Cada Usuário, uma Experiência Única"
+    "text": "3. Personalização em escala: cada usuário, uma experiência"
    },
    {
     "type": "p",
-    "text": "A personalização deixou de ser um diferencial e passou a ser uma necessidade. A IA permite ajustar interfaces e conteúdo em tempo real, tornando cada experiência mais relevante para o usuário."
+    "text": "Personalização deixou de ser diferencial e virou expectativa. Com modelos de linguagem dentro do produto, a interface pode mudar conteúdo, ordem e até o próximo passo sugerido conforme o que a pessoa já fez. O cuidado de design é o mesmo de sempre: a pessoa precisa entender por que está vendo aquilo e conseguir corrigir."
    },
    {
     "type": "ul",
     "items": [
-     "Bolt: Adapta conteúdos e interfaces conforme as preferências do usuário.",
-     "Omni AI: Integra dados de vários canais para criar experiências hiperpersonalizadas."
+     "Recomendação e conteúdo dinâmico: o produto aprende com o uso e ajusta o que mostra primeiro.",
+     "Assistentes dentro do produto: em vez de procurar a função no menu, a pessoa pede o que quer em linguagem natural."
     ]
    },
    {
     "type": "h2",
-    "text": "4. Decisões Baseadas em Dados: O Poder da Análise Preditiva"
+    "text": "4. Decisões baseadas em dados: o poder da análise preditiva"
    },
    {
     "type": "p",
-    "text": "Com a IA, as decisões deixam de ser baseadas apenas em históricos e passam a ser preditivas, antecipando tendências e prevenindo problemas."
+    "text": "Com a IA, as decisões deixam de olhar só para o histórico e passam a antecipar tendências. E ficou mais fácil perguntar: muitas ferramentas de analytics já respondem perguntas em linguagem natural, sem você montar o gráfico na mão."
    },
    {
     "type": "visual",
@@ -1545,81 +1588,98 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Amplitude com AI Assist: Oferece insights preditivos sobre comportamento do usuário.",
-     "Mixpanel com Machine Learning: Analisa padrões de uso e sugere otimizações.",
-     "Google Analytics 4: Prevê ações futuras dos usuários com base em seus comportamentos."
+     "Amplitude e Mixpanel: trazem assistentes de IA para explorar dados de comportamento e achar padrões de uso.",
+     "Google Analytics 4: tem métricas preditivas, como probabilidade de compra e de abandono.",
+     "Modelos como Claude e ChatGPT: bons para ler exportações de dados e pesquisas qualitativas e propor hipóteses, que você ainda precisa validar."
     ]
    },
    {
     "type": "h2",
-    "text": "5. Desenvolvimento Acelerado: Menos Código, Mais Eficiência"
+    "text": "5. Desenvolvimento acelerado: de assistente a agente"
    },
    {
     "type": "p",
-    "text": "A IA está facilitando o desenvolvimento de software, reduzindo o tempo gasto em tarefas repetitivas e permitindo que desenvolvedores se concentrem em soluções mais inovadoras."
+    "text": "No código, a IA passou de autocompletar linhas para agentes que leem o repositório, planejam a mudança, editam vários arquivos e rodam os testes. Para quem desenha, isso aproxima design e implementação: dá para levar uma ideia até um protótipo em código real e testar com usuários."
    },
    {
     "type": "ul",
     "items": [
-     "Cursor: Assistente de código que ajuda a escrever e depurar mais rápido.",
-     "GitHub Copilot: Sugere trechos de código e acelera a implementação de funcionalidades.",
-     "Codeium: Alternativa ao Copilot, com suporte avançado para diversas linguagens."
+     "Cursor: editor de código com agente embutido, que trabalha sobre o projeto inteiro.",
+     "Claude Code (Anthropic): agente que roda no terminal e executa tarefas de várias etapas no repositório.",
+     "GitHub Copilot: sugestões de código e um modo agente dentro do editor e do GitHub.",
+     "Lovable e Bolt: geram aplicações web completas a partir de conversa, úteis para validar uma ideia rápido."
     ]
    },
    {
     "type": "h2",
-    "text": "6. Gestão e Colaboração Inteligente"
+    "text": "6. Gestão e colaboração inteligente"
    },
    {
     "type": "p",
-    "text": "A IA está ajudando times a se comunicarem melhor e a manterem fluxos de trabalho mais organizados e eficientes."
+    "text": "A IA ajuda times a se comunicarem melhor: resume reuniões, organiza documentos e transforma conversas soltas em tarefas."
    },
    {
     "type": "ul",
     "items": [
-     "Notion AI: Automatiza anotações e organiza documentos de forma inteligente.",
-     "Monday.com com AI Assist: Sugere melhorias em tarefas com base no histórico da equipe.",
-     "Roundtables: Usa IA para otimizar reuniões e gerar relatórios automáticos."
+     "Notion AI: resume, escreve e responde perguntas sobre os documentos do time.",
+     "monday.com com IA: ajuda a criar e organizar tarefas e resumir o andamento dos projetos.",
+     "Assistentes de reunião: gravam, transcrevem e geram resumo com próximos passos."
     ]
    },
    {
     "type": "h2",
-    "text": "7. Atendimento e Experiência do Usuário: Mais Personalização, Menos Esforço"
+    "text": "7. Atendimento e experiência do usuário: agentes que resolvem"
    },
    {
     "type": "p",
-    "text": "Usuários querem suporte rápido e eficiente, e a IA está revolucionando o atendimento ao cliente, tornando interações mais naturais e fluidas."
+    "text": "O atendimento saiu do chatbot de árvore de decisão para agentes que entendem a pergunta, consultam a base de conhecimento e às vezes executam a ação. Para o design, a pergunta nova é: quando o agente age sozinho e quando ele devolve o controle para a pessoa?"
    },
    {
     "type": "ul",
     "items": [
-     "ChatGPT: Suporte conversacional avançado, tornando interações mais humanizadas.",
-     "Zendesk com Answer Bot: Automatiza respostas e coleta feedbacks para melhorias no produto.",
-     "FullStory com AI Assist: Identifica problemas de UX em tempo real e sugere otimizações."
+     "ChatGPT e Claude: base para assistentes conversacionais dentro de produtos.",
+     "Intercom Fin e os agentes de IA do Zendesk: respondem clientes com base na documentação da empresa.",
+     "FullStory e ferramentas de sessão com IA: ajudam a achar onde a experiência trava."
     ]
    },
    {
     "type": "h2",
-    "text": "8. Experimentação e Validação Rápida"
+    "text": "8. Experimentação e validação rápida"
    },
    {
     "type": "p",
-    "text": "A IA tornou o processo de teste e validação de ideias mais rápido, reduzindo riscos antes mesmo de lançar um produto."
+    "text": "Testar uma ideia ficou mais barato: dá para gerar o protótipo, as imagens e até um vídeo de conceito no mesmo dia. O risco também mudou: como tudo fica pronto rápido, é fácil pular a validação com gente de verdade."
    },
    {
     "type": "ul",
     "items": [
-     "Runway ML: Gera conteúdo visual para testes e prototipagem rápida.",
-     "Adobe Firefly: Cria protótipos visuais para validação de ideias."
+     "Runway: gera e edita vídeo com IA para conceitos e testes.",
+     "Adobe Firefly: gera imagens para mockups e materiais de validação."
     ]
    },
    {
     "type": "h2",
-    "text": "Conclusão: O Que Esperar do Futuro?"
+    "text": "O que não mudou: julgamento continua sendo o trabalho"
    },
    {
     "type": "p",
-    "text": "A IA não está apenas automatizando tarefas, ela está redefinindo como produtos são pensados, criados e gerenciados. O diferencial dos profissionais de produto e design será saber aplicar essas tecnologias estrategicamente para criar experiências mais inteligentes e centradas no usuário."
+    "text": "Com tanta coisa gerada em minutos, o papel de produto e design ficou mais claro, não menor. A IA produz rápido; alguém precisa decidir o que vale produzir, dar o contexto certo e dizer “isso não serve para o nosso usuário”."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Contexto é o novo briefing: design system documentado, princípios escritos e exemplos bons fazem a IA errar menos.",
+     "Revisão é obrigatória: o que a IA gera parece pronto, mas pode ter dado errado, acessibilidade ruim ou fluxo que ninguém testou.",
+     "A pessoa no controle: em produtos com agentes, desenhe quando o agente pede confirmação, como mostra o que fez e como desfazer."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Conclusão: o que esperar do futuro?"
+   },
+   {
+    "type": "p",
+    "text": "A IA não está só automatizando tarefas: está mudando como produtos são pensados, criados e geridos. As ferramentas vão continuar trocando de nome, sendo compradas e lançadas. O diferencial de quem trabalha com produto e design é aplicar essas tecnologias com critério, para criar experiências mais inteligentes e centradas no usuário."
    },
    {
     "type": "visual",
@@ -1662,12 +1722,26 @@ export const mediumPosts: Post[] = [
     },
     "caption": "As oito frentes do artigo em que a IA muda a gestão de produto."
    }
-  ]
+  ],
+  "summary": [
+   "A IA está presente em todas as etapas da gestão de produtos, da ideia à otimização, e a mudança recente mais forte foi a chegada de agentes que executam tarefas de várias etapas.",
+   "No design, ferramentas como Figma Make, v0 e Stitch geram telas e código a partir de contexto, então o gargalo deixou de ser produzir e passou a ser decidir e revisar.",
+   "No desenvolvimento, agentes como Cursor, Claude Code e GitHub Copilot editam o repositório e aproximam design e implementação.",
+   "O papel de produto e design continua sendo o julgamento: dar contexto, revisar o que a IA gera e manter a pessoa no controle."
+  ],
+  "sources": [
+   "Anthropic, Introducing the Model Context Protocol, 2024.",
+   "Figma, anúncio do Figma Make (Config), 2025.",
+   "Google Labs, anúncio do Stitch (Google I/O), 2025.",
+   "Vercel, documentação do v0."
+  ],
+  "seoTitle": "IA na gestão de produtos: agentes, design e código",
+  "updated": "2026-11-05"
  },
  {
   "slug": "design-centrado-no-usuario-novo-paradigma",
   "title": "Design Centrado no Usuário está ultrapassado? O novo paradigma do UX Design",
-  "description": "O design centrado no usuário ainda é suficiente? O novo paradigma considera usuário, negócio e sociedade, e como aplicar isso no dia a dia.",
+  "description": "O design centrado no usuário ainda é suficiente? O novo paradigma considera usuário, negócio e sociedade, o que muda com a IA e como aplicar no dia a dia.",
   "date": "2025-02-20",
   "category": "ux",
   "tags": [
@@ -1677,7 +1751,7 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/design-centrado-no-usuario-novo-paradigma.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/design-centrado-no-usu%C3%A1rio-est%C3%A1-ultrapassado-o-novo-paradigma-do-ux-design-6060f0bb3e36",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "related": {
    "href": "/cases/acquire",
    "title": "Clint Acquire",
@@ -1686,11 +1760,11 @@ export const mediumPosts: Post[] = [
   "blocks": [
    {
     "type": "p",
-    "text": "Por anos, o mantra do UX Design foi claro: coloque o usuário no centro de tudo. Mas à medida que a tecnologia evolui e os desafios de negócios se tornam mais complexos, muitos profissionais se perguntam: será que o design centrado no usuário ainda é suficiente?"
+    "text": "Por anos, o mantra do UX Design foi claro: coloque o usuário no centro de tudo. A ideia virou até norma internacional, a ISO 9241-210, que descreve o design centrado no ser humano. Mas à medida que a tecnologia evolui e os desafios de negócio ficam mais complexos, muita gente se pergunta: será que o design centrado no usuário ainda é suficiente?"
    },
    {
     "type": "p",
-    "text": "A realidade é que, embora o foco no usuário continue essencial, um novo paradigma está emergindo. Designers de ponta estão expandindo sua abordagem para considerar não apenas as necessidades individuais dos usuários, mas também os impactos no negócio, no mercado e até na sociedade. Bem-vindo à era do design centrado no ecossistema."
+    "text": "A minha resposta: o foco no usuário continua essencial, mas o contexto ficou maior. Bons designers estão ampliando o olhar para considerar não só a necessidade de quem usa, mas também o impacto no negócio, no mercado e na sociedade. Don Norman, que popularizou o termo design centrado no usuário, hoje fala em design centrado na humanidade. Eu chamo isso de design centrado no ecossistema."
    },
    {
     "type": "h2",
@@ -1698,7 +1772,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "A ideia de um design puramente centrado no usuário foi revolucionária, mas agora começa a mostrar limitações. Algumas razões para essa evolução incluem:"
+    "text": "A ideia de um design puramente centrado no usuário foi revolucionária, mas hoje mostra limitações. Algumas razões para essa evolução:"
    },
    {
     "type": "visual",
@@ -1726,10 +1800,10 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Sustentabilidade e Impacto Social: Empresas não podem mais criar experiências pensando apenas na conveniência do usuário, sem considerar impactos ambientais e sociais.",
-     "Equilíbrio entre Negócio e Experiência: Focar exclusivamente no usuário pode levar a decisões que não são sustentáveis financeiramente. O novo UX precisa equilibrar as necessidades do usuário com os objetivos de negócio.",
-     "Design para Ecossistemas: Em vez de criar soluções isoladas, empresas estão pensando no design como parte de um ecossistema interconectado, considerando múltiplos stakeholders e variáveis.",
-     "Inteligência Artificial e Personalização: O avanço da IA permite experiências ultra-personalizadas, mas exige um pensamento mais estratégico para evitar vieses e garantir transparência."
+     "Sustentabilidade e impacto social: não dá mais para criar experiências pensando só na conveniência de quem usa, sem considerar os efeitos ambientais e sociais.",
+     "Equilíbrio entre negócio e experiência: focar só no usuário pode levar a decisões que não se sustentam financeiramente. O UX precisa equilibrar a necessidade de quem usa com os objetivos do negócio.",
+     "Design para ecossistemas: em vez de soluções isoladas, o produto faz parte de um ecossistema conectado, com vários stakeholders, integrações e variáveis.",
+     "Inteligência artificial: a IA permite experiências personalizadas e já gera interfaces sozinha, o que exige pensar com mais cuidado em vieses, transparência e controle."
     ]
    },
    {
@@ -1763,8 +1837,8 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Pensar em diferentes perfis e necessidades ao invés de um arquétipo genérico.",
-     "Criar experiências que não apenas resolvam problemas, mas também antecipem necessidades futuras."
+     "Pensar em perfis e contextos reais, em vez de um arquétipo genérico.",
+     "Criar experiências que resolvam o problema de hoje e antecipem necessidades futuras."
     ]
    },
    {
@@ -1779,7 +1853,7 @@ export const mediumPosts: Post[] = [
     "type": "ul",
     "items": [
      "Designers precisam entender métricas de negócio como retenção, LTV e CAC.",
-     "O UX deve colaborar diretamente com times de produto, growth e marketing para garantir um impacto sustentável."
+     "O UX deve trabalhar junto com produto, growth e marketing para gerar impacto que se sustente."
     ]
    },
    {
@@ -1793,8 +1867,8 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Questões como privacidade, acessibilidade, sustentabilidade e ética precisam ser levadas em conta.",
-     "Empresas devem criar produtos que gerem valor não apenas para clientes, mas também para a sociedade como um todo."
+     "Privacidade, acessibilidade, sustentabilidade e ética entram na conta desde o começo, não no fim.",
+     "O produto deve gerar valor para o cliente sem empurrar o custo para outras pessoas ou para a sociedade."
     ]
    },
    {
@@ -1803,7 +1877,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Se você quer evoluir como UX Designer e se adaptar a essa nova realidade, aqui estão algumas ações práticas:"
+    "text": "Se você quer evoluir como designer e se adaptar a essa realidade, aqui vão algumas ações práticas:"
    },
    {
     "type": "visual",
@@ -1861,11 +1935,32 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
+    "text": "O que muda com a IA"
+   },
+   {
+    "type": "p",
+    "text": "Quando escrevi a primeira versão deste texto, a IA era uma tendência. Em 2026 ela está no dia a dia: agentes executam tarefas no lugar do usuário e ferramentas geram telas e código a partir de contexto. Isso não substitui o design centrado no ser humano. Torna ele mais necessário, porque agora existe um sistema tomando decisões de interface que antes eram nossas."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "O contexto vira matéria-prima do design: a qualidade do que a IA gera depende do que você entrega para ela. Pesquisa, princípios, design system e regras de negócio bem documentados passam a ser parte do produto.",
+     "O usuário nem sempre é uma pessoa na tela: quando um agente navega e age por alguém, o design precisa servir aos dois, deixando claro o que foi feito, por quem e como desfazer.",
+     "Pesquisa com gente de verdade fica mais importante: a IA ajuda a organizar e resumir, mas não substitui ouvir e observar pessoas reais. Sem isso, o ecossistema inteiro é projetado em cima de suposições.",
+     "Crítica e curadoria viram habilidade central: com dezenas de opções geradas em minutos, o valor do designer está em saber escolher, justificar e dizer não."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Em outras palavras, as três camadas continuam valendo. A diferença é que agora parte do trabalho é ensinar as máquinas a respeitá-las."
+   },
+   {
+    "type": "h2",
     "text": "Conclusão: O Futuro do UX Está na Visão Holística"
    },
    {
     "type": "p",
-    "text": "O design centrado no usuário não está morto, mas evoluiu. O futuro do UX Design exige uma abordagem mais ampla, que equilibra experiência do usuário, sustentabilidade do negócio e responsabilidade social."
+    "text": "O design centrado no usuário não está morto, ele evoluiu. O futuro do UX pede uma abordagem mais ampla, que equilibra experiência, sustentabilidade do negócio e responsabilidade social, e que agora também orienta o que a IA constrói."
    },
    {
     "type": "p",
@@ -1875,12 +1970,25 @@ export const mediumPosts: Post[] = [
     "type": "p",
     "text": "A pergunta é: você está pronto para essa transformação?"
    }
-  ]
+  ],
+  "updateNote": "Revisado em novembro de 2026: deixei mais claras as bases do design centrado no ser humano e acrescentei uma seção sobre o que muda quando agentes de IA também usam e geram interfaces.",
+  "summary": [
+   "O design centrado no usuário não morreu: ele continua sendo a base, mas sozinho não dá conta de produtos que afetam negócio, mercado e sociedade.",
+   "O novo paradigma amplia o contexto para três camadas, usuário, negócio e sociedade, ideia próxima do design centrado na humanidade proposto por Don Norman.",
+   "Com a IA gerando telas e código a partir de contexto, o trabalho do designer se desloca para definir esse contexto, os critérios de qualidade e os limites do que o sistema pode fazer.",
+   "Na prática, isso significa pesquisar além do usuário, ligar UX à estratégia do negócio e avaliar o impacto de cada decisão no longo prazo."
+  ],
+  "sources": [
+   "ISO, ISO 9241-210:2019 Ergonomics of human-system interaction, Part 210: Human-centred design for interactive systems, 2019.",
+   "Donald A. Norman, Design for a Better World: Meaningful, Sustainable, Humanity Centered, MIT Press, 2023."
+  ],
+  "seoTitle": "Design centrado no usuário está ultrapassado?",
+  "updated": "2026-11-05"
  },
  {
   "slug": "do-ux-ao-ceo-designers-na-lideranca",
   "title": "Do UX ao CEO: como Designers estão assumindo papéis de liderança nas empresas",
-  "description": "Por que UX Designers têm vantagem em papéis de liderança e um passo a passo para crescer de designer a Head, CPO ou CEO.",
+  "description": "Por que designers têm vantagem em papéis de liderança, o que muda com a IA e um passo a passo para crescer de designer a Head, CPO ou CEO.",
   "date": "2025-02-20",
   "category": "career",
   "tags": [
@@ -1890,7 +1998,7 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/do-ux-ao-ceo-designers-na-lideranca.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/do-ux-ao-ceo-como-designers-est%C3%A3o-assumindo-pap%C3%A9is-de-lideran%C3%A7a-nas-empresas-804d0ffbd5c9",
-  "readMinutes": 4,
+  "readMinutes": 6,
   "related": {
    "href": "/cases/scale",
    "title": "Clint Scale",
@@ -1899,7 +2007,7 @@ export const mediumPosts: Post[] = [
   "blocks": [
    {
     "type": "p",
-    "text": "Por muito tempo, designers foram vistos como “os donos das telas”, responsáveis apenas por interfaces bonitas e intuitivas. Mas esse cenário mudou. Hoje, muitos líderes de tecnologia começaram suas carreiras como UX Designers e foram assumindo papéis estratégicos até chegarem ao topo da hierarquia corporativa."
+    "text": "Por muito tempo, designers foram vistos como “os donos das telas”, responsáveis apenas por interfaces bonitas e intuitivas. Esse cenário mudou. Hoje há líderes de tecnologia que vieram do design ou têm formação em design e foram assumindo papéis estratégicos até chegar ao topo das empresas."
    },
    {
     "type": "p",
@@ -1907,15 +2015,15 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Se você quer expandir sua influência, impactar grandes decisões e até mesmo ocupar uma posição de liderança, seja como Head de Design, CPO (Chief Product Officer) ou até CEO, precisa entender o que diferencia os designers que fazem essa jornada daqueles que ficam presos apenas no design visual. Vamos explorar os caminhos para essa evolução e como você pode traçar essa rota na sua carreira."
+    "text": "Se você quer ampliar sua influência, participar de grandes decisões e até ocupar uma posição de liderança, seja como Head de Design, CPO (Chief Product Officer) ou CEO, precisa entender o que diferencia os designers que fazem essa jornada daqueles que ficam presos só na execução visual. Vamos explorar esse caminho e como você pode traçar essa rota na sua carreira."
    },
    {
     "type": "h2",
-    "text": "Por que UX Designers têm vantagem na liderança?"
+    "text": "Por que designers têm vantagem na liderança?"
    },
    {
     "type": "p",
-    "text": "A liderança exige uma combinação de visão estratégica, habilidades analíticas e capacidade de comunicação. UX Designers, por natureza, desenvolvem algumas dessas qualidades ao longo da carreira. Aqui estão três motivos pelos quais designers estão assumindo posições de destaque nas empresas:"
+    "text": "Liderar exige visão estratégica, capacidade analítica e boa comunicação. Designers desenvolvem parte disso no dia a dia. Três motivos pelos quais designers chegam a posições de destaque:"
    },
    {
     "type": "visual",
@@ -1955,7 +2063,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
-    "text": "Passo a passo para UX Designers que querem se tornar líderes"
+    "text": "Passo a passo para designers que querem se tornar líderes"
    },
    {
     "type": "scene",
@@ -2097,11 +2205,11 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
-    "text": "Casos de sucesso: Designers que chegaram ao topo"
+    "text": "Exemplos: líderes que vieram do design"
    },
    {
     "type": "p",
-    "text": "Vários líderes de tecnologia começaram suas carreiras no design e hoje ocupam posições estratégicas nas maiores empresas do mundo. Alguns exemplos:"
+    "text": "Alguns líderes conhecidos têm o design na origem da carreira ou da formação. Cada trajetória é diferente, e vale olhar para o que é fato:"
    },
    {
     "type": "visual",
@@ -2109,23 +2217,23 @@ export const mediumPosts: Post[] = [
      "kind": "cards",
      "items": [
       {
-       "title": "Scott Belsky",
-       "body": "De designer a CPO da Adobe.",
-       "icon": "user"
-      },
-      {
        "title": "Brian Chesky",
-       "body": "Designer de formação, CEO do Airbnb.",
+       "body": "Formado em design industrial pela RISD, cofundador e CEO do Airbnb.",
        "icon": "user"
       },
       {
        "title": "Julie Zhuo",
-       "body": "Ex-VP de Design do Facebook.",
+       "body": "Entrou no Facebook como designer e chegou a VP de Product Design.",
+       "icon": "user"
+      },
+      {
+       "title": "Scott Belsky",
+       "body": "Cofundou o Behance e, após a compra pela Adobe, virou CPO da empresa.",
        "icon": "user"
       }
      ]
     },
-    "caption": "Exemplos citados no artigo."
+    "caption": "Três trajetórias em que o design abriu caminho para a liderança."
    },
    {
     "type": "scene",
@@ -2133,27 +2241,58 @@ export const mediumPosts: Post[] = [
     "data": {
      "lead": "",
      "items": [
-      "Scott Belsky: Começou como designer e se tornou Chief Product Officer da Adobe.",
-      "Brian Chesky: Designer de formação, hoje é CEO e cofundador do Airbnb.",
-      "Julie Zhuo: Ex-VP de Design do Facebook, influenciando diretamente a estratégia da empresa."
+      "Brian Chesky: Formado em design industrial pela Rhode Island School of Design (RISD), cofundou o Airbnb e é o CEO da empresa.",
+      "Julie Zhuo: Entrou no Facebook ainda no começo como designer, chegou a VP de Product Design e depois escreveu The Making of a Manager, sobre virar gestora.",
+      "Scott Belsky: Cofundou o Behance, plataforma de portfólios criativos comprada pela Adobe em 2012, e depois foi Chief Product Officer da Adobe."
      ],
-     "close": "O que esses líderes têm em comum? Eles foram além do design e se tornaram estrategistas de produto e negócio."
+     "close": "O que essas trajetórias têm em comum? Todas foram além da tela e passaram a decidir produto, pessoas e negócio."
     }
    },
    {
     "type": "h2",
-    "text": "Conclusão: O futuro dos UX Designers é estratégico"
+    "text": "O que muda com a IA"
    },
    {
     "type": "p",
-    "text": "A nova geração de designers precisa ir além das interfaces e pensar de forma mais ampla. Se você deseja crescer na carreira e ocupar uma posição de liderança, o caminho está aberto, mas exige esforço, aprendizado contínuo e visão estratégica."
+    "text": "Em 2026, agentes de IA geram telas, protótipos e até código a partir de contexto. Muita gente leu isso como ameaça à carreira de design. Eu vejo o contrário para quem quer liderar: quando a execução fica mais barata, o que pesa é decidir o que fazer, por que e com qual nível de qualidade."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Julgamento vale mais que produção: saber criticar, escolher entre dezenas de opções geradas e explicar o porquê é o que separa um designer sênior de uma ferramenta.",
+     "Definir o problema virou o trabalho principal: a IA responde bem a um bom contexto. Quem enquadra o problema, junta pesquisa e regra de negócio e escreve esse contexto está, na prática, dirigindo o produto.",
+     "Liderar inclui orquestrar pessoas e agentes: decidir onde a IA entra no fluxo do time, como revisar o que ela produz e quais padrões ela precisa seguir é uma decisão de liderança.",
+     "Responsabilidade continua sendo humana: transparência, ética e confiança nas funções com IA precisam de alguém com visão de produto e de negócio para responder por elas."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Conclusão: o futuro dos designers é estratégico"
+   },
+   {
+    "type": "p",
+    "text": "A nova geração de designers precisa ir além das interfaces, ainda mais agora que a IA ajuda a produzi-las. Se você quer crescer na carreira e ocupar uma posição de liderança, o caminho está aberto, mas exige esforço, aprendizado contínuo e visão de negócio."
    },
    {
     "type": "p",
     "text": "O mercado está valorizando designers que pensam como líderes. A pergunta é: você está pronto para dar esse passo?"
    }
   ],
-  "lab": true
+  "lab": true,
+  "updateNote": "Revisado em novembro de 2026: corrigi as trajetórias de Scott Belsky, Brian Chesky e Julie Zhuo e acrescentei o que a IA muda no caminho de designer a líder.",
+  "summary": [
+   "Designers têm uma base forte para a liderança: entendem o cliente a fundo, decidem com dados e circulam entre engenharia, produto, marketing e negócio.",
+   "Chegar a Head de Design, CPO ou CEO exige somar a isso gestão de pessoas, visão financeira do negócio e capacidade de comunicar ideias com impacto.",
+   "Brian Chesky, formado em design industrial e cofundador e CEO do Airbnb, Julie Zhuo, que liderou o design de produto do Facebook, e Scott Belsky, cofundador do Behance e executivo de produto da Adobe, mostram que esse caminho existe.",
+   "Com a IA produzindo telas e código cada vez mais rápido, o diferencial do designer migra da execução para julgamento, definição de problema e direção, que são justamente habilidades de liderança."
+  ],
+  "sources": [
+   "Julie Zhuo, The Making of a Manager: What to Do When Everyone Looks to You, Portfolio, 2019.",
+   "Scott Belsky, The Messy Middle: Finding Your Way Through the Hardest and Most Crucial Part of Any Bold Venture, Portfolio, 2018.",
+   "Leigh Gallagher, The Airbnb Story, Houghton Mifflin Harcourt, 2017."
+  ],
+  "seoTitle": "Do UX ao CEO: designers em papéis de liderança",
+  "updated": "2026-11-05"
  },
  {
   "slug": "ia-vai-transformar-seu-trabalho-como-ux-designer",
@@ -2339,11 +2478,16 @@ export const mediumPosts: Post[] = [
     "text": "Com isso, o trabalho do designer foi para o começo e para o fim do processo: definir bem o problema e o contexto, e avaliar com rigor o que foi gerado. Escrevi sobre isso na série “Prompt e Design na era da IA”."
    },
    {
+    "type": "visual",
+    "id": "work-shift",
+    "caption": "Quando a IA assume a execução, o trabalho do designer se desloca para definir o problema e avaliar o que foi gerado."
+   },
+   {
     "type": "p",
     "text": "Agora quero saber de você: já experimentou alguma dessas ferramentas no seu fluxo de trabalho? O que acha da ideia de integrar IA no UX Design? Me conta nos comentários!"
    }
   ],
-  "updated": "2026-10-01"
+  "updated": "2026-11-05"
  },
  {
   "slug": "ia-transformando-prototipagem-e-design-de-interfaces",
@@ -2477,6 +2621,11 @@ export const mediumPosts: Post[] = [
     "text": "O cuidado é não confundir acabamento com validação. Um protótipo que parece pronto convence o time com facilidade, e por isso precisa passar por teste com usuários antes de virar decisão."
    },
    {
+    "type": "visual",
+    "id": "polish-vs-validation",
+    "caption": "Com IA o acabamento chega rápido, mas evidência só existe depois de testar com usuários."
+   },
+   {
     "type": "h2",
     "text": "O futuro do design: mais estratégico e humano"
    },
@@ -2489,7 +2638,7 @@ export const mediumPosts: Post[] = [
     "text": "E você, já está utilizando IA no seu processo de design? Como tem sido essa experiência? Compartilhe nos comentários!"
    }
   ],
-  "updated": "2026-10-01"
+  "updated": "2026-11-05"
  },
  {
   "slug": "design-thinking-resolver-problemas",
@@ -3035,7 +3184,7 @@ export const mediumPosts: Post[] = [
  {
   "slug": "rive-e-phase-movimento-no-design",
   "title": "Ferramentas como Rive e Phase estão facilitando a vida dos Designers ao trazer mais movimento e fluidez para nossos projetos",
-  "description": "Por que animação importa no design de produto e quando usar Phase (transições rápidas a partir do Figma) ou Rive (interações em tempo real).",
+  "description": "Por que animação importa no design de produto e quando usar uma ferramenta de transição perto do Figma, o Rive para interações em tempo real ou a IA gerando código.",
   "date": "2024-11-23",
   "category": "ds",
   "tags": [
@@ -3045,21 +3194,21 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/rive-e-phase-movimento-no-design.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/ferramentas-como-rive-e-phase-est%C3%A3o-facilitando-a-vida-dos-designers-ao-trazer-mais-movimento-e-da308e142167",
-  "readMinutes": 3,
+  "readMinutes": 6,
   "related": {
    "href": "/cases/servientrega",
    "title": "Servientrega",
    "body": "Na prática: uma jornada complexa transformada em uma experiência visual simples."
   },
-  "updateNote": "Nota de atualização (2026): algumas ferramentas citadas mudaram ou foram substituídas desde a publicação. Vale olhar para o princípio de cada uma, não para o nome.",
+  "updateNote": "Revisado em novembro de 2026: foquei no princípio de escolha entre tipos de ferramenta de motion, tirei números sem fonte e incluí uma seção sobre animar com IA e código.",
   "blocks": [
    {
     "type": "p",
-    "text": "Um grande desafio no design de produto é transformar interfaces estáticas e monótonas em experiências dinâmicas e envolventes. Felizmente, ferramentas como Rive e Phase estão tornando isso mais fácil do que nunca, trazendo animações incríveis para nossos protótipos e produtos digitais."
+    "text": "Um grande desafio no design de produto é transformar interfaces estáticas em experiências que respondem, explicam e guiam. Quando escrevi a primeira versão deste texto, Rive e Phase eram as ferramentas que eu mais recomendava para isso. As ferramentas mudam; o que eu quero deixar aqui é o princípio: que tipo de ferramenta de movimento usar para cada problema."
    },
    {
     "type": "p",
-    "text": "Essas plataformas são extremamente intuitivas, especialmente para quem já trabalha com Figma ou Framer.. Vamos explorar como essas ferramentas funcionam, o que as torna tão poderosas e qual delas pode ser a melhor escolha para o seu projeto."
+    "text": "Vou falar de três famílias: ferramentas de transição ligadas ao Figma (onde o Phase se encaixava), ferramentas de animação interativa com estados (o Rive) e, a novidade dos últimos anos, animar com IA escrevendo código."
    },
    {
     "type": "h2",
@@ -3067,7 +3216,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Animações não são apenas um “toque especial” no design. Elas ajudam a:"
+    "text": "Animação não é só um “toque especial”. Ela ajuda a:"
    },
    {
     "type": "visual",
@@ -3096,9 +3245,9 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Guiar os usuários: Indicando o que acontece após uma interação.",
-     "Tornar interfaces mais intuitivas: Microinterações criam uma sensação de resposta imediata.",
-     "Envolver os usuários: Uma experiência animada bem planejada pode aumentar o tempo de engajamento."
+     "Guiar: mostrar o que acontece depois de uma interação e de onde veio cada elemento.",
+     "Responder: microinterações dão a sensação de resposta imediata.",
+     "Envolver: movimento bem pensado deixa a experiência mais clara e agradável, sem roubar a atenção da tarefa."
     ]
    },
    {
@@ -3110,37 +3259,37 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Mas, para criar animações eficientes e integradas ao produto, precisamos de ferramentas que combinem facilidade e potência. É exatamente isso que Rive e Phase oferecem."
+    "text": "Para criar animações que funcionam dentro do produto, e não só no vídeo de apresentação, a ferramenta precisa combinar facilidade e potência. E aqui a escolha depende do tipo de movimento."
    },
    {
     "type": "h2",
-    "text": "Phase: Animações rápidas e simples para designers de produto"
+    "text": "Transições a partir do Figma: o caso do Phase"
    },
    {
     "type": "p",
-    "text": "O Phase é ideal para quem já está acostumado com ferramentas como Figma. Ele foi projetado para designers de produto que precisam criar prototipagens animadas de forma intuitiva e sem complicações."
+    "text": "O Phase foi pensado para designers de produto acostumados com o Figma: você trazia as telas e animava a passagem de uma para outra numa linha do tempo. Não sei dizer como a ferramenta está hoje, então confira antes de adotar. O princípio continua valendo: para transições entre telas, o melhor é ficar perto de onde o design já mora."
    },
    {
     "type": "p",
-    "lead": "Por que usar o Phase?",
+    "lead": "O que procurar numa ferramenta desse tipo:",
     "text": ""
    },
    {
     "type": "ul",
     "items": [
-     "Interface familiar e intuitiva: Parece que você está trabalhando no próprio Figma.",
-     "Integração com Figma: Exporte seus designs com facilidade e comece a animar diretamente no Phase.",
-     "Linha do tempo prática: Controle total sobre tempos e transições.",
-     "Exportação em múltiplos formatos: Ideal para compartilhar GIFs ou vídeos com equipes e stakeholders."
+     "Interface familiar: parecer que você está no próprio Figma.",
+     "Integração com o arquivo de design, sem redesenhar nada.",
+     "Linha do tempo para controlar duração, atraso e curva.",
+     "Exportação em vídeo ou GIF para mostrar a stakeholders, e especificação clara para o time de desenvolvimento."
     ]
    },
    {
     "type": "h2",
-    "text": "Quando usar o Phase?"
+    "text": "Quando usar esse tipo de ferramenta?"
    },
    {
     "type": "p",
-    "text": "Usei o Phase em um projeto de redesign para uma plataforma SaaS. Com ele, criei transições animadas entre telas em menos de 2 horas. O cliente adorou as animações fluidas, e o time de desenvolvimento integrou as transições em JSON sem retrabalho."
+    "text": "Usei o Phase num redesign de uma plataforma SaaS. Em uma tarde montei as transições entre as telas principais, o cliente entendeu o fluxo na hora e o time de desenvolvimento teve uma referência exata de duração e curva. É para isso que esse tipo de ferramenta serve: explicar e especificar transições. Hoje, o próprio protótipo do Figma, com Smart Animate, resolve boa parte desses casos."
    },
    {
     "type": "scene",
@@ -3152,11 +3301,11 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
-    "text": "Rive: Leve sua animação a um novo nível com interatividade"
+    "text": "Rive: animação interativa com estados"
    },
    {
     "type": "p",
-    "text": "O Rive vai além de animações básicas. Ele permite criar interações dinâmicas que reagem ao comportamento do usuário, ideal para projetos de aplicativos, jogos ou produtos digitais que precisam de respostas em tempo real."
+    "text": "O Rive vai além da animação de linha do tempo. Ele usa máquinas de estado: a animação muda conforme o que a pessoa faz ou conforme dados que o produto envia. Por isso serve para apps, jogos e produtos que precisam reagir em tempo real."
    },
    {
     "type": "p",
@@ -3166,10 +3315,10 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Editor avançado: Recursos como rigging e path animations para controle máximo.",
-     "Interatividade em tempo real: Crie animações que respondem a cliques, toques ou gestos do usuário.",
-     "Exportação para runtime: Integra diretamente em frameworks como Flutter e Unity.",
-     "Desempenho otimizado: As animações são leves, perfeitas para web e mobile."
+     "Editor completo: desenho, ossos (rigging) e animação no mesmo lugar.",
+     "Interatividade de verdade: a máquina de estados responde a cliques, toques, gestos e dados.",
+     "Runtimes oficiais para web, iOS, Android, Flutter e React Native: o arquivo roda dentro do app.",
+     "Arquivos leves, pensados para web e mobile."
     ]
    },
    {
@@ -3178,7 +3327,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Criei uma animação de personagem interativo para um app de educação infantil no Rive. O personagem reagia ao toque e guiava o usuário pelo app. A solução aumentou o engajamento em 25%, segundo métricas de interação."
+    "text": "Criei no Rive um personagem interativo para um app de educação infantil. Ele reagia ao toque e guiava a criança pelo app. Funcionou porque o personagem tinha estados claros (parado, atento, comemorando) e o app só precisava dizer em qual estado estava. Quando a animação depende do que acontece na tela, máquina de estados é o caminho."
    },
    {
     "type": "scene",
@@ -3190,7 +3339,11 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
-    "text": "Phase vs. Rive: Qual escolher?"
+    "text": "Transição ou interação: qual escolher?"
+   },
+   {
+    "type": "p",
+    "text": "A pergunta não é “qual ferramenta é melhor”, e sim “o movimento precisa reagir a alguma coisa?”. Se ele só explica a passagem entre telas, uma ferramenta de transição perto do Figma basta. Se ele reage a toque, a dados ou a estados do produto, você precisa de algo como o Rive. Se é um elemento de interface comum (botão, menu, lista), muitas vezes o melhor é código direto."
    },
    {
     "type": "h2",
@@ -3219,19 +3372,19 @@ export const mediumPosts: Post[] = [
       ]
      }
     },
-    "caption": "Quando usar cada uma, segundo o artigo."
+    "caption": "Quando usar cada tipo de ferramenta: transição explicada ou interação em tempo real."
    },
    {
     "type": "p",
-    "lead": "Phase:",
+    "lead": "Transições (Phase ou o protótipo do Figma):",
     "text": ""
    },
    {
     "type": "ul",
     "items": [
-     "Instale o plugin do Figma e exporte seus designs.",
-     "Use a linha do tempo para criar transições fluidas.",
-     "Exporte o resultado para compartilhar com seu time ou cliente."
+     "Parta das telas que você já tem no Figma.",
+     "Defina duração e curva para cada transição, e use as mesmas em todo o produto.",
+     "Exporte um vídeo para alinhar com o time e registre os valores na especificação."
     ]
    },
    {
@@ -3242,32 +3395,75 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Importe arquivos SVG ou crie arte diretamente no editor.",
-     "Configure interatividade usando estados e lógica visual.",
-     "Integre suas animações em apps com suporte para runtime."
+     "Importe SVG ou desenhe direto no editor.",
+     "Monte a máquina de estados com entradas claras (por exemplo: tocou, carregando, sucesso).",
+     "Integre no app com o runtime da plataforma e combine com o time quem dispara cada estado."
     ]
    },
    {
     "type": "h2",
-    "text": "Conclusão: movimento e fluidez à sua disposição"
+    "text": "Animar com IA e código: o que mudou"
    },
    {
     "type": "p",
-    "text": "Ferramentas como Rive e Phase estão revolucionando a forma como criamos protótipos animados e interações dinâmicas. Escolher a melhor depende do tipo de projeto:"
+    "text": "A maior mudança desde a primeira versão deste texto não veio de uma ferramenta de motion. Veio dos assistentes de código. Hoje eu descrevo o movimento para o Claude ou no Cursor e recebo a animação pronta em CSS, em bibliotecas como Motion (antigo Framer Motion) e GSAP, ou em SVG animado. Como é código, já roda no produto: não existe a etapa de “passar a animação para o dev”."
    },
    {
     "type": "ul",
     "items": [
-     "Precisa de animações rápidas e integradas ao Figma? Vá de Phase.",
-     "Quer criar interações avançadas para apps e jogos? Escolha o Rive."
+     "O que funciona bem: microinterações, transições de interface, gráficos animados e até vídeos e carrosséis feitos em HTML e renderizados quadro a quadro.",
+     "O que ainda pede o seu olho: ritmo, curva e intenção. A IA acerta a mecânica, mas é você quem diz se o movimento tem peso, se chama atenção demais ou se atrapalha a leitura.",
+     "Quando ainda vale o Rive: personagens, ilustrações complexas e animações com muitos estados, que são mais fáceis de desenhar do que de descrever.",
+     "Acessibilidade vem junto: peça à IA para respeitar a preferência de movimento reduzido do sistema (prefers-reduced-motion), como recomenda a WCAG."
+    ]
+   },
+   {
+    "type": "link",
+    "slug": "como-a-ia-faz-video-carrossel-animado",
+    "text": "Quer ver na prática? Mostrei passo a passo como a IA fez um vídeo e um carrossel animado:"
+   },
+   {
+    "type": "link",
+    "slug": "movimento-com-peso-linear-suave-mola",
+    "text": "E por que a curva certa faz o movimento parecer ter peso:"
+   },
+   {
+    "type": "h2",
+    "text": "Conclusão: escolha pelo tipo de movimento, não pelo nome da ferramenta"
+   },
+   {
+    "type": "p",
+    "text": "Rive, Phase e os assistentes de código mudaram a forma como criamos protótipos animados e interações. A escolha depende do que o movimento precisa fazer:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Precisa explicar uma transição entre telas? Fique perto do Figma.",
+     "Precisa reagir a toque, dados ou estados com uma ilustração rica? Vá de Rive.",
+     "É um elemento de interface que vai direto para o produto? Descreva para a IA, receba em código e ajuste o ritmo com o seu olho."
     ]
    },
    {
     "type": "p",
-    "text": "Agora quero ouvir você! Já experimentou alguma dessas ferramentas? Como as animações mudaram a experiência dos seus projetos? Deixe um comentário e vamos trocar ideias!"
+    "text": "Agora quero ouvir você: como você tem animado seus projetos hoje? Ainda numa ferramenta de motion ou já pedindo para a IA?"
    }
   ],
-  "lab": true
+  "lab": true,
+  "summary": [
+   "Animação no design de produto serve para guiar, dar resposta imediata e envolver, sem roubar a atenção da tarefa.",
+   "Para explicar transições entre telas, ferramentas próximas do Figma, como o Phase ou o próprio protótipo com Smart Animate, costumam bastar.",
+   "Quando o movimento precisa reagir a toque, dados ou estados do produto, o Rive e suas máquinas de estado são a escolha certa.",
+   "Hoje dá para descrever uma animação para assistentes como Claude ou Cursor e recebê-la em código; o designer continua responsável por ritmo, curva, intenção e acessibilidade."
+  ],
+  "sources": [
+   "Rive, documentação oficial: State Machine e runtimes.",
+   "Figma, documentação de protótipos: Smart Animate.",
+   "W3C, WCAG 2.1, critério 2.3.3 Animation from Interactions, 2018.",
+   "MDN Web Docs, prefers-reduced-motion."
+  ],
+  "seoTitle": "Rive, Phase e IA: qual ferramenta de motion usar",
+  "seoDescription": "Quando usar uma ferramenta de transição perto do Figma, o Rive para interações em tempo real ou a IA gerando animação em código no design de produto.",
+  "updated": "2026-11-05"
  },
  {
   "slug": "lgpd-nas-pesquisas-ux",
@@ -3375,6 +3571,11 @@ export const mediumPosts: Post[] = [
     ]
    },
    {
+    "type": "visual",
+    "id": "data-minimization",
+    "caption": "Cada campo do formulário precisa responder à pergunta da pesquisa; o que não tem finalidade nem deveria ser coletado."
+   },
+   {
     "type": "h2",
     "text": "Pesquisa com IA e LGPD"
    },
@@ -3409,7 +3610,7 @@ export const mediumPosts: Post[] = [
     "text": "Em resumo, incorporar a LGPD nas pesquisas UX contribui para um relacionamento mais transparente e respeitoso, e oferece uma experiência onde o participante se sente seguro e valorizado."
    }
   ],
-  "updated": "2026-10-01",
+  "updated": "2026-11-05",
   "updateNote": "Revisado em outubro de 2026: incluí o que mudou desde a publicação e um novo visual para explicar a ideia central."
  },
  {
@@ -3492,6 +3693,11 @@ export const mediumPosts: Post[] = [
     "text": "Com as informações em mãos, o próximo passo é definir o problema central de maneira objetiva. Sessões colaborativas com Miro ou FigJam são úteis para compartilhar descobertas e envolver as partes interessadas, permitindo um entendimento coletivo e direcionado do desafio a ser abordado."
    },
    {
+    "type": "visual",
+    "id": "problem-framing",
+    "caption": "Na Definição, descobertas soltas são agrupadas e uma delas vira um problema claro, escrito como pergunta."
+   },
+   {
     "type": "h2",
     "text": "3. Desenvolvimento (Segundo Diamante):"
    },
@@ -3524,6 +3730,11 @@ export const mediumPosts: Post[] = [
      "Prototipação: com Figma e Adobe XD, ideias ganham forma em protótipos, onde a equipe pode visualizar e iterar a interação do usuário antes da fase de desenvolvimento.",
      "Teste e Iteração: o feedback dos usuários é integrado ao produto por meio de testes de usabilidade, promovendo melhorias contínuas. Ferramentas como Zoom são úteis para sessões de feedback em tempo real, e a análise dos resultados permite ajustar o produto até que atenda de forma ideal às expectativas dos usuários."
     ]
+   },
+   {
+    "type": "visual",
+    "id": "dt-on-diamond",
+    "caption": "As etapas do Design Thinking cabem dentro do Double Diamond, e o teste pode levar de volta à definição do problema."
    },
    {
     "type": "h2",
@@ -3622,7 +3833,7 @@ export const mediumPosts: Post[] = [
     "text": "Para mais informações e estudos de caso sobre o impacto do UX, confira as plataformas UXDesign.cc e Interaction Design Foundation, além do artigo “Double Diamond e o papel do UX Designer” da Nielsen Norman Group."
    }
   ],
-  "updated": "2026-10-02"
+  "updated": "2026-11-05"
  },
  {
   "slug": "habilidades-mais-procuradas-designer-ux",
@@ -3714,6 +3925,11 @@ export const mediumPosts: Post[] = [
     "text": "Além de criar soluções de design, os profissionais de UX precisam saber como avaliar o impacto dessas soluções por meio de métricas. Ferramentas de análise de dados, como Google Analytics e Hotjar, ajudam a entender o comportamento do usuário e a melhorar continuamente a experiência com base em dados concretos. A pesquisa de usuário também se tornou um diferencial, com recrutadores buscando designers que saibam planejar e conduzir entrevistas, testes A/B e pesquisas quantitativas e qualitativas (Adobe, 2023)."
    },
    {
+    "type": "visual",
+    "id": "quant-qual",
+    "caption": "Dados mostram onde as pessoas desistem; a pesquisa com usuários explica por quê, e só as duas juntas apontam a decisão."
+   },
+   {
     "type": "h2",
     "text": "5. Pensamento Crítico e Curiosidade"
    },
@@ -3738,13 +3954,13 @@ export const mediumPosts: Post[] = [
     "text": "Em um mercado que exige inovação constante, o pensamento crítico é uma habilidade valorizada, especialmente quando se trata de questionar suposições e propor soluções mais eficazes. Além disso, a curiosidade e o desejo por aprendizado contínuo são características buscadas, já que o setor de UX está em constante transformação. Designers que estão sempre atualizados com as novas tendências e que buscam melhorar suas habilidades são os que se destacam em processos seletivos (CareerFoundry, 2023)."
    }
   ],
-  "updated": "2026-10-01",
+  "updated": "2026-11-05",
   "updateNote": "Revisado em outubro de 2026: incluí o que mudou desde a publicação e um novo visual para explicar a ideia central."
  },
  {
   "slug": "design-e-credibilidade-da-empresa",
-  "title": "75% dos Usuários Julgam a Credibilidade de uma Empresa Pelo Design de Seus Produtos. Será que o Seu Design Está Fazendo a Diferença?",
-  "description": "Usuários julgam a credibilidade de uma empresa pelo design: o que dizem as Stanford Guidelines, o papel da primeira impressão e o design como diferencial.",
+  "title": "Usuários julgam a credibilidade da sua empresa pelo design. O seu design está ajudando ou atrapalhando?",
+  "description": "Usuários julgam a credibilidade de uma empresa pelo design: o que dizem os estudos de Stanford, o papel da primeira impressão e o design como diferencial.",
   "date": "2024-10-22",
   "category": "growth",
   "tags": [
@@ -3754,7 +3970,7 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/design-e-credibilidade-da-empresa.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/75-dos-usu%C3%A1rios-julgam-a-credibilidade-de-uma-empresa-pelo-design-de-seus-produtos-3aa5816b6fc7",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "related": {
    "href": "/cases/whatsapp-next",
    "title": "WhatsApp Next",
@@ -3763,24 +3979,24 @@ export const mediumPosts: Post[] = [
   "blocks": [
    {
     "type": "p",
-    "text": "Você sabia que 75% dos usuários julgam a credibilidade de uma empresa com base no design do seu produto? Esse dado, destacado em um estudo das “Stanford Guidelines for Web Credibility” , reforça a importância do design na percepção inicial que os usuários têm sobre uma marca. Em um mundo digital cada vez mais competitivo, onde as primeiras impressões são formadas em segundos, o visual do seu produto pode ser determinante para conquistar ou perder a confiança do cliente logo no primeiro contato."
+    "text": "Você já desistiu de um site só porque ele parecia estranho? Eu já. E a pesquisa mostra que não somos exceção. Quando o laboratório de B.J. Fogg, em Stanford, pediu para milhares de pessoas avaliarem a credibilidade de sites reais, o aspecto que elas mais comentaram foi o visual: layout, tipografia, cores, organização. Antes de ler o conteúdo, o usuário já está decidindo se confia em você."
    },
    {
     "type": "scene",
     "id": "big-stat",
     "data": {
-     "value": 75,
-     "label": "dos usuários julgam a credibilidade de uma empresa pelo design",
-     "source": "Stanford Web Credibility, citado no texto"
+     "value": 46,
+     "label": "dos comentários sobre credibilidade falavam do visual do site",
+     "source": "Fogg et al., Stanford Persuasive Technology Lab, 2002"
     }
    },
    {
     "type": "h2",
-    "text": "O Impacto do Design na Credibilidade"
+    "text": "O impacto do design na credibilidade"
    },
    {
     "type": "p",
-    "text": "De acordo com o estudo conduzido pela Stanford University, os usuários tendem a confiar mais em sites e produtos que tenham um design bem elaborado e profissional . Isso porque um design atrativo e, mais importante, funcional, transmite uma mensagem de seriedade e profissionalismo. Esses fatores são essenciais para transformar visitas em conversões, ou seja, fazer com que os usuários que chegaram ao seu site ou produto por curiosidade acabem se tornando clientes."
+    "text": "No estudo de Fogg e equipe, publicado em 2002 com a Consumer WebWatch, cerca de 46% dos comentários dos participantes citavam o design como motivo para confiar ou desconfiar de um site. Foi o fator mais lembrado, à frente da estrutura da informação e do próprio conteúdo. No mesmo ano, o laboratório publicou as Stanford Guidelines for Web Credibility, com recomendações diretas: mostre que existe uma organização real por trás do site, facilite o contato, mantenha o conteúdo atualizado e cuide da aparência profissional."
    },
    {
     "type": "visual",
@@ -3788,26 +4004,26 @@ export const mediumPosts: Post[] = [
      "kind": "stats",
      "items": [
       {
-       "value": "75%",
-       "label": "dos usuários julgam a credibilidade de uma empresa pelo design",
-       "source": "Stanford Web Credibility, citado no artigo",
+       "value": "46%",
+       "label": "dos comentários sobre credibilidade citavam o visual do site",
+       "source": "Fogg et al., Stanford, 2002",
        "icon": "shieldCheck"
       }
      ]
     },
-    "caption": "O dado que abre o artigo, com a fonte citada."
+    "caption": "O fator mais citado pelos participantes do estudo de Stanford."
    },
    {
     "type": "p",
-    "text": "Um exemplo prático pode ser encontrado em empresas como Apple e Airbnb, que são referências quando falamos em design orientado ao usuário. O foco dessas marcas não está apenas na estética, mas na funcionalidade e na experiência fluida que proporcionam. E o resultado disso? Milhões de usuários fiéis que confiam e investem em seus produtos."
+    "text": "Isso não quer dizer que basta ser bonito. Um design atrativo e, principalmente, funcional transmite seriedade. Apple e Airbnb viraram referência porque a estética anda junto com uma experiência que funciona. A confiança nasce no visual e se confirma no uso."
    },
    {
     "type": "h2",
-    "text": "Credibilidade e Primeiras Impressões"
+    "text": "Credibilidade e primeiras impressões"
    },
    {
     "type": "p",
-    "text": "Você já percebeu como muitas vezes decidimos rapidamente se confiamos ou não em uma marca com base apenas na sua aparência? Esse fenômeno é explicado por nossa tendência a formar primeiras impressões em questão de segundos. De acordo com um estudo publicado no Behaviour & Information Technology Journal, os usuários levam menos de 50 milissegundos para formar uma opinião sobre um site . E, muitas vezes, essa opinião está diretamente relacionada ao design."
+    "text": "Decidimos muito rápido se confiamos ou não em uma marca. Em 2006, Gitte Lindgaard e colegas publicaram na revista Behaviour & Information Technology um estudo em que pessoas avaliavam páginas web exibidas por apenas 50 milissegundos. As notas dadas nesse piscar de olhos ficaram muito parecidas com as notas dadas com mais tempo de exposição. Ou seja: a primeira impressão visual se forma antes da leitura e tende a se manter."
    },
    {
     "type": "scene",
@@ -3844,7 +4060,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Se o seu produto ou site tem uma aparência confusa, com navegação difícil e visual poluído, o usuário pode associar isso à falta de organização da sua empresa como um todo, perdendo a confiança logo de cara. Por outro lado, um design claro e funcional passa a mensagem de que sua empresa é confiável, profissional e eficiente."
+    "text": "Se o seu produto tem navegação confusa e visual poluído, o usuário associa isso à desorganização da empresa inteira e perde a confiança logo de cara. Um design claro e consistente passa a mensagem oposta: aqui as coisas funcionam."
    },
    {
     "type": "scene",
@@ -3855,30 +4071,66 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "h2",
-    "text": "O Design Como Diferencial Competitivo"
+    "text": "O design como diferencial competitivo"
    },
    {
     "type": "p",
-    "text": "Além de credibilidade, o design pode ser um diferencial competitivo. Empresas que investem em design veem, em média, um aumento de 32% em suas receitas . Isso ocorre porque o design não só melhora a experiência do usuário, como também facilita a comunicação de valor do produto e aumenta a percepção de qualidade. Um estudo da McKinsey & Company revelou que empresas que são orientadas pelo design, ou seja, que colocam o design como parte central de suas estratégias, desempenham até duas vezes melhor do que as que não o fazem ."
+    "text": "Além de credibilidade, design é resultado de negócio. Em 2018, a McKinsey acompanhou 300 empresas de capital aberto por cinco anos e criou um índice de maturidade em design. As empresas no quartil mais alto desse índice cresceram receita 32 pontos percentuais acima das concorrentes do mesmo setor no período. O ponto importante do estudo: o ganho veio de empresas que tratam design como prática contínua, com métricas, pesquisa e times multidisciplinares, e não como um retoque no fim do projeto."
    },
    {
     "type": "p",
-    "text": "Portanto, o design vai muito além da aparência. Ele é uma ferramenta estratégica para agregar valor ao produto, diferenciar-se da concorrência e, claro, construir a confiança do cliente."
+    "text": "Portanto, o design vai muito além da aparência. É uma ferramenta estratégica para comunicar valor, se diferenciar da concorrência e construir a confiança do cliente."
    },
    {
     "type": "h2",
-    "text": "Quanto Você Investe no Design da Sua Empresa?"
+    "text": "O que mudou com a IA"
    },
    {
     "type": "p",
-    "text": "A pergunta que fica é: quanto você está investindo no design do seu produto? Se você ainda não está tratando o design como uma peça fundamental da sua estratégia, pode estar perdendo oportunidades valiosas de criar uma conexão mais forte e duradoura com seus clientes."
+    "text": "Em 2026, qualquer pessoa gera uma interface bonita em minutos. Ferramentas de IA montam landing pages, telas e até código a partir de um prompt e de um pouco de contexto. Isso é ótimo para velocidade, mas tem um efeito colateral: o visual polido virou commodity. Quando tudo parece profissional, parecer profissional deixa de diferenciar."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Consistência pesa mais que estética: telas geradas soltas, cada uma com um estilo, quebram a sensação de que existe uma empresa organizada por trás. Um design system bem cuidado é o que mantém tudo coerente.",
+     "Funções com IA também passam (ou perdem) credibilidade: mostrar de onde vem a resposta, deixar claro quando algo foi gerado e permitir corrigir são decisões de design que constroem confiança.",
+     "Sinais reais ficam mais valiosos: contato fácil, pessoas de verdade, casos concretos e conteúdo atualizado, exatamente o que as diretrizes de Stanford já recomendavam, agora diferenciam mais do que um layout bonito.",
+     "O genérico é percebido: interfaces que parecem saídas do mesmo template passam a sensação de pouco cuidado. Identidade própria e detalhes pensados para o seu usuário voltam a ser vantagem."
+    ]
    },
    {
     "type": "p",
-    "text": "Investir em design não significa apenas ter algo bonito, mas garantir que a experiência do usuário seja impecável e que a credibilidade da sua marca se fortaleça desde o primeiro contato. E, como mostram os números, isso pode ser o diferencial entre uma empresa que só “existe” e uma empresa que realmente conquista."
+    "text": "A primeira impressão continua sendo visual. O que mudou é que ela precisa ser confirmada mais rápido pelo comportamento do produto."
+   },
+   {
+    "type": "h2",
+    "text": "Quanto você investe no design da sua empresa?"
+   },
+   {
+    "type": "p",
+    "text": "A pergunta que fica é: quanto você está investindo no design do seu produto? Se o design ainda não é peça central da sua estratégia, você pode estar perdendo a chance de criar uma conexão mais forte e duradoura com seus clientes."
+   },
+   {
+    "type": "p",
+    "text": "Investir em design não é só ter algo bonito, até porque bonito ficou barato. É garantir que a experiência seja clara, consistente e honesta desde o primeiro contato. Esse é o diferencial entre uma empresa que só “existe” e uma empresa que realmente conquista."
    }
   ],
-  "lab": true
+  "lab": true,
+  "updateNote": "Revisado em novembro de 2026: corrigi a citação do estudo de Stanford, ajustei o dado da McKinsey e acrescentei o que muda na credibilidade agora que a IA gera interfaces em minutos.",
+  "summary": [
+   "Pessoas avaliam a credibilidade de uma empresa em grande parte pela aparência do site ou produto: no estudo de B.J. Fogg e equipe em Stanford, o visual foi o aspecto mais comentado pelos participantes.",
+   "A primeira impressão visual se forma em uma fração de segundo, antes de qualquer leitura, como mostrou o estudo de Lindgaard e colegas publicado em 2006.",
+   "Design cuidado é diferencial de negócio, mas a pesquisa da McKinsey mostra que o ganho vem de tratar design como prática da empresa, não só como acabamento.",
+   "Com a IA gerando interfaces bonitas em minutos, a aparência polida deixou de diferenciar sozinha: a credibilidade passa a depender de consistência, clareza e de como o produto se comporta, inclusive nas funções com IA."
+  ],
+  "sources": [
+   "B.J. Fogg, Stanford Guidelines for Web Credibility, Stanford Persuasive Technology Lab, 2002.",
+   "B.J. Fogg, Cathy Soohoo, David Danielson, Leslie Marable, Julianne Stanford e Ellen Tauber, How Do People Evaluate a Web Site's Credibility?, Consumer WebWatch e Stanford Persuasive Technology Lab, 2002.",
+   "Gitte Lindgaard, Gary Fernandes, Cathy Dudek e J. Brown, Attention web designers: You have 50 milliseconds to make a good first impression!, Behaviour & Information Technology, 2006.",
+   "McKinsey & Company, The business value of design, 2018."
+  ],
+  "seoTitle": "Design e credibilidade: como o visual gera confiança",
+  "updated": "2026-11-05"
  },
  {
   "slug": "atomic-ux-research",
@@ -3994,6 +4246,11 @@ export const mediumPosts: Post[] = [
     "text": "Esses “átomos” podem ser organizados, combinados e reutilizados em novos experimentos ou decisões de design, economizando tempo e proporcionando uma visão clara para todas as partes interessadas."
    },
    {
+    "type": "visual",
+    "id": "atom-reuse",
+    "caption": "Como cada fato fica guardado como átomo, um aprendizado de um estudo antigo volta a sustentar um insight novo."
+   },
+   {
     "type": "h2",
     "text": "Aplicando na Prática"
    },
@@ -4044,12 +4301,12 @@ export const mediumPosts: Post[] = [
     "text": "O Atomic Research revoluciona a forma de organizar os dados de UX Research. Modular, ágil e eficiente, ele torna o processo de pesquisa mais dinâmico, garantindo que insights valiosos não se percam e sejam aplicados sempre que necessário."
    }
   ],
-  "updated": "2026-10-02"
+  "updated": "2026-11-05"
  },
  {
   "slug": "criatividade-e-estrategia-no-design-de-produto",
   "title": "Criatividade e estratégia: o equilíbrio que transforma o Design de Produto",
-  "description": "O equilíbrio entre criatividade e estratégia: dados como alicerce, criatividade com propósito e uma abordagem holística ao design.",
+  "description": "Criatividade e estratégia no design de produto: dados como alicerce, criatividade com propósito e o que muda quando a IA deixa gerar variações quase de graça.",
   "date": "2025-03-12",
   "category": "growth",
   "tags": [
@@ -4059,7 +4316,7 @@ export const mediumPosts: Post[] = [
   ],
   "cover": "/blog/criatividade-e-estrategia-no-design-de-produto.webp",
   "mediumUrl": "https://medium.com/@jhoncamiloux/criatividade-e-estrat%C3%A9gia-o-equil%C3%ADbrio-que-transforma-o-design-de-produto-e71eafb24a17",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "related": {
    "href": "/cases/whatsapp-next",
    "title": "WhatsApp Next",
@@ -4068,7 +4325,7 @@ export const mediumPosts: Post[] = [
   "blocks": [
    {
     "type": "p",
-    "text": "No mundo digital de hoje, o design de produto deixou de ser apenas uma questão de estética ou de resolver problemas funcionais. O sucesso real de um produto depende da capacidade de criar experiências que encantem visualmente e, ao mesmo tempo, resolvam os desafios do usuário de forma prática e mensurável. Para quem trabalha com UX/UI, o segredo está em encontrar o equilíbrio entre criatividade e estratégia, algo que nem sempre é tão simples quanto parece."
+    "text": "Design de produto nunca foi só estética, e também nunca foi só resolver um problema funcional. Um produto dá certo quando a experiência é agradável de usar e, ao mesmo tempo, resolve o desafio do usuário de um jeito prático e mensurável. Para quem trabalha com UX/UI, o segredo está no equilíbrio entre criatividade e estratégia. Parece simples. Não é."
    },
    {
     "type": "h2",
@@ -4076,7 +4333,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Por muito tempo, a percepção sobre o design digital foi fragmentada. Alguns acreditavam que a estética era tudo, enquanto outros focavam na pura funcionalidade, como se as duas não pudessem coexistir. Mas, se tem algo que aprendi ao longo dos anos, é que esse pensamento polarizado perde de vista o que realmente importa: o impacto que você cria ao unir as duas coisas."
+    "text": "Por muito tempo, a conversa sobre design digital foi polarizada. De um lado, quem achava que estética era tudo. Do outro, quem só olhava para a função, como se as duas coisas não pudessem conviver. O que aprendi ao longo dos anos é que essa briga perde de vista o que importa: o impacto que você cria quando junta as duas."
    },
    {
     "type": "visual",
@@ -4103,19 +4360,19 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Um design visualmente agradável não é suficiente se não atender às necessidades do usuário. Da mesma forma, uma interface hiperfuncional pode falhar em engajar ou gerar valor se não for atrativa. A verdadeira mágica acontece quando conseguimos integrar ambos, beleza e funcionalidade –, sempre guiados por insights estratégicos."
+    "text": "Uma tela bonita não basta se não atende à necessidade do usuário. E uma interface hiperfuncional pode falhar em engajar ou gerar valor se ninguém tem vontade de usá-la. A mágica acontece quando beleza e função andam juntas, guiadas por uma estratégia clara."
    },
    {
     "type": "h2",
-    "text": "Dados: O alicerce da estratégia"
+    "text": "Dados: o alicerce da estratégia"
    },
    {
     "type": "p",
-    "text": "Quando falamos de estratégia no design de produto, é essencial lembrar que boas ideias precisam ser fundamentadas. É aqui que os dados entram em cena. Métricas como NPS (Net Promoter Score), CTR (Taxa de Cliques), LTV (Lifetime Value) e Churn Rate são mais do que números, elas contam a história real de como o usuário interage com seu produto e onde você pode melhorar."
+    "text": "Estratégia no design começa com uma ideia simples: boas ideias precisam de fundamento. É aí que entram os dados. Métricas como NPS (Net Promoter Score), CTR (taxa de cliques), LTV (Lifetime Value) e churn são mais do que números. Elas contam a história real de como as pessoas usam o seu produto e onde ele falha."
    },
    {
     "type": "p",
-    "text": "Às vezes, é fácil se perder na intuição criativa. No entanto, os dados nos ajudam a validar (ou questionar) essas ideias com base no comportamento do usuário, nos guiando para decisões de design mais inteligentes. Afinal, design não é só sobre o que parece bom na tela, mas sobre como isso se traduz em resultados no mundo real."
+    "text": "É fácil se apaixonar pela intuição criativa. Os dados ajudam a validar ou questionar essas ideias com base no comportamento real, e não no que a gente imagina. E vale lembrar: número sozinho não explica o porquê. Ele mostra onde olhar. A conversa com o usuário mostra o motivo."
    },
    {
     "type": "h2",
@@ -4123,11 +4380,36 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Mas isso não significa que devemos sufocar a criatividade. Pelo contrário! A criatividade, quando aliada à estratégia e orientada pelos dados, é capaz de resolver problemas de forma inovadora e empática. Não se trata de ser criativo por ser criativo, o objetivo é que essa criatividade traga valor ao usuário e contribua para os objetivos do negócio."
+    "text": "Isso não quer dizer sufocar a criatividade. Pelo contrário. Quando está a serviço da estratégia e é orientada por dados, a criatividade resolve problemas de um jeito novo e empático. Não é ser criativo por ser criativo. É fazer a criatividade gerar valor para o usuário e para o negócio."
    },
    {
     "type": "p",
-    "text": "Por exemplo, ao simplificar uma jornada de usuário com uma solução visual elegante e funcional, estamos colocando a criatividade a serviço da estratégia. Quando conseguimos criar interfaces que resolvem problemas reais e ainda encantam, alcançamos o que muitos chamam de “design perfeito”, aquele que é quase invisível porque flui naturalmente, sem fricção."
+    "text": "Um exemplo do dia a dia: simplificar um fluxo de cadastro com uma solução visual clara, que tira etapas em vez de enfeitar as que já existem. Isso é criatividade a serviço da estratégia. Quando a interface resolve um problema real e ainda é agradável, ela fica quase invisível, porque flui sem atrito."
+   },
+   {
+    "type": "h2",
+    "text": "O que mudou com a IA: quando criar fica barato, escolher fica caro"
+   },
+   {
+    "type": "p",
+    "text": "Quando escrevi a primeira versão deste texto, gerar dez variações de uma tela levava dias. Hoje, agentes de IA geram interface, protótipo navegável e até código a partir de um briefing, de um design system e de alguns prints. Em uma tarde dá para ter mais opções do que o time consegue avaliar."
+   },
+   {
+    "type": "p",
+    "text": "Isso muda o equilíbrio entre criatividade e estratégia, mas não do jeito que muita gente esperava. A parte de produzir opções ficou barata. A parte de saber qual opção resolve o problema certo ficou mais valiosa. Se tudo pode ser gerado, o diferencial é o critério."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Defina o problema antes de pedir variações: a IA é ótima em responder, mas responde a pergunta que você fez, mesmo quando ela está errada.",
+     "Dê contexto de verdade: dados de uso, falas de usuários, restrições técnicas e o objetivo de negócio. Quanto melhor o contexto, menos genérico o resultado.",
+     "Use a velocidade para testar mais cedo, não para lançar mais coisas: protótipos rápidos servem para aprender com usuários antes de investir no desenvolvimento.",
+     "Cuide da coerência: muitas variações geradas sem um design system por trás viram uma colcha de retalhos que confunde quem usa."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Em resumo: a IA ampliou a criatividade disponível. A estratégia continua sendo trabalho de gente que entende o usuário, o negócio e o que vale a pena testar."
    },
    {
     "type": "h2",
@@ -4135,11 +4417,11 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Essa combinação de criatividade e dados forma a base do que chamo de “design holístico”. Ao olhar para o todo, enxergamos o impacto do design em cada etapa da jornada do usuário, desde a primeira interação até o sucesso final do produto no mercado. É nessa visão ampla que um designer de produto verdadeiramente estratégico opera."
+    "text": "Essa combinação de criatividade e dados é o que chamo de design holístico. Olhando o todo, você enxerga o impacto do design em cada etapa da jornada, da primeira interação até o resultado do produto no mercado. É nessa visão ampla que um designer de produto estratégico trabalha."
    },
    {
     "type": "p",
-    "text": "Na prática, isso significa que nosso trabalho não termina quando o protótipo está aprovado ou quando a interface está no ar. Continuamos acompanhando métricas de sucesso, ouvindo o feedback do usuário e refinando a experiência. Essa é a beleza do design: ele nunca está realmente concluído, sempre há espaço para melhorar, testar e evoluir."
+    "text": "Na prática, o trabalho não termina quando o protótipo é aprovado ou quando a interface vai ao ar. A gente continua acompanhando métricas, ouvindo usuários e refinando a experiência. Design nunca está realmente pronto: sempre há o que melhorar, testar e evoluir."
    },
    {
     "type": "h2",
@@ -4147,7 +4429,7 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "p",
-    "text": "Aqui estão algumas formas de trazer esse equilíbrio para o seu trabalho:"
+    "text": "Algumas formas de trazer esse equilíbrio para o seu trabalho:"
    },
    {
     "type": "visual",
@@ -4178,10 +4460,10 @@ export const mediumPosts: Post[] = [
    {
     "type": "ul",
     "items": [
-     "Converse com seus usuários: Entenda suas dores e motivações. Isso não só ajuda a criar soluções mais adequadas, como também coloca você em uma posição de empatia e inovação.",
-     "Use os dados como seu guia: Não deixe as métricas de lado. Elas são suas aliadas para tomar decisões fundamentadas e garantir que seu design entregue resultados concretos.",
-     "Deixe a criatividade resolver problemas: Não se limite ao que já foi feito. Inove, mas sempre com propósito. Faça da criatividade uma ferramenta para simplificar a vida do usuário e gerar valor para o negócio.",
-     "Teste e itere: O design é um processo contínuo. Teste suas ideias, valide com usuários reais e ajuste o que for necessário para melhorar a experiência."
+     "Converse com seus usuários: entenda dores e motivações. Nenhum modelo de IA substitui ouvir uma pessoa real explicando por que desistiu no meio do fluxo.",
+     "Use os dados como guia: não deixe as métricas de lado. Elas sustentam decisões e mostram se o design entregou resultado.",
+     "Deixe a criatividade resolver problemas: explore bastante, inclusive com IA, mas escolha a solução pelo problema que ela resolve, não pela novidade.",
+     "Teste e itere: valide com usuários reais, meça o efeito e ajuste. Com prototipação rápida, esse ciclo pode girar muito mais vezes."
     ]
    },
    {
@@ -4190,17 +4472,26 @@ export const mediumPosts: Post[] = [
    },
    {
     "type": "quote",
-    "text": "O papel do designer vai muito além de criar algo bonito ou funcional. Somos, na verdade, solucionadores de problemas. E, para isso, precisamos unir o melhor dos dois mundos: a criatividade que encanta e a estratégia que gera resultados. Ao equilibrar essas duas forças, transformamos nossos projetos em algo mais do que simples interfaces, criamos experiências que impactam positivamente a vida dos usuários e os objetivos de negócio. Esse é o verdadeiro poder de um design que vai além do superficial."
+    "text": "Somos solucionadores de problemas. Criatividade encanta, estratégia gera resultado, e o trabalho do designer é unir as duas."
    },
    {
     "type": "p",
-    "text": "O papel do designer vai muito além de criar algo bonito ou funcional. Somos, na verdade, solucionadores de problemas. E, para isso, precisamos unir o melhor dos dois mundos: a criatividade que encanta e a estratégia que gera resultados."
+    "text": "O papel do designer vai muito além de criar algo bonito ou funcional. A gente resolve problemas. E, para isso, precisa unir o melhor dos dois mundos: a criatividade que encanta e a estratégia que gera resultado."
    },
    {
     "type": "p",
-    "text": "Ao equilibrar essas duas forças, transformamos nossos projetos em algo mais do que simples interfaces, criamos experiências que impactam positivamente a vida dos usuários e os objetivos de negócio. Esse é o verdadeiro poder de um design que vai além do superficial."
+    "text": "Com a IA fazendo cada vez mais da produção, esse papel fica ainda mais claro. Ao equilibrar as duas forças, nossos projetos deixam de ser só interfaces e viram experiências que melhoram a vida dos usuários e movem os objetivos do negócio."
    }
-  ]
+  ],
+  "updateNote": "Revisado em novembro de 2026: texto mais direto e uma seção nova sobre o papel do critério quando a IA gera telas e variações em minutos.",
+  "summary": [
+   "Design de produto bom une criatividade e estratégia: beleza sem resolver o problema não se sustenta, e função sem atrair ninguém também não.",
+   "Dados de comportamento e conversas com usuários são o alicerce que valida ou questiona as ideias criativas.",
+   "Com a IA gerando telas, protótipos e variações a partir de contexto, criar opções ficou barato; o diferencial passou a ser escolher bem, com critério e estratégia.",
+   "Na prática, o ciclo é conversar, medir, criar e testar, sem considerar o trabalho concluído quando a interface vai ao ar."
+  ],
+  "seoTitle": "Criatividade e estratégia no Design de Produto",
+  "updated": "2026-11-05"
  },
  {
   "slug": "ux-e-growth-nao-deveriam-trabalhar-separados",

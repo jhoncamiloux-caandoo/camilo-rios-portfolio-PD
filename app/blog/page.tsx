@@ -4,6 +4,7 @@ import { CaseHeader } from "@/components/case-lp/case-header";
 import { CaseFooter } from "@/components/case-lp/case-footer";
 import { BlogList } from "@/components/blog/blog-list";
 import { posts } from "@/lib/blog/posts";
+import { canonicalUrl } from "@/lib/blog/canonical";
 import { L } from "@/components/blog/i18n";
 
 export const metadata: Metadata = {
@@ -34,7 +35,7 @@ export default function BlogPage() {
     url: `${SITE}/blog`,
     inLanguage: "pt-BR",
     author: { "@id": `${SITE}/#person` },
-    blogPost: sorted.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `${SITE}/blog/${p.slug}`, datePublished: p.date, dateModified: p.updated ?? p.date })),
+    blogPost: sorted.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: canonicalUrl(p.slug), datePublished: p.date, dateModified: p.updated ?? p.date })),
   };
   return (
     <div className="min-h-screen bg-canvas text-ink">

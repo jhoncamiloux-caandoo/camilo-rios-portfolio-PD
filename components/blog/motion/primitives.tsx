@@ -132,7 +132,11 @@ export function CountUp({ to, suffix = "", className = "", duration = 1.2 }: { t
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-20% 0px" });
   const reduce = useReducedMotion();
-  const [v, setV] = useState(reduce ? to : 0);
+  const [v, setV] = useState(to);
+  useEffect(() => {
+    if (!reduce && !inView) setV(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     if (!inView || reduce) { if (reduce) setV(to); return; }
     let raf = 0;

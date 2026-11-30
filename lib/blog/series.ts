@@ -6,6 +6,17 @@ export type Series = { id: string; title: string; intro: string; slugs: string[]
 
 export const SERIES: Series[] = [
   {
+    id: "produto-ia-2026",
+    title: "Produto, design e IA em 2026",
+    intro: "O que muda quando a IA entra no código, no Design System, na pesquisa e no jeito de o time construir produto.",
+    slugs: [
+      "product-designer-precisa-entender-codigo",
+      "design-system-preparado-para-ia",
+      "ia-resume-entrevistas-entender-usuarios",
+      "time-adotou-ia-mudou-forma-de-construir-produto",
+    ],
+  },
+  {
     id: "motion-ia",
     title: "Motion com IA",
     intro: "Do código ao vídeo: como fazer a IA animar com ritmo, peso e marca, usando um carrossel real como exemplo.",
@@ -116,6 +127,7 @@ export const SERIES: Series[] = [
       "criatividade-e-estrategia-no-design-de-produto",
       "design-alem-do-design-produto-growth-negocio",
       "do-ux-ao-ceo-designers-na-lideranca",
+      "processo-de-design-nao-e-receita",
     ],
   },
 ];
@@ -148,6 +160,8 @@ const BRIDGES: [string, string, string, string][] = [
   ["ia-na-gestao-de-produtos", "funcionalidade-de-ia-uso-nao-e-valor", "Depois de adotar IA, a pergunta de produto: ela gera valor?", "O contexto: como a IA entrou na gestão de produtos."],
   ["whiteboard-challenge-ux-product-design", "olhar-critico-vale-mais-que-ferramentas", "O que o recrutador procura no desafio: o olhar crítico.", "Como esse olhar aparece no processo seletivo."],
   ["design-thinking-resolver-problemas", "cro-transformar-duvidas-em-experimentos", "Da empatia ao experimento: o mesmo ciclo aplicado à conversão.", "A raiz do método: Design Thinking."],
+  ["processo-de-design-nao-e-receita", "double-diamond-papel-do-ux-designer", "Um dos modelos de processo, para usar como repertório e não como receita.", "Depois do modelo, a pergunta: quando seguir cada etapa e quando não."],
+  ["processo-de-design-nao-e-receita", "ia-cria-interface-quem-decide-se-e-boa", "Com a IA produzindo, quem decide se o resultado é bom?", "O mesmo julgamento aplicado ao processo do time inteiro."],
 ];
 
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
@@ -164,6 +178,7 @@ export const coverSmall = (p: Post) => (p.cover ? p.cover.replace(/\.webp$/, "-8
 
 /* Traduções de séries e pontes (a ordem das pontes segue BRIDGES). */
 export const SERIES_I18N: Record<string, { en: [string, string]; es: [string, string] }> = {
+  "produto-ia-2026": { en: ["Product, design and AI in 2026", "What changes when AI enters code, the design system, research and the way a team builds product."], es: ["Producto, diseño e IA en 2026", "Qué cambia cuando la IA entra en el código, el design system, la investigación y la forma en que el equipo construye producto."] },
   "motion-ia": { en: ["Motion with AI", "From code to video: how to make AI animate with rhythm, weight and brand, using a real carousel as the example."], es: ["Motion con IA", "Del código al video: cómo hacer que la IA anime con ritmo, peso y marca, usando un carrusel real como ejemplo."] },
   prompt: { en: ["Prompting as a design process", "Asking AI well is a design skill: clarity, context and economy."], es: ["El prompt como proceso de diseño", "Pedirle bien a la IA es una habilidad de diseño: claridad, contexto y economía."] },
   "design-era-ia": { en: ["Design in the age of AI", "What changes in a designer's work when AI generates, speeds things up and starts to act."], es: ["Diseño en la era de la IA", "Qué cambia en el trabajo del diseñador cuando la IA genera, acelera y empieza a actuar."] },
@@ -203,6 +218,8 @@ const BRIDGES_I18N: [string, string, string, string][] = [
   ["After adopting AI, the product question: does it create value?", "The context: how AI entered product management.", "Después de adoptar IA, la pregunta de producto: ¿genera valor?", "El contexto: cómo la IA entró en la gestión de productos."],
   ["What recruiters look for in the challenge: a critical eye.", "How that eye shows up in the hiring process.", "Lo que el reclutador busca en el desafío: la mirada crítica.", "Cómo esa mirada aparece en el proceso de selección."],
   ["From empathy to experiment: the same cycle applied to conversion.", "The root of the method: Design Thinking.", "De la empatía al experimento: el mismo ciclo aplicado a la conversión.", "La raíz del método: Design Thinking."],
+  ["One of the process models, to use as repertoire, not as a recipe.", "After the model, the question: when to follow each step and when not to.", "Uno de los modelos de proceso, para usar como repertorio y no como receta.", "Después del modelo, la pregunta: cuándo seguir cada etapa y cuándo no."],
+  ["With AI producing, who decides whether the result is good?", "The same judgment applied to the whole team's process.", "Con la IA produciendo, ¿quién decide si el resultado es bueno?", "El mismo criterio aplicado al proceso de todo el equipo."],
 ];
 
 export type Reason = { pt: string; en: string; es: string };

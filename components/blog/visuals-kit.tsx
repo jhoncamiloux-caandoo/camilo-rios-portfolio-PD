@@ -119,7 +119,11 @@ function CountUp({ value }: { value: string }) {
   const inView = useInView(ref, { once: true });
   const reduce = useReducedMotion();
   const m = value.match(/^([^\d]*)([\d.,]+)(.*)$/);
-  const [txt, setTxt] = useState(m && !reduce ? `${m[1]}0${m[3]}` : value);
+  const [txt, setTxt] = useState(value);
+  useEffect(() => {
+    if (m && !reduce && !inView) setTxt(`${m[1]}0${m[3]}`);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     if (!m || !inView || reduce) return;
     const target = parseFloat(m[2].replace(",", "."));
