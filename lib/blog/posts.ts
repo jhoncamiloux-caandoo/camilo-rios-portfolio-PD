@@ -21,7 +21,9 @@ export type Block =
   | { type: "link"; slug: string; text: string }
   | { type: "video"; items: import("@/components/blog/blog-video").VideoItem[]; caption?: string }
   | { type: "scene"; id: string; data: Record<string, unknown> }
-  | { type: "visual"; id?: string; data?: import("@/components/blog/visuals-kit").VisualData; caption: string };
+  | { type: "visual"; id?: string; data?: import("@/components/blog/visuals-kit").VisualData; caption: string }
+  /** SVG editorial em public/images/articles/<artigo>/ (versão animada + -static.svg). */
+  | ({ type: "figure" } & import("@/components/blog/article-figure").FigureBlock);
 
 export type Post = {
   slug: string;
@@ -56,6 +58,8 @@ import { croPosts } from "./posts-cro";
 import { advancedPosts } from "./posts-advanced";
 import { trendPosts } from "./posts-2026";
 import { tutorialPosts } from "./posts-tutoriais";
+import { processPosts } from "./posts-processo";
+import { aiProductPosts } from "./posts-ia-produto";
 
 const basePosts: Post[] = [
 {
@@ -279,6 +283,8 @@ const basePosts: Post[] = [
   ...croPosts,
   ...trendPosts,
   ...advancedPosts,
+  ...processPosts,
+  ...aiProductPosts,
 ];
 
 /* Resumo "Em resumo" e título/descrição só para buscadores ficam em post-extras.ts. */

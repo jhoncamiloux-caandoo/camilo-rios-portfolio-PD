@@ -1,4 +1,5 @@
 import { CATEGORIES, posts } from "@/lib/blog/posts";
+import { canonicalUrl } from "@/lib/blog/canonical";
 
 /* llms.txt: resumo do site em texto simples para motores de IA (GEO). */
 const SITE = "https://camilo-rios-portfolio.vercel.app";
@@ -26,7 +27,7 @@ export function GET() {
     ...CASES.map(([t, h, d]) => `- [${t}](${SITE}${h}): ${d}`),
     "",
     "## Blog",
-    ...sorted.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}) (${CATEGORIES[p.category]}, ${p.date}): ${p.summary?.join(" ") ?? p.description}`),
+    ...sorted.map((p) => `- [${p.title}](${canonicalUrl(p.slug)}) (${CATEGORIES[p.category]}, ${p.date}): ${p.summary?.join(" ") ?? p.description}`),
     "",
   ].join("\n");
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });

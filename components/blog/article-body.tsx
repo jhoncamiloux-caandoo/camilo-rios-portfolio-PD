@@ -6,6 +6,8 @@ import type { Block } from "@/lib/blog/posts";
 import { BlogVisual } from "@/components/blog/visuals";
 import { BlogScene } from "@/components/blog/motion";
 import { BlogVideo } from "@/components/blog/blog-video";
+import { ArticleFigure } from "@/components/blog/article-figure";
+import { RevealH2 } from "@/components/blog/reading-progress";
 import { KineticTitle } from "@/components/blog/motion/primitives";
 import { L, PostTitle, useArticleI18n } from "@/components/blog/i18n";
 import { useLocale } from "@/lib/i18n/locale-context";
@@ -51,7 +53,7 @@ export function ArticleBlocks({ blocks, links }: { blocks: Block[]; links: Recor
   return (
     <div className="mt-12">
       {list.map((b, i) => {
-        if (b.type === "h2") return <h2 key={i} className="mt-14 font-display text-2xl font-semibold leading-snug md:text-[32px]">{b.text}</h2>;
+        if (b.type === "h2") return <RevealH2 key={i} className="mt-16 font-display text-2xl font-semibold leading-snug md:text-[32px]">{b.text}</RevealH2>;
         if (b.type === "ul")
           return (
             <ul key={i} className="mt-3 list-disc space-y-2 pl-6 text-[17px] leading-relaxed text-ink/80 marker:text-link">
@@ -60,6 +62,7 @@ export function ArticleBlocks({ blocks, links }: { blocks: Block[]; links: Recor
           );
         if (b.type === "scene") return <BlogScene key={i} id={b.id} data={b.data} />;
         if (b.type === "visual") return <BlogVisual key={i} id={b.id} data={b.data} caption={b.caption} />;
+        if (b.type === "figure") return <ArticleFigure key={i} src={b.src} alt={b.alt} caption={b.caption} width={b.width} height={b.height} />;
         if (b.type === "link") return <PostLinkCard key={i} slug={b.slug} text={b.text} info={links[b.slug]} />;
         if (b.type === "video") return <BlogVideo key={i} items={b.items} caption={b.caption} />;
         if (b.type === "code")

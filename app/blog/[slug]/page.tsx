@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { CaseHeader } from "@/components/case-lp/case-header";
+import { ReadingProgress } from "@/components/blog/reading-progress";
+import { ArticleCover } from "@/components/blog/article-cover";
 import { CaseFooter } from "@/components/case-lp/case-footer";
 import { CoverArt } from "@/components/blog/visuals-kit";
 import { SeriesBar, SeriesEnd, Widen } from "@/components/blog/series";
@@ -10,6 +12,7 @@ import { ArticleBlocks, ArticleTitle, type LinkInfo } from "@/components/blog/ar
 import { ArticleField, ArticleI18nProvider, ArticleSummary, CategoryLabel, L, PostDate } from "@/components/blog/i18n";
 import { coverSmall, postBySlug, seriesOf } from "@/lib/blog/series";
 import { CATEGORIES, getPost, posts } from "@/lib/blog/posts";
+import { canonicalUrl } from "@/lib/blog/canonical";
 
 const SITE = "https://camilo-rios-portfolio.vercel.app";
 
@@ -27,8 +30,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: seo.length > 41 ? { absolute: seo } : seo,
     description: p.seoDescription ?? p.description,
     keywords: p.tags,
-    alternates: { canonical: `/blog/${p.slug}` },
-    openGraph: { title: p.title, description: p.description, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date, authors: ["Jhon Camilo Rios"], tags: p.tags, locale: "pt_BR", ...(p.cover ? { images: [{ url: p.cover }] } : {}) },
+    // Canônico: o endereço oficial do artigo (o blog principal quando ele já foi publicado lá).
+    alternates: { canonical: canonicalUrl(p.slug) },
+    openGraph: { url: canonicalUrl(p.slug), title: p.title, description: p.description, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date, authors: ["Jhon Camilo Rios"], tags: p.tags, locale: "pt_BR", ...(p.cover ? { images: [{ url: p.cover }] } : {}) },
     twitter: { card: "summary_large_image", title: p.title, description: p.description, ...(p.cover ? { images: [p.cover] } : {}) },
   };
 }
@@ -37,7 +41,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const p = getPost(slug);
   if (!p) notFound();
-  const url = `${SITE}/blog/${p.slug}`;
+  const url = canonicalUrl(p.slug);
   const ld = [
     {
       "@context": "https://schema.org",
@@ -83,6 +87,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <main className="pb-24 pt-28 md:pt-36">
         <ArticleI18nProvider slug={p.slug}>
         <article className="container max-w-3xl">
+          <ReadingProgress />
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap gap-1 text-sm text-ink/60">
             <Link href="/" className="hover:text-link"><L pt="Início" en="Home" es="Inicio" /></Link>
             <span aria-hidden="true">/</span>
@@ -103,8 +108,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {p.coverArt ? (
             <div className="mt-10"><CoverArt icons={p.coverArt.icons} label={CATEGORIES[p.category]} size="hero" /></div>
           ) : p.cover ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={p.cover} srcSet={`${p.cover.replace(/\.webp$/, "-800.webp")} 800w, ${p.cover} 1600w`} sizes="(min-width: 768px) 720px, 100vw" width={1600} height={800} fetchPriority="high" decoding="async" alt={p.title} className="mt-10 aspect-[2/1] w-full rounded-3xl object-cover" />
+            <ArticleCover src={p.cover} alt={p.title} />
           ) : null}
 
           <SeriesBar slug={p.slug} />
