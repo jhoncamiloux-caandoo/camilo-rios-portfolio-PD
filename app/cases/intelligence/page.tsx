@@ -18,6 +18,7 @@ export default function CaseIntelligencePage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-white text-[#0A0A0A]">
       <CaseHeader label="Clint · Intelligence" />
+      <main id="conteudo">
       <Ch01Hero />
       <Ch02Problem />
       <Ch03Architecture />
@@ -30,6 +31,7 @@ export default function CaseIntelligencePage() {
         description={c.description}
         href="/cases/scale"
       />
+      </main>
       <CaseFooter />
     </div>
   );

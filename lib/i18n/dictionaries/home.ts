@@ -4,6 +4,7 @@ export type HomeDictionary = {
   common: {
     backToPortfolio: string;
     backToPortfolioAria: string;
+    skipToContent: string;
   };
   header: {
     navLinks: { impact: string; cases: string; blog: string; contact: string };
@@ -161,6 +162,7 @@ export const home: Record<Locale, HomeDictionary> = {
     common: {
       backToPortfolio: "Portfólio",
       backToPortfolioAria: "Ir ao portfólio de Jhon Camilo Rios",
+      skipToContent: "Pular para o conteúdo",
     },
     header: {
       navLinks: { impact: "Impacto", cases: "Cases", blog: "Blog", contact: "Contato" },
@@ -303,6 +305,20 @@ export const home: Record<Locale, HomeDictionary> = {
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Transformar a jornada de uma encomenda em narrativa interativa, com scroll, WebGL e direção de arte apoiada por IA.",
           stats: ["etapas", "cena WebGL", "idiomas"],
+        },
+        {
+          project: "Binamik Xpert & Orb",
+          company: "Binamik",
+          specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
+          body: "Desenhar o e-commerce com IA que monta roteiros de turismo sem conflito de horário e a plataforma que organiza a operação por trás da venda.",
+          stats: ["vendas online", "pós-venda", "tempo de tarefa"],
+        },
+        {
+          project: "Site Clint 2026",
+          company: "Clint",
+          specialty: "UX · UI · DESIGN SYSTEM · MOTION",
+          body: "Refazer o site da Clint para vender IA a quem desconfia de IA, do objetivo e da jornada ao código publicado.",
+          stats: ["páginas", "decisões registradas", "rodadas mobile"],
         },
       ],
     },
@@ -515,6 +531,7 @@ export const home: Record<Locale, HomeDictionary> = {
     common: {
       backToPortfolio: "Portfolio",
       backToPortfolioAria: "Go to Jhon Camilo Rios's portfolio",
+      skipToContent: "Skip to content",
     },
     header: {
       navLinks: { impact: "Impact", cases: "Cases", blog: "Blog", contact: "Contact" },
@@ -657,6 +674,20 @@ export const home: Record<Locale, HomeDictionary> = {
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Turning a parcel's journey into an interactive story with scroll, WebGL, and AI-assisted art direction.",
           stats: ["stages", "WebGL scene", "languages"],
+        },
+        {
+          project: "Binamik Xpert & Orb",
+          company: "Binamik",
+          specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
+          body: "Designing the AI e-commerce that builds tourism itineraries with no schedule conflicts, and the platform that runs the operation behind the sale.",
+          stats: ["online sales", "post-sale issues", "task time"],
+        },
+        {
+          project: "Clint Website 2026",
+          company: "Clint",
+          specialty: "UX · UI · DESIGN SYSTEM · MOTION",
+          body: "Rebuild Clint's website to sell AI to people who distrust AI, from goals and journey to shipped code.",
+          stats: ["pages", "logged decisions", "mobile rounds"],
         },
       ],
     },
@@ -869,6 +900,7 @@ export const home: Record<Locale, HomeDictionary> = {
     common: {
       backToPortfolio: "Portafolio",
       backToPortfolioAria: "Ir al portafolio de Jhon Camilo Rios",
+      skipToContent: "Saltar al contenido",
     },
     header: {
       navLinks: { impact: "Impacto", cases: "Cases", blog: "Blog", contact: "Contacto" },
@@ -1011,6 +1043,20 @@ export const home: Record<Locale, HomeDictionary> = {
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Convertir el recorrido de un envío en una narrativa interactiva, con scroll, WebGL y dirección de arte apoyada por IA.",
           stats: ["etapas", "escena WebGL", "idiomas"],
+        },
+        {
+          project: "Binamik Xpert & Orb",
+          company: "Binamik",
+          specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
+          body: "Diseñar el e-commerce con IA que arma itinerarios de turismo sin conflictos de horario y la plataforma que organiza la operación detrás de la venta.",
+          stats: ["ventas online", "posventa", "tiempo de tarea"],
+        },
+        {
+          project: "Sitio Clint 2026",
+          company: "Clint",
+          specialty: "UX · UI · DESIGN SYSTEM · MOTION",
+          body: "Rehacer el sitio de Clint para venderle IA a quien desconfía de la IA, del objetivo y el recorrido al código publicado.",
+          stats: ["páginas", "decisiones registradas", "rondas móviles"],
         },
       ],
     },

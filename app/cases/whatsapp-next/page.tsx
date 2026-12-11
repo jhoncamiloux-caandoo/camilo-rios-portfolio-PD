@@ -14,6 +14,7 @@ export default function CaseWhatsappNextPage() {
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-[#020403] text-[#f5fff8]">
       <CaseHeader label={c.nav.label} />
+      <main id="conteudo">
       <WnHero />
       <WnContext />
       <WnStrategy />
@@ -29,6 +30,7 @@ export default function CaseWhatsappNextPage() {
       <WnRole />
       <WnLearning />
       <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/acquire" />
+      </main>
       <CaseFooter />
     </div>
   );

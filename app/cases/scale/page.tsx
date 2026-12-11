@@ -23,6 +23,7 @@ export default function CaseScalePage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-white text-[#0A0A0A]">
       <CaseHeader label="Clint · Scale" />
+      <main id="conteudo">
       {/* Etapa A do Scale reconstruído: capítulos 1 a 4 */}
       <ScHero />
       <ScBeforeAfter />
@@ -44,6 +45,7 @@ export default function CaseScalePage() {
         description={nextCase.description}
         href="/cases/acquire"
       />
+      </main>
       <CaseFooter />
     </div>
   );
