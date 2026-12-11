@@ -84,7 +84,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     <div className="min-h-screen overflow-x-clip bg-surface text-ink">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <CaseHeader label="Blog" />
-      <main className="pb-24 pt-28 md:pt-36">
+      <main id="conteudo" className="pb-24 pt-28 md:pt-36">
         <ArticleI18nProvider slug={p.slug}>
         <article className="container max-w-3xl">
           <ReadingProgress />

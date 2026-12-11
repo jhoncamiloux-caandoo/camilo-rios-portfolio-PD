@@ -91,14 +91,32 @@ const casesBase = [
       { icon: Languages, value: "3" },
     ],
   },
+  {
+    icon: Route,
+    href: "/cases/binamik",
+    stats: [
+      { icon: TrendingUp, value: "+22%" },
+      { icon: Check, value: "−30%" },
+      { icon: Gauge, value: "−46%" },
+    ],
+  },
+  {
+    icon: Sparkles,
+    href: "/cases/clint-site",
+    stats: [
+      { icon: Layers, value: "18" },
+      { icon: Check, value: "14" },
+      { icon: Repeat, value: "4" },
+    ],
+  },
 ];
 
 // Ordem padrão (sem escolha) e ordem por foco. Nenhum case some, só muda a ordem.
-const DEFAULT_ORDER = ["/cases/intelligence", "/cases/acquire", "/cases/servientrega", "/cases/scale", "/cases/whatsapp-next"];
+const DEFAULT_ORDER = ["/cases/intelligence", "/cases/acquire", "/cases/binamik", "/cases/clint-site", "/cases/servientrega", "/cases/scale", "/cases/whatsapp-next"];
 const ORDERS: Record<Focus, string[]> = {
-  ux: ["/cases/intelligence", "/cases/scale", "/cases/acquire", "/cases/whatsapp-next", "/cases/servientrega"],
-  ui: ["/cases/servientrega", "/cases/intelligence", "/cases/scale", "/cases/whatsapp-next", "/cases/acquire"],
-  growth: ["/cases/whatsapp-next", "/cases/acquire", "/cases/intelligence", "/cases/scale", "/cases/servientrega"],
+  ux: ["/cases/intelligence", "/cases/binamik", "/cases/clint-site", "/cases/scale", "/cases/acquire", "/cases/whatsapp-next", "/cases/servientrega"],
+  ui: ["/cases/servientrega", "/cases/clint-site", "/cases/intelligence", "/cases/binamik", "/cases/scale", "/cases/whatsapp-next", "/cases/acquire"],
+  growth: ["/cases/whatsapp-next", "/cases/acquire", "/cases/clint-site", "/cases/binamik", "/cases/intelligence", "/cases/scale", "/cases/servientrega"],
 };
 const FOCUSES: Focus[] = ["ux", "ui", "growth"];
 const STORAGE_KEY = "case-focus";

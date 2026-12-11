@@ -23,6 +23,7 @@ export default function CaseAcquirePage() {
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-white text-[#0A0A0A]">
       <CaseHeader label="Clint · Acquire" />
+      <main id="conteudo">
       <Ch01Hero />
       <Ch02Impact />
       <Ch03Context />
@@ -42,6 +43,7 @@ export default function CaseAcquirePage() {
         description={t.acquire.nextCase.description}
         href="/cases/intelligence"
       />
+      </main>
       <CaseFooter />
     </div>
   );
