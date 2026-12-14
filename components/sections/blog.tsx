@@ -157,7 +157,7 @@ export function Blog() {
                   <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-ink/65">{article.description}</p>
                   <div className="mt-auto flex items-center justify-between pt-5 text-xs text-ink/60">
                     <span>
-                      {new Date(article.date).toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" })} · {article.readMinutes} min
+                      {new Date(article.date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" })} · {article.readMinutes} min
                     </span>
                     <span className="inline-flex items-center gap-1 font-semibold text-ink/70 group-hover:text-link">
                       {t.home.blog.readArticleLabel}
