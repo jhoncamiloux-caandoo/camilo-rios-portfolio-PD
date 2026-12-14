@@ -60,6 +60,9 @@ import { trendPosts } from "./posts-2026";
 import { tutorialPosts } from "./posts-tutoriais";
 import { processPosts } from "./posts-processo";
 import { aiProductPosts } from "./posts-ia-produto";
+import { acquireArticle } from "./post-case-acquire";
+import { intelligenceArticle } from "./post-case-intelligence";
+import { scaleArticle } from "./post-case-scale";
 
 const basePosts: Post[] = [
 {
@@ -285,6 +288,10 @@ const basePosts: Post[] = [
   ...advancedPosts,
   ...processPosts,
   ...aiProductPosts,
+  // Cases que viraram artigo (Intelligence, Acquire, Scale)
+  acquireArticle,
+  intelligenceArticle,
+  scaleArticle,
 ];
 
 /* Resumo "Em resumo" e título/descrição só para buscadores ficam em post-extras.ts. */

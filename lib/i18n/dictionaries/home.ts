@@ -27,6 +27,7 @@ export type HomeDictionary = {
   resultsList: {
     items: { metric: string; title: string; desc: string }[];
     detailsAriaPrefix: string;
+    caseLink: string;
     hint: string;
     hintTouch: string;
   };
@@ -45,28 +46,22 @@ export type HomeDictionary = {
     eyebrow: string;
     title: string;
     items: { label: string; suffix?: string; context?: string }[];
+    caseLink: string;
   };
   cases: {
     eyebrow: string;
     title: string;
     ariaPrefix: string;
-    picker: {
-      question: string;
-      helper: string;
-      showingFor: string;
-      edit: string;
-      reset: string;
-      because: string;
-      prev: string;
-      next: string;
-      options: Record<"ux" | "ui" | "growth", { label: string; desc: string }>;
-    };
-    labels: { role: string; challenge: string; result: string; roleValue: string };
+    more: string;
+    less: string;
+    moreTitle: string;
+    labels: { role: string; challenge: string; result: string; delivery: string; roleValue: string };
     items: {
       project: string;
       company: string;
       specialty: string;
       body: string;
+      imageAlt?: string;
       stats: [string, string, string];
     }[];
   };
@@ -186,21 +181,22 @@ export const home: Record<Locale, HomeDictionary> = {
       detailsAriaPrefix: "Ver detalhes",
       hint: "Clique para ver o contexto",
       hintTouch: "Toque para ver o contexto",
+      caseLink: "Ver o case",
       items: [
         {
-          metric: "+140%",
-          title: "Geração de leads em 2 meses",
-          desc: "Resultado de uma estratégia conjunta do time de Growth Marketing. Minha parte: estruturação, testes A/B e escala contínua através de 58 landing pages de alta performance, projetadas e validadas iterativamente para otimizar canais de aquisição pagos e orgânicos.",
+          metric: "+22%",
+          title: "Vendas online em 3 meses",
+          desc: "Binamik Xpert: redesenhei o e-commerce com IA que monta roteiros de turismo sem conflito de horário. Nos 3 meses seguintes ao lançamento, as vendas online de uma agência de turismo cresceram 22%.",
         },
         {
-          metric: "1.680",
-          title: "Inscrições na live em 4 dias",
-          desc: "WhatsApp Next: campanha de conteúdo, landing page e ads levaram 1.680 pessoas a se inscrever na live em 4 dias. A landing page converteu 25% das visitas em inscrição.",
+          metric: "−46%",
+          title: "Tempo das tarefas da equipe",
+          desc: "Binamik Orb: o mapa de vagas mostra a capacidade de cada horário numa só tela. Em teste de usabilidade com 8 agentes de turismo, o tempo médio das tarefas caiu 46%.",
         },
         {
-          metric: "Q1 Hit",
-          title: "Meta em 20 de Jan",
-          desc: "Testamos hipóteses de growth cedo e ajustamos as páginas de conversão rápido. Com isso, a meta do trimestre foi batida em 20 de janeiro, nos primeiros 20 dias do ano.",
+          metric: "7s → 18s",
+          title: "Engajamento médio no WhatsApp Next",
+          desc: "Identidade, blog, landing page e anúncios conectados numa mesma jornada. O tempo médio de engajamento passou de 7 para 18 segundos, segundo o analytics.",
         },
       ],
     },
@@ -242,34 +238,23 @@ export const home: Record<Locale, HomeDictionary> = {
     },
     metrics: {
       eyebrow: "Em números",
-      title: "Resultados que combinam design, dados e negócio.",
+      title: "Cada número tem um case por trás.",
+      caseLink: "Ver o case",
       items: [
-        { label: "Construindo produtos digitais", suffix: " anos" },
-        { label: "Ferramentas e diagnósticos com IA" },
-        { label: "Crescimento na geração de leads", context: "Em 2 meses · estratégia do time de Growth Marketing" },
-        { label: "Aumento no reconhecimento de marca" },
+        { label: "Construindo produtos digitais", suffix: " anos", context: "Pesquisa, interface, dados e IA" },
+        { label: "Problemas pós-venda", context: "Binamik · 3 meses após o lançamento" },
+        { label: "Conversão da landing page para o WhatsApp", context: "Clint Acquire · 10.722 conversas iniciadas" },
+        { label: "Da demanda comercial numa só landing page", context: "Clint Acquire · cliques da operação" },
       ],
     },
     cases: {
       eyebrow: "Cases",
-      title: "Projetos pensados para usuários, funis e times.",
+      title: "Do problema ao resultado, em quatro projetos.",
       ariaPrefix: "Ver case",
-      picker: {
-        question: "O que você gostaria de explorar?",
-        helper: "Escolha um caminho e os 3 primeiros cases se reorganizam. Todos continuam disponíveis.",
-        showingFor: "Mostrando primeiro:",
-        edit: "trocar",
-        reset: "ver ordem padrão",
-        because: "Porque você escolheu",
-        prev: "Cases anteriores",
-        next: "Próximos cases",
-        options: {
-          "ux": { label: "UX & Product", desc: "Pesquisa, arquitetura, jornadas, prototipagem e decisões de produto." },
-          "ui": { label: "UI & Creative", desc: "Interfaces, sistemas visuais, motion, IA e experiências digitais." },
-          "growth": { label: "Growth & Business", desc: "Aquisição, CRO, conversão, métricas e experimentação." },
-        },
-      },
-      labels: { role: "Papel", challenge: "Desafio", result: "Resultado", roleValue: "Product Designer" },
+      more: "Ver mais 3 projetos",
+      less: "Mostrar menos",
+      moreTitle: "Outros projetos, contados em artigo",
+      labels: { role: "Papel", challenge: "Desafio", result: "Resultado", delivery: "Entrega", roleValue: "Product Designer" },
       items: [
         {
           project: "Clint Acquire",
@@ -297,13 +282,15 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "GROWTH · CONTENT · LEAD GENERATION",
           body: "Transformar mudanças técnicas do WhatsApp em identidade, blog, landing page e captação conectados na mesma jornada.",
-          stats: ["custo por lead", "inscrições em 4 dias", "conversão da LP"],
+          imageAlt: "Landing page do WhatsApp Next com o formulário de inscrição na live",
+          stats: ["engajamento médio", "inscrições em 4 dias", "conversão da LP"],
         },
         {
           project: "Servientrega",
           company: "Projeto conceitual",
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Transformar a jornada de uma encomenda em narrativa interativa, com scroll, WebGL e direção de arte apoiada por IA.",
+          imageAlt: "Hero do Servientrega com o entregador e o título Cada entrega carrega uma história",
           stats: ["etapas", "cena WebGL", "idiomas"],
         },
         {
@@ -311,6 +298,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Binamik",
           specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
           body: "Desenhar o e-commerce com IA que monta roteiros de turismo sem conflito de horário e a plataforma que organiza a operação por trás da venda.",
+          imageAlt: "Loja do Binamik Xpert com passeios de Bonito e o resumo do roteiro organizado por dia",
           stats: ["vendas online", "pós-venda", "tempo de tarefa"],
         },
         {
@@ -318,6 +306,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "UX · UI · DESIGN SYSTEM · MOTION",
           body: "Refazer o site da Clint para vender IA a quem desconfia de IA, do objetivo e da jornada ao código publicado.",
+          imageAlt: "Home do novo site da Clint com a barra de pedido para a IA",
           stats: ["páginas", "decisões registradas", "rodadas mobile"],
         },
       ],
@@ -555,21 +544,22 @@ export const home: Record<Locale, HomeDictionary> = {
       detailsAriaPrefix: "View details",
       hint: "Click to see the context",
       hintTouch: "Tap to see the context",
+      caseLink: "View the case",
       items: [
         {
-          metric: "+140%",
-          title: "Lead generation in 2 months",
-          desc: "Result of a joint Growth Marketing team strategy. My part: structuring, A/B testing, and continuous scaling across 58 high-performance landing pages, designed and iteratively validated to optimize paid and organic acquisition channels.",
+          metric: "+22%",
+          title: "Online sales in 3 months",
+          desc: "Binamik Xpert: I redesigned the AI e-commerce that builds travel itineraries with no schedule conflicts. In the 3 months after launch, a travel agency's online sales grew 22%.",
         },
         {
-          metric: "1,680",
-          title: "Live sign-ups in 4 days",
-          desc: "WhatsApp Next: a content campaign, landing page and ads brought 1,680 people to sign up for the live session in 4 days. The landing page converted 25% of visits into sign-ups.",
+          metric: "−46%",
+          title: "Team task time",
+          desc: "Binamik Orb: the availability map shows each time slot's capacity on one screen. In a usability test with 8 travel agents, average task time dropped 46%.",
         },
         {
-          metric: "Q1 Hit",
-          title: "Target hit on Jan 20",
-          desc: "We tested growth hypotheses early and adjusted the conversion pages fast. As a result, the quarterly target was hit on January 20, within the first 20 days of the year.",
+          metric: "7s → 18s",
+          title: "Average engagement on WhatsApp Next",
+          desc: "Identity, blog, landing page and ads connected in a single journey. Average engagement time went from 7 to 18 seconds, according to analytics.",
         },
       ],
     },
@@ -611,34 +601,23 @@ export const home: Record<Locale, HomeDictionary> = {
     },
     metrics: {
       eyebrow: "By the numbers",
-      title: "Results that combine design, data, and business.",
+      title: "Every number has a case behind it.",
+      caseLink: "View the case",
       items: [
-        { label: "Building digital products", suffix: " years" },
-        { label: "AI-powered tools and diagnostics" },
-        { label: "Growth in lead generation", context: "In 2 months · Growth Marketing team strategy" },
-        { label: "Increase in brand recognition" },
+        { label: "Building digital products", suffix: " years", context: "Research, interface, data and AI" },
+        { label: "Post-sale issues", context: "Binamik · 3 months after launch" },
+        { label: "Landing page to WhatsApp conversion", context: "Clint Acquire · 10,722 conversations started" },
+        { label: "Of sales demand on a single landing page", context: "Clint Acquire · operation clicks" },
       ],
     },
     cases: {
       eyebrow: "Cases",
-      title: "Projects built for users, funnels, and teams.",
+      title: "From problem to result, in four projects.",
       ariaPrefix: "View case",
-      picker: {
-        question: "What would you like to explore?",
-        helper: "Pick a path and the first 3 cases reorder. All of them stay available.",
-        showingFor: "Showing first:",
-        edit: "change",
-        reset: "default order",
-        because: "Because you picked",
-        prev: "Previous cases",
-        next: "Next cases",
-        options: {
-          "ux": { label: "UX & Product", desc: "Research, architecture, journeys, prototyping and product decisions." },
-          "ui": { label: "UI & Creative", desc: "Interfaces, visual systems, motion, AI and digital experiences." },
-          "growth": { label: "Growth & Business", desc: "Acquisition, CRO, conversion, metrics and experimentation." },
-        },
-      },
-      labels: { role: "Role", challenge: "Challenge", result: "Result", roleValue: "Product Designer" },
+      more: "See 3 more projects",
+      less: "Show less",
+      moreTitle: "More projects, told as articles",
+      labels: { role: "Role", challenge: "Challenge", result: "Result", delivery: "Delivered", roleValue: "Product Designer" },
       items: [
         {
           project: "Clint Acquire",
@@ -666,13 +645,15 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "GROWTH · CONTENT · LEAD GENERATION",
           body: "Turning WhatsApp's technical changes into identity, blog, landing page, and lead capture connected in one journey.",
-          stats: ["cost per lead", "sign-ups in 4 days", "LP conversion"],
+          imageAlt: "WhatsApp Next landing page with the live sign-up form",
+          stats: ["average engagement", "sign-ups in 4 days", "LP conversion"],
         },
         {
           project: "Servientrega",
           company: "Concept project",
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Turning a parcel's journey into an interactive story with scroll, WebGL, and AI-assisted art direction.",
+          imageAlt: "Servientrega hero with the courier and the title Every delivery carries a story",
           stats: ["stages", "WebGL scene", "languages"],
         },
         {
@@ -680,6 +661,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Binamik",
           specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
           body: "Designing the AI e-commerce that builds tourism itineraries with no schedule conflicts, and the platform that runs the operation behind the sale.",
+          imageAlt: "Binamik Xpert store with Bonito tours and the itinerary summary organized by day",
           stats: ["online sales", "post-sale issues", "task time"],
         },
         {
@@ -687,6 +669,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "UX · UI · DESIGN SYSTEM · MOTION",
           body: "Rebuild Clint's website to sell AI to people who distrust AI, from goals and journey to shipped code.",
+          imageAlt: "Home of the new Clint website with the AI prompt bar",
           stats: ["pages", "logged decisions", "mobile rounds"],
         },
       ],
@@ -924,21 +907,22 @@ export const home: Record<Locale, HomeDictionary> = {
       detailsAriaPrefix: "Ver detalles",
       hint: "Haz clic para ver el contexto",
       hintTouch: "Toca para ver el contexto",
+      caseLink: "Ver el caso",
       items: [
         {
-          metric: "+140%",
-          title: "Generación de leads en 2 meses",
-          desc: "Resultado de una estrategia conjunta del equipo de Growth Marketing. Mi parte: estructuración, pruebas A/B y escalado continuo a través de 58 landing pages de alto rendimiento, diseñadas y validadas iterativamente para optimizar canales de adquisición pagos y orgánicos.",
+          metric: "+22%",
+          title: "Ventas online en 3 meses",
+          desc: "Binamik Xpert: rediseñé el e-commerce con IA que arma itinerarios de turismo sin conflictos de horario. En los 3 meses siguientes al lanzamiento, las ventas online de una agencia de turismo crecieron 22%.",
         },
         {
-          metric: "1.680",
-          title: "Inscripciones al live en 4 días",
-          desc: "WhatsApp Next: una campaña de contenido, landing page y ads llevaron a 1.680 personas a inscribirse al live en 4 días. La landing page convirtió el 25% de las visitas en inscripción.",
+          metric: "−46%",
+          title: "Tiempo de las tareas del equipo",
+          desc: "Binamik Orb: el mapa de cupos muestra la capacidad de cada horario en una sola pantalla. En una prueba de usabilidad con 8 agentes de turismo, el tiempo promedio de las tareas bajó 46%.",
         },
         {
-          metric: "Q1 Hit",
-          title: "Meta cumplida el 20 de ene.",
-          desc: "Probamos hipótesis de growth temprano y ajustamos rápido las páginas de conversión. Así, la meta del trimestre se cumplió el 20 de enero, en los primeros 20 días del año.",
+          metric: "7s → 18s",
+          title: "Interacción media en WhatsApp Next",
+          desc: "Identidad, blog, landing page y anuncios conectados en un mismo recorrido. El tiempo medio de interacción pasó de 7 a 18 segundos, según analytics.",
         },
       ],
     },
@@ -980,34 +964,23 @@ export const home: Record<Locale, HomeDictionary> = {
     },
     metrics: {
       eyebrow: "En números",
-      title: "Resultados que combinan diseño, datos y negocio.",
+      title: "Cada número tiene un caso detrás.",
+      caseLink: "Ver el caso",
       items: [
-        { label: "Construyendo productos digitales", suffix: " años" },
-        { label: "Herramientas y diagnósticos con IA" },
-        { label: "Crecimiento en generación de leads", context: "En 2 meses · estrategia del equipo de Growth Marketing" },
-        { label: "Aumento en reconocimiento de marca" },
+        { label: "Construyendo productos digitales", suffix: " años", context: "Investigación, interfaz, datos e IA" },
+        { label: "Problemas posventa", context: "Binamik · 3 meses después del lanzamiento" },
+        { label: "Conversión de la landing page a WhatsApp", context: "Clint Acquire · 10.722 conversaciones iniciadas" },
+        { label: "De la demanda comercial en una sola landing page", context: "Clint Acquire · clics de la operación" },
       ],
     },
     cases: {
       eyebrow: "Cases",
-      title: "Proyectos pensados para usuarios, funnels y equipos.",
+      title: "Del problema al resultado, en cuatro proyectos.",
       ariaPrefix: "Ver case",
-      picker: {
-        question: "¿Qué te gustaría explorar?",
-        helper: "Elige un camino y los 3 primeros cases se reorganizan. Todos siguen disponibles.",
-        showingFor: "Mostrando primero:",
-        edit: "cambiar",
-        reset: "orden por defecto",
-        because: "Porque elegiste",
-        prev: "Cases anteriores",
-        next: "Siguientes cases",
-        options: {
-          "ux": { label: "UX & Product", desc: "Investigación, arquitectura, journeys, prototipado y decisiones de producto." },
-          "ui": { label: "UI & Creative", desc: "Interfaces, sistemas visuales, motion, IA y experiencias digitales." },
-          "growth": { label: "Growth & Business", desc: "Adquisición, CRO, conversión, métricas y experimentación." },
-        },
-      },
-      labels: { role: "Rol", challenge: "Desafío", result: "Resultado", roleValue: "Product Designer" },
+      more: "Ver 3 proyectos más",
+      less: "Mostrar menos",
+      moreTitle: "Más proyectos, contados como artículo",
+      labels: { role: "Rol", challenge: "Desafío", result: "Resultado", delivery: "Entrega", roleValue: "Product Designer" },
       items: [
         {
           project: "Clint Acquire",
@@ -1035,13 +1008,15 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "GROWTH · CONTENT · LEAD GENERATION",
           body: "Convertir los cambios técnicos de WhatsApp en identidad, blog, landing page y captación conectados en un mismo recorrido.",
-          stats: ["costo por lead", "inscripciones en 4 días", "conversión de la LP"],
+          imageAlt: "Landing page de WhatsApp Next con el formulario de inscripción al live",
+          stats: ["interacción media", "inscripciones en 4 días", "conversión de la LP"],
         },
         {
           project: "Servientrega",
           company: "Proyecto conceptual",
           specialty: "UI · AI · MOTION · CREATIVE TECHNOLOGY",
           body: "Convertir el recorrido de un envío en una narrativa interactiva, con scroll, WebGL y dirección de arte apoyada por IA.",
+          imageAlt: "Hero de Servientrega con el repartidor y el título Cada entrega lleva una historia",
           stats: ["etapas", "escena WebGL", "idiomas"],
         },
         {
@@ -1049,6 +1024,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Binamik",
           specialty: "UX RESEARCH · AI · DESIGN SYSTEM",
           body: "Diseñar el e-commerce con IA que arma itinerarios de turismo sin conflictos de horario y la plataforma que organiza la operación detrás de la venta.",
+          imageAlt: "Tienda de Binamik Xpert con paseos de Bonito y el resumen del itinerario organizado por día",
           stats: ["ventas online", "posventa", "tiempo de tarea"],
         },
         {
@@ -1056,6 +1032,7 @@ export const home: Record<Locale, HomeDictionary> = {
           company: "Clint",
           specialty: "UX · UI · DESIGN SYSTEM · MOTION",
           body: "Rehacer el sitio de Clint para venderle IA a quien desconfía de la IA, del objetivo y el recorrido al código publicado.",
+          imageAlt: "Home del nuevo sitio de Clint con la barra de pedido para la IA",
           stats: ["páginas", "decisiones registradas", "rondas móviles"],
         },
       ],

@@ -27,7 +27,7 @@ export default function CaseServientregaPage() {
       <SvOthers />
       <SvOutro />
       <SvCta />
-      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/acquire" />
+      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/whatsapp-next" />
       </main>
       <CaseFooter />
     </div>

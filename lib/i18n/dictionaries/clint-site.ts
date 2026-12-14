@@ -248,9 +248,9 @@ const pt = {
     body: "O dono de uma pequena empresa não compra o algoritmo. Compra a certeza de que vai funcionar com ele. Escrever o porquê de cada escolha foi o que deixou um designer sozinho desenhar, construir e auditar o site inteiro sem perder o fio.",
   },
   nextCase: {
-    eyebrow: "Ver outro case",
-    title: "01 · Acquire: projetando a jornada de aquisição da Clint.",
-    description: "CRO e Product Design transformando pontos de contato em conversão.",
+    eyebrow: "Próximo case",
+    title: "Servientrega",
+    description: "A jornada de uma encomenda contada com scroll, WebGL e direção de arte apoiada por IA.",
   },
 };
 
@@ -502,9 +502,9 @@ const en: ClintSiteDictionary = {
     body: "A small business owner does not buy the algorithm. They buy the certainty that it will work for them. Writing down the why of every choice is what let one designer design, build and audit the whole site without losing the thread.",
   },
   nextCase: {
-    eyebrow: "See another case",
-    title: "01 · Acquire: designing Clint's acquisition journey.",
-    description: "CRO and Product Design turning touchpoints into conversion.",
+    eyebrow: "Next case",
+    title: "Servientrega",
+    description: "A parcel's journey told with scroll, WebGL and AI-assisted art direction.",
   },
 };
 
@@ -754,9 +754,9 @@ const es: ClintSiteDictionary = {
     body: "El dueño de una pequeña empresa no compra el algoritmo. Compra la certeza de que le va a funcionar. Escribir el porqué de cada elección fue lo que permitió que un diseñador solo diseñara, construyera y auditara todo el sitio sin perder el hilo.",
   },
   nextCase: {
-    eyebrow: "Ver otro caso",
-    title: "01 · Acquire: diseñando el recorrido de adquisición de Clint.",
-    description: "CRO y Product Design convirtiendo puntos de contacto en conversión.",
+    eyebrow: "Próximo caso",
+    title: "Servientrega",
+    description: "El recorrido de una encomienda contado con scroll, WebGL y dirección de arte apoyada por IA.",
   },
 };
 

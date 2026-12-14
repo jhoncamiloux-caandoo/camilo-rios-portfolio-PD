@@ -168,7 +168,7 @@ export function WnResults() {
             </div>
             <div className="flex flex-col items-start gap-2 md:items-end md:text-right">
               <span className="font-sans text-sm font-semibold uppercase tracking-[0.18em] text-[#9bada1]">{c.cplLabel}</span>
-              <span className="font-display text-7xl font-semibold leading-none tracking-tight text-[#87ff0b] md:text-9xl">{c.cplValue}</span>
+              <span className="whitespace-nowrap font-display text-6xl font-semibold leading-none tracking-tight text-[#87ff0b] md:text-7xl lg:text-8xl">{c.cplValue}</span>
             </div>
           </div>
         </Reveal>

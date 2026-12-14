@@ -25,7 +25,7 @@ export default function CaseBinamikPage() {
       <BkPlatform />
       <BkResults />
       <BkLearning />
-      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/acquire" />
+      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/clint-site" />
       </main>
       <CaseFooter />
     </div>

@@ -40,7 +40,7 @@ export default function CaseClintSitePage() {
         <CsMobile />
         <CsNext />
         <CsLearning />
-        <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/acquire" />
+        <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/servientrega" />
       </main>
       <CaseFooter />
     </div>

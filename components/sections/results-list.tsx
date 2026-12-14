@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { BarChart3, TrendingUp, ShieldCheck, Plus, MousePointerClick } from "lucide-react";
+import Link from "next/link";
+import { TrendingUp, Timer, Clock, Plus, MousePointerClick, ArrowRight } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -18,15 +19,21 @@ type Result = {
   title: string;
   desc: string;
   icon: LucideIcon;
+  href: string;
 };
 
-const resultIcons: LucideIcon[] = [BarChart3, TrendingUp, ShieldCheck];
+// Cada resultado abre o contexto e leva ao case de onde ele veio
+const resultBase: { icon: LucideIcon; href: string }[] = [
+  { icon: TrendingUp, href: "/cases/binamik" },
+  { icon: Timer, href: "/cases/binamik" },
+  { icon: Clock, href: "/cases/whatsapp-next" },
+];
 
 export function ResultsList() {
   const { t } = useLocale();
   const results: Result[] = t.home.resultsList.items.map((item, i) => ({
     ...item,
-    icon: resultIcons[i],
+    ...resultBase[i],
   }));
   const [selected, setSelected] = useState<Result | null>(null);
   const reduce = useReducedMotion();
@@ -81,7 +88,7 @@ export function ResultsList() {
                 </span>
 
                 <span className="flex min-w-0 items-baseline gap-2.5">
-                  <span className="font-display text-lg font-bold leading-none text-[#262628] transition-colors duration-300 group-hover:text-primary">
+                  <span className="whitespace-nowrap font-display text-lg font-bold leading-none text-[#262628] transition-colors duration-300 group-hover:text-primary">
                     {item.metric}
                   </span>
                   <span className="truncate text-sm text-[#6b6b70]">
@@ -135,6 +142,13 @@ export function ResultsList() {
                   {selected.desc}
                 </DialogDescription>
               </DialogHeader>
+              <Link
+                href={selected.href}
+                className="group inline-flex w-fit items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
+              >
+                {t.home.resultsList.caseLink}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
             </motion.div>
           )}
         </DialogContent>

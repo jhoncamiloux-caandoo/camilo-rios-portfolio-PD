@@ -301,7 +301,7 @@ function VisualMeasure() {
   // Resultados reais dos cases
   const bars = [
     { label: "WhatsApp Next · conversão da LP", value: "25%", pct: 25 },
-    { label: "Geração de leads em 2 meses", value: "+140%", pct: 100 },
+    { label: "Clint Acquire · conversão da LP", value: "37%", pct: 37 },
   ];
   return (
     <div className="flex h-full flex-col justify-center gap-7 p-8">
@@ -328,8 +328,8 @@ function VisualMeasure() {
           <p className="text-[11px] text-white/60">inscrições na live em 4 dias</p>
         </div>
         <div className="rounded-xl border border-primary/30 bg-primary/10 px-4 py-3">
-          <p className="font-display text-xl font-semibold text-white">R$ 8</p>
-          <p className="text-[11px] text-primary-light">custo por lead</p>
+          <p className="font-display text-xl font-semibold text-white">7s → 18s</p>
+          <p className="text-[11px] text-primary-light">engajamento médio</p>
         </div>
       </div>
     </div>

@@ -155,9 +155,9 @@ const pt = {
     body: "Está em fazer a pessoa confiar no que ele decide: mostrar o porquê, avisar antes do erro e deixar a decisão final com quem compra.",
   },
   nextCase: {
-    eyebrow: "Ver outro case",
-    title: "01 · Acquire: projetando a jornada de aquisição da Clint.",
-    description: "CRO e Product Design transformando pontos de contato em conversão.",
+    eyebrow: "Próximo case",
+    title: "Site Clint 2026",
+    description: "Vender IA para quem desconfia de IA: do objetivo e da jornada ao código publicado.",
   },
 };
 
@@ -315,9 +315,9 @@ const en: BinamikDictionary = {
     body: "It's in making people trust what it decides: showing why, warning before the mistake and leaving the final decision to the buyer.",
   },
   nextCase: {
-    eyebrow: "See another case",
-    title: "01 · Acquire: designing Clint's acquisition journey.",
-    description: "CRO and Product Design turning touchpoints into conversion.",
+    eyebrow: "Next case",
+    title: "Clint Website 2026",
+    description: "Selling AI to people who distrust AI: from goals and journey to shipped code.",
   },
 };
 
@@ -473,9 +473,9 @@ const es: BinamikDictionary = {
     body: "Está en lograr que la persona confíe en lo que decide: mostrar el porqué, avisar antes del error y dejar la decisión final a quien compra.",
   },
   nextCase: {
-    eyebrow: "Ver otro caso",
-    title: "01 · Acquire: diseñando el recorrido de adquisición de Clint.",
-    description: "CRO y Product Design convirtiendo puntos de contacto en conversión.",
+    eyebrow: "Próximo caso",
+    title: "Sitio Clint 2026",
+    description: "Vender IA a quien desconfía de la IA: del objetivo y el recorrido al código publicado.",
   },
 };
 
