@@ -83,6 +83,7 @@ ${R} .wipeDown{clip-path:inset(-4% -4% calc((1 - var(--e)) * 100%) -4%)}
 ${R} .iris{clip-path:circle(calc(var(--e) * 72%) at 50% 50%)}
 ${R} .mark{transform:scaleX(var(--e));transform-box:fill-box;transform-origin:0 50%}
 ${R} .from{opacity:clamp(0,calc(var(--k) * 6),1);transform:translate(calc((1 - var(--e)) * var(--dx,0) * 1px),calc((1 - var(--e)) * var(--dy,0) * 1px))}
+${R} .move{transform:translate(calc((1 - var(--e)) * var(--dx,0) * 1px),calc((1 - var(--e)) * var(--dy,0) * 1px))}
 ${R} .along{offset-rotate:0deg;offset-distance:calc(var(--k) * 100%)}
 ${R} .lit{opacity:var(--d)}
 ${R} .dim{opacity:calc(1 - var(--d))}

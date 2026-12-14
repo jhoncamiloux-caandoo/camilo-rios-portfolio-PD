@@ -15,6 +15,7 @@ export default function CaseServientregaPage() {
     // overflow-x-clip (e não hidden) para não quebrar as seções sticky
     <div className="relative min-h-screen overflow-x-clip bg-[#07080b] text-white">
       <CaseHeader label={c.nav.label} />
+      <main id="conteudo">
       <SvHero />
       <SvConcept />
       <SvVisual />
@@ -26,7 +27,8 @@ export default function CaseServientregaPage() {
       <SvOthers />
       <SvOutro />
       <SvCta />
-      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/acquire" />
+      <NextCase eyebrow={c.nextCase.eyebrow} title={c.nextCase.title} description={c.nextCase.description} href="/cases/whatsapp-next" />
+      </main>
       <CaseFooter />
     </div>
   );

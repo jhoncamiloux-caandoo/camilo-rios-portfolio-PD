@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { useLocale } from "@/lib/i18n/locale-context";
 
 type Metric = {
@@ -10,13 +12,15 @@ type Metric = {
   suffix: string;
   label: string;
   context?: string;
+  href?: string;
 };
 
 const metricsBase: Omit<Metric, "label">[] = [
+  // Cada número leva ao case que explica de onde ele veio
   { value: 10, prefix: "+", suffix: " anos" },
-  { value: 15, prefix: "+", suffix: "" },
-  { value: 140, prefix: "+", suffix: "%" },
-  { value: 40, prefix: "+", suffix: "%" },
+  { value: 30, prefix: "−", suffix: "%", href: "/cases/binamik" },
+  { value: 37, suffix: "%", href: "/cases/acquire" },
+  { value: 79, suffix: "%", href: "/cases/acquire" },
 ];
 
 function Counter({ metric }: { metric: Metric }) {
@@ -92,9 +96,19 @@ export function Metrics() {
                 <Counter metric={metric} />
               </p>
               <p className="text-sm leading-relaxed text-white/60">{metric.label}</p>
-              {metric.context && (
-                <p className="text-xs font-medium leading-relaxed text-primary-light">{metric.context}</p>
-              )}
+              {metric.context &&
+                (metric.href ? (
+                  <Link
+                    href={metric.href}
+                    aria-label={`${t.home.metrics.caseLink}: ${metric.context}`}
+                    className="group w-fit rounded text-xs font-medium leading-relaxed text-primary-light underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
+                  >
+                    {metric.context}
+                    <ArrowUpRight className="ml-1 inline-block h-3.5 w-3.5 align-[-3px] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <p className="text-xs font-medium leading-relaxed text-white/50">{metric.context}</p>
+                ))}
             </motion.div>
           ))}
         </div>

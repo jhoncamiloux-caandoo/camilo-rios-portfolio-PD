@@ -81,7 +81,7 @@ export function WnHero() {
               </div>
             ))}
             <div className="flex items-center gap-3 bg-[#87ff0b]/[0.08] p-5">
-              <span className="font-display text-3xl font-semibold text-[#87ff0b]">{c.cplValue}</span>
+              <span className="whitespace-nowrap font-display text-3xl font-semibold text-[#87ff0b]">{c.cplValue}</span>
               <span className="max-w-[9rem] font-sans text-xs leading-snug text-[#c8d6cc]">{c.cplLabel}</span>
             </div>
           </dl>

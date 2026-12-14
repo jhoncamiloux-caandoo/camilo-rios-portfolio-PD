@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { CALENDAR_URL, RESUME_URL } from "@/lib/links";
 import { useLocale } from "@/lib/i18n/locale-context";
+import { SkipLink } from "@/components/skip-link";
 
 type Theme = "light" | "dark";
 
@@ -82,6 +83,8 @@ export function Header() {
   const dark = theme === "dark" && !menuOpen;
 
   return (
+    <>
+    <SkipLink />
     <header
       ref={headerRef}
       className={`${forceLight && !menuOpen ? "force-light " : ""}fixed inset-x-0 top-0 z-30 border-b backdrop-blur-xl transition-colors duration-300 ${
@@ -208,5 +211,6 @@ export function Header() {
         )}
       </AnimatePresence>
     </header>
+    </>
   );
 }

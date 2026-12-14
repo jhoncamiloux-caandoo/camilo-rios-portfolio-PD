@@ -15,7 +15,7 @@ import { Testimonials } from "@/components/sections/testimonials";
 
 export default function Home() {
   return (
-    <main>
+    <main id="conteudo">
       <Hero />
       <Companies />
       <Impact />

@@ -41,7 +41,7 @@ export default function BlogPage() {
     <div className="min-h-screen bg-canvas text-ink">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumb, blog]) }} />
       <CaseHeader label="Blog" />
-      <main className="container pb-24 pt-28 md:pt-36">
+      <main id="conteudo" className="container pb-24 pt-28 md:pt-36">
         <nav aria-label="Breadcrumb" className="mb-8 text-sm text-ink/60">
           <Link href="/" className="hover:text-link"><L pt="Início" en="Home" es="Inicio" /></Link> <span aria-hidden="true">/</span> <span aria-current="page">Blog</span>
         </nav>

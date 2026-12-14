@@ -125,8 +125,8 @@ const pt = {
   },
   nextCase: {
     eyebrow: "Próximo case",
-    title: "Clint Acquire",
-    description: "Do lado oposto do espectro: CRO, dados e uma landing page que virou o principal canal de aquisição.",
+    title: "WhatsApp Next",
+    description: "Mudanças técnicas do WhatsApp viraram identidade, blog, landing page e captação na mesma jornada.",
   },
 };
 
@@ -255,8 +255,8 @@ const en: ServientregaDictionary = {
   },
   nextCase: {
     eyebrow: "Next case",
-    title: "Clint Acquire",
-    description: "The other end of the spectrum: CRO, data, and a landing page that became the main acquisition channel.",
+    title: "WhatsApp Next",
+    description: "WhatsApp's technical changes turned into identity, blog, landing page and lead capture in one journey.",
   },
 };
 
@@ -382,9 +382,9 @@ const es: ServientregaDictionary = {
     statement: "El diseño digital puede ser más que una interfaz. Puede guiar, explicar e involucrar.",
   },
   nextCase: {
-    eyebrow: "Próximo case",
-    title: "Clint Acquire",
-    description: "El otro extremo del espectro: CRO, datos y una landing page que se volvió el principal canal de adquisición.",
+    eyebrow: "Próximo caso",
+    title: "WhatsApp Next",
+    description: "Los cambios técnicos de WhatsApp se volvieron identidad, blog, landing page y captación en un mismo recorrido.",
   },
 };
 

@@ -1,0 +1,153 @@
+{
+  "slug": "clint-intelligence-agentes-de-ia-atendimento",
+  "title": "Clint Intelligence: AI agents in customer service without taking control away from the people who use them",
+  "description": "How we designed AI agents for Clint's customer service where AI recommends, people decide, and staying in control never becomes cognitive load.",
+  "summary": [
+    "At Clint, the challenge was to bring AI agents into WhatsApp customer service without making the product more complicated.",
+    "The core rule of the project was simple: AI recommends and the person decides, approving, editing or rejecting before anything reaches the customer.",
+    "Every AI state got its own interface decision, and each agent's autonomy depends on risk: routine tasks go straight through, higher-risk decisions still go through a person.",
+    "The averages Clint itself shares with its customers include 21x higher chance of qualifying and +30% meetings booked in the conversation, the result of work by designers, engineering and per-client setup."
+  ],
+  "related": {
+    "title": "Binamik Xpert & Orb",
+    "body": "Another case with AI at the center of the experience: a travel e-commerce where AI builds itineraries with no schedule conflicts."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Adding AI to a product is easy. The hard part is doing it without making the product more complicated than it was before. That was the problem I faced at Clint, as one of the two product designers on the project: bringing AI agents into customer service without taking away people's control over what reaches the customer."
+    },
+    {
+      "type": "h2",
+      "text": "The context: sales that happen on WhatsApp"
+    },
+    {
+      "type": "p",
+      "text": "Clint is a CRM platform, the system where a company organizes its contacts, conversations and deals. It serves businesses that sell through WhatsApp: clinics, real estate agencies, schools, gyms and many other kinds of business."
+    },
+    {
+      "type": "p",
+      "text": "The project was to bring AI agents into that operation. An AI agent, here, is an assistant that reads the conversation, understands where the customer is in the process and suggests or carries out the next step. Two of us, both product designers, defined how these agents behave, working side by side with the engineering team."
+    },
+    {
+      "type": "h2",
+      "text": "The problem: AI that complicates instead of simplifying"
+    },
+    {
+      "type": "p",
+      "text": "The most common way to add AI to a product follows a short path. The user writes a prompt, which is a text instruction. The AI processes it. A result comes out. Between the AI and the result sits a question mark: nobody knows why that answer came back, or what happens if it's wrong."
+    },
+    {
+      "type": "p",
+      "text": "That weighs on both sides. For the business, every WhatsApp conversation is a potential sale, and a wrong reply sent without review goes straight to the customer. For the people using it, like a clinic's front desk or a salesperson, a tool that asks for well-written instructions and needs everything double-checked becomes more work, not less."
+    },
+    {
+      "type": "quote",
+      "text": "AI shouldn't add complexity to the product it was supposed to simplify."
+    },
+    {
+      "type": "p",
+      "text": "That sentence sums up the project's yardstick. Every decision below starts from it."
+    },
+    {
+      "type": "h2",
+      "text": "What I did: the key decisions"
+    },
+    {
+      "type": "p",
+      "text": "Instead of user, prompt, AI and result, we designed a longer but clearer sequence: intent, context, AI, recommendation, human validation, action and feedback. Each step exists to clear up a question in the user's head. These are the decisions behind that sequence, with the reason for each one."
+    },
+    {
+      "type": "p",
+      "lead": "1. Every AI state has an interface decision.",
+      "text": "We mapped eight states, from the user's intent to the feedback that improves the next cycle. When the interface doesn't show what state the AI is in, the user is left guessing. And guessing is cognitive load, the mental effort of figuring out what's going on. The eight states:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Input: the person describes what they need in plain language, with no form and no technical fields.",
+        "Context: the system gathers the conversation history, CRM data and funnel stage before replying.",
+        "Processing: the model reads the intent and decides which action, agent or flow applies.",
+        "Result: what comes out is a recommendation, never an irreversible action taken on its own.",
+        "Confidence and explanation: the interface shows why that recommendation appeared, not just what to do.",
+        "Human validation: the salesperson approves, edits or rejects before anything goes to the customer.",
+        "Action: only after validation is the message sent, the meeting booked or the deal moved forward.",
+        "Feedback: the outcome of the action goes back to the model and refines the next recommendation."
+      ]
+    },
+    {
+      "type": "p",
+      "lead": "2. AI recommends. The user decides.",
+      "text": "This is the principle known as human in the loop: a person stays in the decision loop. No automation acts on its own on the salesperson's behalf. AI speeds up the decision, but it doesn't replace human judgment. In practice, this became three clear paths for every suggestion: approve, edit or reject. Editing is what makes the difference, because the person keeps what the AI got right without starting from scratch."
+    },
+    {
+      "type": "p",
+      "lead": "3. Show the why, not just the what.",
+      "text": "A recommendation with no explanation asks for a leap of faith. That's why the interface shows why the suggestion appeared. When people can check the reasoning, they trust it sooner and also notice sooner when the AI got it wrong."
+    },
+    {
+      "type": "p",
+      "lead": "4. Autonomy that matches the risk.",
+      "text": "Asking for confirmation on everything is tiring too. So each agent's level of autonomy depends on the situation: routine tasks go straight through, higher-risk decisions still go through a person. Six criteria guided that balance: control, transparency, trust, feedback, error and reversibility, meaning the ability to undo."
+    },
+    {
+      "type": "p",
+      "lead": "5. Everything happens on the same screen.",
+      "text": "Picture a clinic. A patient messages on WhatsApp and the message lands on the same screen the front desk works on, with no switching tabs and no phone in hand. The contact automatically becomes a card in the CRM. Aura, Clint's AI copilot, reads the conversation and gets the next task ready. The patient picks a time and the card moves to Booked. The dashboards show the operation in plain language: who booked, who came, who missed. Switching tools is where information gets lost, so the idea was to remove those switches."
+    },
+    {
+      "type": "p",
+      "lead": "6. One architecture, ten roles.",
+      "text": "The same system that follows the sales conversation covers nine other fronts of the operation: service agent, pre-sales, salesperson, consultant, collections, support, reception, follow-up, post-sale and satisfaction research. They all keep the same human control over every decision, and each agent is tested and set up before going live. A single control pattern means that whoever learns to use one agent already understands the others."
+    },
+    {
+      "type": "h2",
+      "text": "The result"
+    },
+    {
+      "type": "p",
+      "text": "Before the numbers, an important caveat. They are averages that the Clint platform itself shares with its customers, not something I measured. And they aren't the work of one person: each agent's behavior was designed by the designers, built by the engineering team and set up case by case with the data each client brought during onboarding. With that source made clear, these are the averages:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "21x higher chance of qualifying a lead. Qualifying means confirming that a contact has the interest and profile to buy.",
+        "60% of sales after the fifth contact.",
+        "+30% meetings booked within the conversation itself.",
+        "+10% revenue that was already being lost."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "My part in this story was the experience: making AI understandable, actionable and controllable for the people who use it every day."
+    },
+    {
+      "type": "h2",
+      "text": "What I learned"
+    },
+    {
+      "type": "p",
+      "lead": "Good AI explains itself.",
+      "text": "A correct answer nobody understands is worth less than a clear recommendation the person can check."
+    },
+    {
+      "type": "p",
+      "lead": "Control isn't friction.",
+      "text": "Approving, editing or rejecting takes seconds. Fixing a wrong message that has already reached the customer takes much longer."
+    },
+    {
+      "type": "p",
+      "lead": "Risk sets the autonomy.",
+      "text": "The right question isn't whether AI can act on its own, but in which situations it can. Routine work and risky decisions call for different treatment."
+    },
+    {
+      "type": "p",
+      "lead": "AI design is a team effort.",
+      "text": "An agent's behavior starts in design, comes to life in engineering and only really works once it's tuned to each client's data. None of these parts solves it alone."
+    },
+    {
+      "type": "p",
+      "text": "If I had to sum up the project in one line, it would be this: AI should take work off people's plates, never take the decision out of their hands."
+    }
+  ]
+}
