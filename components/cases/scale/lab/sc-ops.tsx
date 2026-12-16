@@ -23,7 +23,7 @@ function SbButton({ v, label }: { v: Variant; label: string }) {
   );
 }
 
-export function ScOps() {
+export function ScOps({ embedded = false, part }: { embedded?: boolean; part?: "flow" | "gov" } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.ops;
   const g = t.scale.ch07;
@@ -33,7 +33,7 @@ export function ScOps() {
   // Fluxo: o scroll acende cada etapa
   const flowRef = useRef<HTMLDivElement>(null);
   const [step, setStep] = useState(reduce ? c.flow.length - 1 : 0);
-  const { scrollYProgress } = useScroll({ target: flowRef, offset: ["start 0.85", "end 0.35"] });
+  const { scrollYProgress } = useScroll({ target: part === "gov" ? undefined : flowRef, offset: ["start 0.85", "end 0.35"] });
   useMotionValueEvent(scrollYProgress, "change", (v) => {
     if (!reduce) setStep(Math.min(c.flow.length - 1, Math.floor(v * c.flow.length)));
   });
@@ -45,15 +45,18 @@ export function ScOps() {
   const maxDebt = Math.max(...g.debtRows.map((r) => r.primitives + r.colors));
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-[#0A0A0A] py-24 text-white md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
-        </div>
+    <section aria-label={c.ariaLabel} className={embedded ? "text-white" : "bg-[#0A0A0A] py-24 text-white md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         {/* Figma → … → Product */}
+        {part !== "gov" && (
         <div ref={flowRef} className="mt-12">
           <ol className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
             {c.flow.map((f, i) => (
@@ -110,6 +113,8 @@ export function ScOps() {
           </div>
         </div>
 
+        )}
+        {part !== "flow" && (
         <div className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {/* Governança */}
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
@@ -123,7 +128,7 @@ export function ScOps() {
                   </div>
                   <button type="button" onClick={() => setGov(i)} className="-mt-1 pb-4 text-left">
                     <span className={`font-mono text-sm ${gov === i ? "text-white" : "text-white/60"}`}>{s.label}</span>
-                    {gov === i && (
+                    {(embedded || gov === i) && (
                       <motion.span initial={reduce ? false : { opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} className="mt-1 block text-xs leading-relaxed text-white/70">
                         {s.desc}
                         <span className="mt-1 block text-[#A48BFF]">
@@ -180,7 +185,8 @@ export function ScOps() {
             <p className="mt-4 text-xs leading-relaxed text-white/70">{g.debtDescription}</p>
           </div>
         </div>
-        <p className="mt-10 text-center font-display text-2xl font-semibold md:text-3xl">{c.debtMessage}</p>
+        )}
+        {!embedded && <p className="mt-10 text-center font-display text-2xl font-semibold md:text-3xl">{c.debtMessage}</p>}
       </div>
     </section>
   );

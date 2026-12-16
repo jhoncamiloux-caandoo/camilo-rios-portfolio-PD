@@ -9,7 +9,7 @@ const VIDEO_ID = "g22oso2dm9Y";
 const STEP_ICONS: LucideIcon[] = [Bot, LayoutTemplate, Clapperboard, Sparkles];
 
 // Carrega o iframe do YouTube só no clique: evita ~1MB de JS de terceiros no load da página.
-function LiteYouTube({ title }: { title: string }) {
+export function LiteYouTube({ title }: { title: string }) {
   const [playing, setPlaying] = useState(false);
   return (
     <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-black/[0.07] bg-[#0A0A0A] shadow-[0_24px_60px_-28px_rgba(10,10,10,0.45)]">

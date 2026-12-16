@@ -3,14 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { CATEGORIES, type Category, type Post } from "@/lib/blog/posts";
+import { CATEGORIES, type Category } from "@/lib/blog/categories";
+import type { PostCard } from "@/lib/blog/posts";
 import { CoverArt } from "@/components/blog/visuals-kit";
 import { CATEGORY_I18N, DATE_LOCALE, useBlogIndex } from "@/components/blog/i18n";
 import { useLocale } from "@/lib/i18n/locale-context";
 
 const ALL = "all" as const;
 
-export function BlogList({ posts }: { posts: Post[] }) {
+export function BlogList({ posts }: { posts: PostCard[] }) {
   const [cat, setCat] = useState<Category | typeof ALL>(ALL);
   const { locale } = useLocale();
   const idx = useBlogIndex();

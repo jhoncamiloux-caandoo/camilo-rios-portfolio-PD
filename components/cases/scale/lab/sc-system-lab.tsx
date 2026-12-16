@@ -13,7 +13,7 @@ import { Ch05Components } from "@/components/cases/scale/ch-05-components";
 type Tab = "components" | "spacing" | "anatomy" | "clint";
 const SCALE = [4, 8, 12, 16, 24, 32, 48, 64, 96];
 
-function Spacing() {
+export function Spacing() {
   const { t } = useLocale();
   const c = t.scaleLab.lab.spacing;
   const reduce = useReducedMotion();

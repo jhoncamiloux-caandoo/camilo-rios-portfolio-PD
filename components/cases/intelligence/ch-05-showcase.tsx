@@ -9,7 +9,7 @@ import "./pd.css";
 
 // Demo do produto guiada pelo scroll (portada de clinicas-theta.vercel.app). O motor é JS puro;
 // aqui ele recebe o nó raiz e os textos do idioma, e é recriado quando o idioma muda.
-export function Ch05Showcase() {
+export function Ch05Showcase({ embedded = false }: { embedded?: boolean } = {}) {
   const { t, locale } = useLocale();
   const c = t.intelligence.ch05;
   const root = useRef<HTMLElement>(null);
@@ -20,20 +20,22 @@ export function Ch05Showcase() {
   }, [locale, c.demo]);
 
   return (
-    <section ref={root} className="pd relative bg-white pt-28 md:pt-40" aria-label={c.ariaLabel}>
-      <div className="container">
-        <div className="mx-auto flex max-w-2xl flex-col items-center gap-6 text-center">
-          <Eyebrow>{c.eyebrow}</Eyebrow>
-          <BlurTitle
-            text={c.title}
-            className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-[#0A0A0A] md:text-5xl"
-          />
-          <p className="max-w-xl font-sans text-base leading-relaxed text-[#0A0A0A]/65">{c.description}</p>
-          <p className="max-w-xl rounded-full border border-black/[0.08] bg-[#F8F8F8] px-4 py-2 font-sans text-xs leading-relaxed text-[#0A0A0A]/65">
-            {c.nicheNote}
-          </p>
+    <section ref={root} className={`pd relative bg-white ${embedded ? "" : "pt-28 md:pt-40"}`} aria-label={c.ariaLabel}>
+      {!embedded && (
+        <div className="container">
+          <div className="mx-auto flex max-w-2xl flex-col items-center gap-6 text-center">
+            <Eyebrow>{c.eyebrow}</Eyebrow>
+            <BlurTitle
+              text={c.title}
+              className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-[#0A0A0A] md:text-5xl"
+            />
+            <p className="max-w-xl font-sans text-base leading-relaxed text-[#0A0A0A]/65">{c.description}</p>
+            <p className="max-w-xl rounded-full border border-black/[0.08] bg-[#F8F8F8] px-4 py-2 font-sans text-xs leading-relaxed text-[#0A0A0A]/65">
+              {c.nicheNote}
+            </p>
+          </div>
         </div>
-      </div>
+      )}
 
       <div className="pd-track">
         <div className="pd-sticky">
@@ -63,18 +65,20 @@ export function Ch05Showcase() {
         </div>
       </div>
 
-      <Reveal className="container flex flex-col items-center gap-4 pb-24 pt-10 text-center md:pb-32">
-        <p className="max-w-lg font-sans text-sm leading-relaxed text-[#0A0A0A]/65 md:text-base">{c.ctaText}</p>
-        <a
-          href="https://clinicas-theta.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 font-sans text-sm font-semibold text-white transition-colors hover:bg-[#7447FF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-        >
-          {c.ctaButton}
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-        </a>
-      </Reveal>
+      {!embedded && (
+        <Reveal className="container flex flex-col items-center gap-4 pb-24 pt-10 text-center md:pb-32">
+          <p className="max-w-lg font-sans text-sm leading-relaxed text-[#0A0A0A]/65 md:text-base">{c.ctaText}</p>
+          <a
+            href="https://clinicas-theta.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 font-sans text-sm font-semibold text-white transition-colors hover:bg-[#7447FF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            {c.ctaButton}
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+        </Reveal>
+      )}
     </section>
   );
 }

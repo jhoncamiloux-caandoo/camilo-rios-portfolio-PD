@@ -300,8 +300,8 @@ function VisualDefine() {
 function VisualMeasure() {
   // Resultados reais dos cases
   const bars = [
+    { label: "Binamik · vendas online em 3 meses", value: "+22%", pct: 22 },
     { label: "WhatsApp Next · conversão da LP", value: "25%", pct: 25 },
-    { label: "Clint Acquire · conversão da LP", value: "37%", pct: 37 },
   ];
   return (
     <div className="flex h-full flex-col justify-center gap-7 p-8">

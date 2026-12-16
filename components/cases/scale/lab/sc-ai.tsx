@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { ArrowUp, Check, Lightbulb, Loader2, RotateCcw, Sparkles } from "lucide-react";
 import { useLocale } from "@/lib/i18n/locale-context";
 
@@ -23,7 +23,7 @@ function StatusChip({ phase }: { phase: Phase }) {
   );
 }
 
-function ContextCompare() {
+export function ContextCompare({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.ai;
   const reduce = useReducedMotion();
@@ -35,7 +35,7 @@ function ContextCompare() {
     { bg: "#3739ad", r: 6, w: "85%" },
   ];
   return (
-    <div className="mt-16">
+    <div className={embedded ? "" : "mt-16"}>
       <h3 className="font-display text-2xl font-semibold text-white md:text-3xl">{c.contextTitle}</h3>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/70">{c.contextBody}</p>
       <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -77,7 +77,7 @@ function ContextCompare() {
   );
 }
 
-export function ScAi() {
+export function ScAi({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.ai;
   const reduce = useReducedMotion();
@@ -85,6 +85,8 @@ export function ScAi() {
   const [phase, setPhase] = useState<Phase>("idle");
   const [shown, setShown] = useState(0);
   const timers = useRef<number[]>([]);
+  const root = useRef<HTMLElement>(null);
+  const seen = useInView(root, { once: true, amount: 0.5 });
 
   useEffect(() => setText(c.promptDefault), [c.promptDefault]);
   useEffect(() => () => timers.current.forEach(clearTimeout), []);
@@ -104,6 +106,11 @@ export function ScAi() {
     c.steps.forEach((_, i) => at(1100 + i * 650, () => setShown(i + 1)));
     at(1100 + c.steps.length * 650, () => setPhase("complete"));
   };
+  // No artigo, a demonstração começa sozinha quando aparece na tela.
+  useEffect(() => {
+    if (embedded && seen) run();
+  }, [embedded, seen]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const reset = () => {
     timers.current.forEach(clearTimeout);
     setPhase("idle");
@@ -111,13 +118,15 @@ export function ScAi() {
   };
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-[#0A0A0A] py-24 text-white md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
-        </div>
+    <section ref={root} aria-label={c.ariaLabel} className={embedded ? "text-white" : "bg-[#0A0A0A] py-24 text-white md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
           {/* AI Prompt */}
@@ -210,7 +219,7 @@ export function ScAi() {
           </div>
         </div>
 
-        <ContextCompare />
+        {!embedded && <ContextCompare />}
       </div>
     </section>
   );

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { ease, Eyebrow, BlurTitle, Reveal } from "@/components/case-lp/case-primitives";
 import { useLocale } from "@/lib/i18n/locale-context";
 
-function LineChart() {
+export function LineChart() {
   return (
     <svg viewBox="0 0 320 140" className="w-full" aria-hidden="true">
       {[35, 70, 105].map((y) => (
@@ -39,7 +39,7 @@ function LineChart() {
   );
 }
 
-function Heatmap() {
+export function Heatmap() {
   const spots = [
     { x: "18%", y: "22%", s: 72, o: 0.5 },
     { x: "58%", y: "30%", s: 96, o: 0.65 },

@@ -2,15 +2,8 @@
    Cada artigo é uma lista de blocos. Blocos "visual" apontam para um SVG
    animado em components/blog/visuals.tsx que explica a ideia do trecho. */
 
-export type Category = "ux" | "ai" | "growth" | "ds" | "career";
-
-export const CATEGORIES: Record<Category, string> = {
-  ux: "Product Design & UX",
-  ai: "AI + Design",
-  growth: "Growth & CRO",
-  ds: "Design Systems",
-  career: "Carreira",
-};
+import type { Category } from "./categories";
+export { CATEGORIES, type Category } from "./categories";
 
 export type Block =
   | { type: "h2"; text: string }
@@ -22,6 +15,8 @@ export type Block =
   | { type: "video"; items: import("@/components/blog/blog-video").VideoItem[]; caption?: string }
   | { type: "scene"; id: string; data: Record<string, unknown> }
   | { type: "visual"; id?: string; data?: import("@/components/blog/visuals-kit").VisualData; caption: string }
+  /** Visual interativo de um case (components/blog/case-visuals). */
+  | { type: "case"; id: string; caption?: string }
   /** SVG editorial em public/images/articles/<artigo>/ (versão animada + -static.svg). */
   | ({ type: "figure" } & import("@/components/blog/article-figure").FigureBlock);
 
@@ -34,6 +29,8 @@ export type Post = {
   tags: string[];
   cover?: string;
   coverArt?: { icons: string[] };
+  /** A capa aparece só nos cards e no compartilhamento; no artigo, o primeiro bloco é a versão animada dela. */
+  coverInCards?: boolean;
   updateNote?: string;
   /** Data da última revisão (AAAA-MM-DD), usada em dateModified e no sitemap. */
   updated?: string;
@@ -302,3 +299,7 @@ export const allPosts = posts;
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
+
+/* O que um card do blog precisa; o texto do artigo não vai para o navegador. */
+export type PostCard = Pick<Post, "slug" | "title" | "description" | "date" | "category" | "cover" | "coverArt" | "readMinutes" | "mediumUrl">;
+export const toCard = ({ slug, title, description, date, category, cover, coverArt, readMinutes, mediumUrl }: Post): PostCard => ({ slug, title, description, date, category, cover, coverArt, readMinutes, mediumUrl });

@@ -10,7 +10,6 @@ import { ASSET, WN, WnBrowser, WnEyebrow, WnHeading, WnPhone } from "./wn-primit
 export function WnHero() {
   const { t } = useLocale();
   const c = t.whatsappNext.hero;
-  const reduce = useReducedMotion();
 
   return (
     <section className="relative overflow-hidden bg-[#020403] pb-24 pt-32 md:pb-32 md:pt-40" aria-label={c.ariaLabel}>
@@ -34,24 +33,9 @@ export function WnHero() {
       <div className="container relative">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
           <WnEyebrow>{c.eyebrow}</WnEyebrow>
-          <motion.h1
-            initial={reduce ? false : { opacity: 0, y: 24, filter: "blur(12px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="sr-only"
-          >
-            {c.title}
-          </motion.h1>
+          <h1 className="sr-only">{c.title}</h1>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <motion.img
-            src={`${ASSET}/logo-whatsapp-next.svg`}
-            alt=""
-            aria-hidden="true"
-            initial={reduce ? false : { opacity: 0, y: 24, filter: "blur(12px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="w-[min(560px,86vw)]"
-          />
+          <img src={`${ASSET}/logo-whatsapp-next.svg`} alt="" aria-hidden="true" fetchPriority="high" className="title-in w-[min(560px,86vw)]" />
           <p className="max-w-xl font-sans text-lg leading-relaxed text-[#c8d6cc] md:text-xl">{c.subtitle}</p>
           <div className="flex flex-wrap justify-center gap-3">
             {c.links.map((l, i) => (
@@ -72,7 +56,7 @@ export function WnHero() {
         </div>
 
         {/* Ficha rápida */}
-        <Reveal delay={0.2} className="mx-auto mt-14 max-w-5xl">
+        <Reveal immediate delay={0.2} className="mx-auto mt-14 max-w-5xl">
           <dl className="grid grid-cols-1 overflow-hidden rounded-2xl border border-white/10 md:grid-cols-[1fr_1fr_2fr_auto]">
             {c.meta.map((m) => (
               <div key={m.label} className="border-b border-white/10 p-5 md:border-b-0 md:border-r">
@@ -88,7 +72,7 @@ export function WnHero() {
         </Reveal>
 
         {/* Mockups */}
-        <Reveal delay={0.3} className="relative mx-auto mt-16 max-w-5xl">
+        <Reveal immediate delay={0.3} className="relative mx-auto mt-16 max-w-5xl">
           <WnBrowser src={`${ASSET}/blog-desktop.webp`} alt={c.blogAlt} url="whatsapp-next-seven.vercel.app" />
           <WnPhone
             src={`${ASSET}/lp-mobile.webp`}
@@ -133,6 +117,27 @@ export function WnContext() {
               <p className="mt-3 font-sans text-base leading-relaxed text-[#c8d6cc]">{c.opportunityBody}</p>
             </Reveal>
           </div>
+        </div>
+
+        {/* Origem: criativos, live e só então o blog */}
+        <div className="mx-auto mt-20 max-w-5xl">
+          <Reveal className="flex flex-col gap-4">
+            <WnEyebrow dark={false}>{c.origin.eyebrow}</WnEyebrow>
+            <h3 className="font-display text-2xl font-semibold leading-tight tracking-tight text-[#0A0A0A] md:text-4xl">{c.origin.title}</h3>
+          </Reveal>
+          <ol className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6">
+            {c.origin.steps.map((s, i) => (
+              <li key={s.title}>
+                <Reveal delay={i * 0.1} className="border-t-2 border-[#020403] pt-5">
+                  <p className="font-display text-lg font-semibold text-[#0A0A0A]">
+                    <span className="mr-2 text-[#0A0A0A]/60">{i + 1}</span>
+                    {s.title}
+                  </p>
+                  <p className="mt-2 font-sans text-base leading-relaxed text-[#0A0A0A]/70">{s.body}</p>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
         </div>
 
         <Reveal delay={0.2} className="mx-auto mt-16 max-w-3xl text-center">

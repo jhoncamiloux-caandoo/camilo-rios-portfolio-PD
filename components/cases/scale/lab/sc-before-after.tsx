@@ -24,32 +24,36 @@ const INPUT = [
 ];
 const SYS = { accent: "#622FFD", r: 12, card: "#17171d", border: "rgba(255,255,255,0.1)" };
 
-export function ScBeforeAfter() {
+export function ScBeforeAfter({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.before;
   const reduce = useReducedMotion();
   const ref = useRef<HTMLElement>(null);
   const [after, setAfter] = useState(false);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.3", "end 0.9"] });
+  const touched = useRef(false);
+  const { scrollYProgress } = useScroll({ target: ref, offset: embedded ? ["start 0.75", "end 0.75"] : ["start 0.3", "end 0.9"] });
   useMotionValueEvent(scrollYProgress, "change", (v) => {
-    if (!reduce) setAfter(v > 0.45);
+    if (!reduce && !touched.current) setAfter(v > 0.45);
   });
   const tr = { duration: reduce ? 0 : 0.7, ease: [0.22, 1, 0.36, 1] as const };
 
   return (
-    <section ref={ref} aria-label={c.ariaLabel} className="bg-[#0A0A0A] py-24 text-white md:py-32">
-      <div className="container grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-gutter">
+    <section ref={ref} aria-label={c.ariaLabel} className={embedded ? "text-white" : "bg-[#0A0A0A] py-24 text-white md:py-32"}>
+      <div className={embedded ? "flex flex-col gap-6" : "container grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-gutter"}>
         <div className="flex flex-col gap-5 lg:col-span-4">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
-          <h2 className="font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{after ? c.afterLabel : c.title}</h2>
-          <p className="font-sans text-base leading-relaxed text-white/70">{c.description}</p>
+          {!embedded && <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>}
+          {!embedded && <h2 className="font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{after ? c.afterLabel : c.title}</h2>}
+          {!embedded && <p className="font-sans text-base leading-relaxed text-white/70">{c.description}</p>}
           <div role="group" aria-label={`${c.beforeLabel} / ${c.afterLabel}`} className="mt-2 inline-flex w-fit rounded-full border border-white/15 p-1">
             {[false, true].map((v) => (
               <button
                 key={String(v)}
                 type="button"
                 aria-pressed={after === v}
-                onClick={() => setAfter(v)}
+                onClick={() => {
+                  touched.current = embedded;
+                  setAfter(v);
+                }}
                 className={`rounded-full px-5 py-2 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A48BFF] ${after === v ? "bg-white text-[#0A0A0A]" : "text-white/70 hover:text-white"}`}
               >
                 {v ? c.afterLabel : c.beforeLabel}

@@ -8,7 +8,7 @@ import { useLocale } from "@/lib/i18n/locale-context";
 // Onde a IA entra no processo e onde a decisão continua sendo minha.
 const LEAD: ("ai" | "me")[] = ["ai", "ai", "ai", "ai", "me", "me", "ai", "ai", "me", "me"];
 const TOOLS: Record<number, string> = { 7: "Claude · Codex" };
-const PROOF_HREF = ["/cases/servientrega", "/cases/intelligence", "/cases/scale"];
+const PROOF_HREF = ["/cases/servientrega", "/cases/binamik", "/cases/clint-site"];
 
 export function AiProcess() {
   const { t } = useLocale();

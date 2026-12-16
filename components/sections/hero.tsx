@@ -39,7 +39,7 @@ export function Hero() {
             <div className="flex flex-col gap-5 md:col-span-6 md:gap-8 lg:col-span-5">
 
               <FadeIn immediate>
-                <p className="font-display text-xs uppercase tracking-[0.2em] text-[#3a3a3d] md:text-sm">
+                <p className="font-display text-[11px] uppercase tracking-[0.1em] sm:text-xs sm:tracking-[0.2em] text-[#3a3a3d] md:text-sm">
                   {t.home.hero.eyebrow}
                 </p>
               </FadeIn>

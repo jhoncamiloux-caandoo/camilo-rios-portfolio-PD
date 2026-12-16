@@ -41,7 +41,7 @@ const IMG: Record<string, [number, number]> = {
 function Shot({ name, alt, caption, className = "", priority = false }: { name: string; alt: string; caption?: string; className?: string; priority?: boolean }) {
   const [w, h] = IMG[name];
   return (
-    <Reveal className={className}>
+    <Reveal className={className} immediate={priority}>
       <figure>
         <div className="group overflow-hidden rounded-2xl border bg-white/[0.03] shadow-[0_40px_90px_-50px_rgba(63,214,200,0.45)]" style={{ borderColor: BK.line }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -62,7 +62,8 @@ function Shot({ name, alt, caption, className = "", priority = false }: { name: 
   );
 }
 
-function Eyebrow({ children, color = BK.teal }: { children: React.ReactNode; color?: string }) {
+function Eyebrow({ children, color = BK.teal, immediate = false }: { children: React.ReactNode; color?: string; immediate?: boolean }) {
+  if (immediate) return <p className="fade-in-up font-sans text-xs font-semibold uppercase tracking-[0.22em]" style={{ color }}>{children}</p>;
   return (
     <motion.p
       className="font-sans text-xs font-semibold uppercase tracking-[0.22em]"
@@ -122,10 +123,10 @@ function Section({ id, label, children, tint = false }: { id?: string; label: st
   );
 }
 
-function Stat({ value, prefix, suffix, label, context, big = false }: { value: number; prefix: string; suffix: string; label: string; context: string; big?: boolean }) {
+function Stat({ value, prefix, suffix, label, context, big = false, still = false }: { value: number; prefix: string; suffix: string; label: string; context: string; big?: boolean; still?: boolean }) {
   return (
     <div className="flex flex-col gap-1">
-      <BigNumber value={value} prefix={prefix} suffix={suffix} className={`font-display font-semibold tracking-tight ${big ? "text-6xl md:text-7xl" : "text-4xl md:text-5xl"}`} />
+      <BigNumber still={still} value={value} prefix={prefix} suffix={suffix} className={`font-display font-semibold tracking-tight ${big ? "text-6xl md:text-7xl" : "text-4xl md:text-5xl"}`} />
       <span className="text-sm font-medium leading-snug md:text-[15px]" style={{ color: BK.text }}>{label}</span>
       <span className="text-xs leading-snug" style={{ color: BK.muted }}>{context}</span>
     </div>
@@ -148,14 +149,14 @@ export function BkHero() {
       <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-1/2 h-[520px] w-[520px] rounded-full opacity-30 blur-3xl" style={{ background: `radial-gradient(circle, ${BK.purple}55, transparent 65%)` }} />
       <div className="container relative grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
         <div className="flex flex-col gap-6">
-          <Eyebrow>{c.eyebrow}</Eyebrow>
+          <Eyebrow immediate>{c.eyebrow}</Eyebrow>
           <BlurTitle as="h1" text={c.title} className="font-display text-[40px] font-semibold leading-[1.02] tracking-tight md:text-[64px]" />
-          <Reveal delay={0.15}>
+          <Reveal immediate delay={0.15}>
             <p className="max-w-xl text-lg leading-relaxed" style={{ color: BK.muted }}>{c.subtitle}</p>
           </Reveal>
-          <Reveal delay={0.25}>
+          <Reveal immediate delay={0.25}>
             <div className="mt-2 grid grid-cols-1 gap-6 border-t pt-6 sm:grid-cols-3" style={{ borderColor: BK.line }}>
-              {c.stats.map((s) => <Stat key={s.label} {...s} />)}
+              {c.stats.map((s) => <Stat key={s.label} {...s} still />)}
             </div>
           </Reveal>
         </div>
@@ -164,7 +165,7 @@ export function BkHero() {
         </motion.div>
       </div>
       <div className="container relative mt-14">
-        <Reveal>
+        <Reveal immediate>
           <dl className="grid gap-6 rounded-2xl border p-6 md:grid-cols-3 md:p-8" style={{ borderColor: BK.line, background: "rgba(255,255,255,0.02)" }}>
             {c.meta.map((m) => (
               <div key={m.label} className="flex flex-col gap-1.5">

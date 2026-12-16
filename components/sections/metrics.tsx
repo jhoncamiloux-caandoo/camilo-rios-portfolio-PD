@@ -19,8 +19,7 @@ const metricsBase: Omit<Metric, "label">[] = [
   // Cada número leva ao case que explica de onde ele veio
   { value: 10, prefix: "+", suffix: " anos" },
   { value: 30, prefix: "−", suffix: "%", href: "/cases/binamik" },
-  { value: 37, suffix: "%", href: "/cases/acquire" },
-  { value: 79, suffix: "%", href: "/cases/acquire" },
+  { value: 100, prefix: "+", suffix: "", href: "/cases/clint-site" },
 ];
 
 function Counter({ metric }: { metric: Metric }) {
@@ -82,7 +81,7 @@ export function Metrics() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-2 gap-x-6 gap-y-12 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-3">
           {metrics.map((metric, i) => (
             <motion.div
               key={metric.label}

@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
           {p.coverArt ? (
             <div className="mt-10"><CoverArt icons={p.coverArt.icons} label={CATEGORIES[p.category]} size="hero" /></div>
-          ) : p.cover ? (
+          ) : p.cover && !p.coverInCards ? (
             <ArticleCover src={p.cover} alt={p.title} />
           ) : null}
 

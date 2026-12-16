@@ -12,6 +12,7 @@ import { Metrics } from "@/components/sections/metrics";
 import { Process } from "@/components/sections/process";
 import { Stack } from "@/components/sections/stack";
 import { Testimonials } from "@/components/sections/testimonials";
+import { homePosts, totalPosts } from "@/lib/blog/home-posts";
 
 export default function Home() {
   return (
@@ -26,7 +27,7 @@ export default function Home() {
       <Journey />
       <Stack />
       <Testimonials />
-      <Blog />
+      <Blog latest={homePosts} total={totalPosts} />
       <AiProcess />
       <Contact />
       <Footer />
