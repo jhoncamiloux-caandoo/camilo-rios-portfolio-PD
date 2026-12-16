@@ -64,29 +64,31 @@ function TimeComparisonBars({
   );
 }
 
-export function Ch10Results() {
+export function Ch10Results({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scale.ch10;
 
   return (
-    <section className="relative bg-[#0A0A0A] py-28 md:py-40" aria-label={c.ariaLabel}>
+    <section className={embedded ? "relative" : "relative bg-[#0A0A0A] py-28 md:py-40"} aria-label={c.ariaLabel}>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(50%_50%_at_50%_0%,rgba(98,47,253,0.12),transparent_70%)]"
       />
-      <div className="container relative">
-        <div className="mx-auto flex max-w-2xl flex-col items-center gap-6 text-center">
-          <Eyebrow light>{c.eyebrow}</Eyebrow>
-          <BlurTitle
-            text={c.title}
-            className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-white md:text-5xl"
-          />
-          <Reveal delay={0.2}>
-            <p className="max-w-xl font-sans text-base leading-relaxed text-white/60 md:text-lg">
-              {c.description}
-            </p>
-          </Reveal>
-        </div>
+      <div className={embedded ? "relative [&>*:first-child]:mt-0" : "container relative"}>
+        {!embedded && (
+          <div className="mx-auto flex max-w-2xl flex-col items-center gap-6 text-center">
+            <Eyebrow light>{c.eyebrow}</Eyebrow>
+            <BlurTitle
+              text={c.title}
+              className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-white md:text-5xl"
+            />
+            <Reveal delay={0.2}>
+              <p className="max-w-xl font-sans text-base leading-relaxed text-white/60 md:text-lg">
+                {c.description}
+              </p>
+            </Reveal>
+          </div>
+        )}
 
         <div className="mx-auto mt-16 grid max-w-3xl grid-cols-1 gap-6 md:mt-20 md:grid-cols-2">
           {/* Velocidade — dado real, com fonte */}

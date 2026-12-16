@@ -234,18 +234,81 @@ function Row({ agents, activeLabel, duplicate = false }: { agents: Agent[]; acti
   );
 }
 
-export function Ch06Results() {
-  const reduce = useReducedMotion();
-  const { t } = useLocale();
-  const c = t.intelligence.ch06;
-
-  const agents: Agent[] = c.agents.map((a, i) => ({
+function useAgents(): Agent[] {
+  const c = useLocale().t.intelligence.ch06;
+  return c.agents.map((a, i) => ({
     nome: a.nome,
     faz: a.faz,
     icon: AGENT_ICONS[i % AGENT_ICONS.length],
     avatar: ORB_AVATARS[i % ORB_AVATARS.length],
   }));
-  const roleWords = agents.map((a) => a.nome);
+}
+
+/* Recriação da tela de criação de agentes. */
+export function AgentBuilderCard() {
+  const c = useLocale().t.intelligence.ch06;
+  const roleWords = useAgents().map((a) => a.nome);
+  return (
+    <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.02] p-8 md:p-12">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(98,47,253,0.16),transparent_70%)]"
+      />
+      <div className="relative grid grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-8">
+        <div className="flex flex-col items-center gap-5 text-center md:items-start md:text-left">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-primary-light">
+            {c.agentsEyebrow}
+          </span>
+          <h3 className="font-display text-2xl font-medium leading-tight text-white md:text-3xl">
+            <RotatingRole words={roleWords} /> {c.rotatingRoleSuffix}
+          </h3>
+          <p className="max-w-md font-sans text-sm leading-relaxed text-white/60">
+            {c.cardDescription}
+          </p>
+          <div className="mt-2 w-full max-w-md">
+            <ClintBarraPrompt frases={c.promptPhrases} />
+          </div>
+        </div>
+        <AgentOrbs />
+      </div>
+    </div>
+  );
+}
+
+/* Esteira com os dez papéis. */
+export function AgentMarquee() {
+  const reduce = useReducedMotion();
+  const c = useLocale().t.intelligence.ch06;
+  const agents = useAgents();
+  return (
+    <>
+      {reduce ? (
+        <ul className="flex flex-wrap justify-center gap-4">
+          {agents.map((a) => (
+            <AgentCard key={a.nome} agent={a} activeLabel={c.agentActiveLabel} />
+          ))}
+        </ul>
+      ) : (
+        <div className="relative w-full overflow-hidden [-webkit-mask-image:linear-gradient(to_right,transparent,#000_4%,#000_96%,transparent)] [mask-image:linear-gradient(to_right,transparent,#000_4%,#000_96%,transparent)]">
+          <motion.div
+            className="flex w-max"
+            animate={{ x: ["0%", "-33.3333%"] }}
+            transition={{ ease: "linear", duration: 42, repeat: Infinity }}
+          >
+            <Row agents={agents} activeLabel={c.agentActiveLabel} />
+            <Row agents={agents} activeLabel={c.agentActiveLabel} duplicate />
+            <Row agents={agents} activeLabel={c.agentActiveLabel} duplicate />
+          </motion.div>
+        </div>
+      )}
+    </>
+  );
+}
+
+export function Ch06Results() {
+  const { t } = useLocale();
+  const c = t.intelligence.ch06;
+
 
   return (
     <section className="relative bg-[#0A0A0A] py-28 md:py-40" aria-label={c.ariaLabel}>
@@ -269,29 +332,7 @@ export function Ch06Results() {
 
         {/* Recriação da interface real de criação de agentes */}
         <Reveal delay={0.25} className="mx-auto mt-14 max-w-5xl md:mt-16">
-          <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.02] p-8 md:p-12">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(98,47,253,0.16),transparent_70%)]"
-            />
-            <div className="relative grid grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-8">
-              <div className="flex flex-col items-center gap-5 text-center md:items-start md:text-left">
-                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-primary-light">
-                  {c.agentsEyebrow}
-                </span>
-                <h3 className="font-display text-2xl font-medium leading-tight text-white md:text-3xl">
-                  <RotatingRole words={roleWords} /> {c.rotatingRoleSuffix}
-                </h3>
-                <p className="max-w-md font-sans text-sm leading-relaxed text-white/60">
-                  {c.cardDescription}
-                </p>
-                <div className="mt-2 w-full max-w-md">
-                  <ClintBarraPrompt frases={c.promptPhrases} />
-                </div>
-              </div>
-              <AgentOrbs />
-            </div>
-          </div>
+          <AgentBuilderCard />
         </Reveal>
         <p className="mx-auto mt-4 max-w-md text-center font-sans text-[11px] text-white/60">
           {c.recreationCaption}
@@ -314,25 +355,7 @@ export function Ch06Results() {
 
         {/* Esteira de agentes */}
         <div className="mx-auto mt-16 max-w-5xl md:mt-20">
-          {reduce ? (
-            <ul className="flex flex-wrap justify-center gap-4">
-              {agents.map((a) => (
-                <AgentCard key={a.nome} agent={a} activeLabel={c.agentActiveLabel} />
-              ))}
-            </ul>
-          ) : (
-            <div className="relative w-full overflow-hidden [-webkit-mask-image:linear-gradient(to_right,transparent,#000_4%,#000_96%,transparent)] [mask-image:linear-gradient(to_right,transparent,#000_4%,#000_96%,transparent)]">
-              <motion.div
-                className="flex w-max"
-                animate={{ x: ["0%", "-33.3333%"] }}
-                transition={{ ease: "linear", duration: 42, repeat: Infinity }}
-              >
-                <Row agents={agents} activeLabel={c.agentActiveLabel} />
-                <Row agents={agents} activeLabel={c.agentActiveLabel} duplicate />
-                <Row agents={agents} activeLabel={c.agentActiveLabel} duplicate />
-              </motion.div>
-            </div>
-          )}
+          <AgentMarquee />
         </div>
 
         <div className="mx-auto mt-24 max-w-3xl text-center md:mt-32">

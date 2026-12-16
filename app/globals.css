@@ -148,6 +148,14 @@ body {
   .fade-in-up { animation: none; }
 }
 
+/* Título de abertura dos cases: já aparece legível no HTML e termina de entrar em CSS, sem esperar o JS. */
+.title-in { display: inline-block; animation: title-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes title-in {
+  from { opacity: 0.3; transform: translateY(18px); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@media (prefers-reduced-motion: reduce) { .title-in { animation: none; } }
+
 /* Título cinético do blog: palavras sobem de uma máscara (só CSS). */
 .kt-mask { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; }
 .kt-word { display: inline-block; animation: kt-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }

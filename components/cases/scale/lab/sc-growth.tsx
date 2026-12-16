@@ -11,7 +11,7 @@ type Key = "hero" | "cta" | "card" | "form" | "proof" | "badge";
 const KEYS: Key[] = ["hero", "cta", "card", "form", "proof", "badge"];
 const CARD_ICONS = [MessageCircle, Bot, CalendarCheck];
 
-export function ScGrowth() {
+export function ScGrowth({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.growth;
   const l = c.lp;
@@ -35,13 +35,15 @@ export function ScGrowth() {
   const used = KEYS.filter((k) => !(k === "proof" && cfg.proof === 1)).map((k) => c.blocks[k].label);
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-white py-24 text-[#0A0A0A] md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
-        </div>
+    <section aria-label={c.ariaLabel} className={embedded ? "text-[#0A0A0A]" : "bg-white py-24 text-[#0A0A0A] md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
           <div className="flex flex-col gap-4 rounded-2xl border border-black/[0.08] bg-[#F8F8F8] p-5 lg:col-span-4">

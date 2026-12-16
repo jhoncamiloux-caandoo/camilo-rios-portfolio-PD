@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CaseHeader } from "@/components/case-lp/case-header";
 import { CaseFooter } from "@/components/case-lp/case-footer";
 import { BlogList } from "@/components/blog/blog-list";
-import { posts } from "@/lib/blog/posts";
+import { posts, toCard } from "@/lib/blog/posts";
 import { canonicalUrl } from "@/lib/blog/canonical";
 import { L } from "@/components/blog/i18n";
 
@@ -53,7 +53,7 @@ export default function BlogPage() {
           <L pt="O que aprendo construindo produtos, em textos curtos e visuais que mostram a ideia em vez de só descrever." en="What I learn building products, in short, visual pieces that show the idea instead of just describing it." es="Lo que aprendo construyendo productos, en textos cortos y visuales que muestran la idea en lugar de solo describirla." />
         </p>
         <div className="mt-12">
-          <BlogList posts={sorted} />
+          <BlogList posts={sorted.map(toCard)} />
         </div>
       </main>
       <CaseFooter />

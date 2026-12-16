@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import type { Block } from "@/lib/blog/posts";
 import { BlogVisual } from "@/components/blog/visuals";
 import { BlogScene } from "@/components/blog/motion";
+import { CaseVisual } from "@/components/blog/case-visuals";
 import { BlogVideo } from "@/components/blog/blog-video";
 import { ArticleFigure } from "@/components/blog/article-figure";
 import { RevealH2 } from "@/components/blog/reading-progress";
@@ -61,6 +62,7 @@ export function ArticleBlocks({ blocks, links }: { blocks: Block[]; links: Recor
             </ul>
           );
         if (b.type === "scene") return <BlogScene key={i} id={b.id} data={b.data} />;
+        if (b.type === "case") return <CaseVisual key={i} id={b.id} caption={b.caption} />;
         if (b.type === "visual") return <BlogVisual key={i} id={b.id} data={b.data} caption={b.caption} />;
         if (b.type === "figure") return <ArticleFigure key={i} src={b.src} alt={b.alt} caption={b.caption} width={b.width} height={b.height} />;
         if (b.type === "link") return <PostLinkCard key={i} slug={b.slug} text={b.text} info={links[b.slug]} />;

@@ -47,6 +47,29 @@ function ChainNode({ p, i, label, last }: { p: MotionValue<number>; i: number; l
   );
 }
 
+/* O desenho do sistema se montando; no artigo, o progresso vem da leitura. */
+export function TokenDiagram({ p }: { p: MotionValue<number> }) {
+  const { t } = useLocale();
+  const c = t.scaleLab.hero;
+  const tokenOp = useSeg(p, 0.2, 0.3);
+  return (
+    <svg viewBox="0 0 600 400" className="h-auto w-full" role="img" aria-label={`${c.atoms.join(", ")} → ${c.token} → ${c.chain.join(" → ")}`}>
+      {c.atoms.map((a, i) => (
+        <Atom key={a} p={p} i={i} label={a} />
+      ))}
+      <motion.g style={{ opacity: tokenOp }}>
+        <rect x={262} y={176} width={76} height={48} rx={12} fill="#622FFD" />
+        <text x={300} y={205} textAnchor="middle" fill="#fff" fontSize={13} fontWeight={600} fontFamily="ui-monospace, Menlo, monospace" letterSpacing="0.1em">
+          {c.token}
+        </text>
+      </motion.g>
+      {c.chain.map((n, i) => (
+        <ChainNode key={n} p={p} i={i} label={n} last={i === c.chain.length - 1} />
+      ))}
+    </svg>
+  );
+}
+
 export function ScHero() {
   const { t } = useLocale();
   const c = t.scaleLab.hero;
@@ -55,7 +78,6 @@ export function ScHero() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
   const still = useTransform(scrollYProgress, () => 1);
   const p = reduce ? still : scrollYProgress;
-  const tokenOp = useSeg(p, 0.2, 0.3);
   const msgOp = useSeg(p, 0.82, 0.92);
   const hintOp = useTransform(p, [0, 0.08], [1, 0]);
 
@@ -73,20 +95,7 @@ export function ScHero() {
           </div>
 
           <div className="lg:col-span-7">
-            <svg viewBox="0 0 600 400" className="h-auto w-full" role="img" aria-label={`${c.atoms.join(", ")} → ${c.token} → ${c.chain.join(" → ")}`}>
-              {c.atoms.map((a, i) => (
-                <Atom key={a} p={p} i={i} label={a} />
-              ))}
-              <motion.g style={{ opacity: tokenOp }}>
-                <rect x={262} y={176} width={76} height={48} rx={12} fill="#622FFD" />
-                <text x={300} y={205} textAnchor="middle" fill="#fff" fontSize={13} fontWeight={600} fontFamily="ui-monospace, Menlo, monospace" letterSpacing="0.1em">
-                  {c.token}
-                </text>
-              </motion.g>
-              {c.chain.map((n, i) => (
-                <ChainNode key={n} p={p} i={i} label={n} last={i === c.chain.length - 1} />
-              ))}
-            </svg>
+            <TokenDiagram p={p} />
             <motion.p style={{ opacity: msgOp }} className="mt-4 text-center font-display text-2xl font-semibold md:text-3xl">
               {c.message}
             </motion.p>

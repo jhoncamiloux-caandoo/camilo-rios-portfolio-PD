@@ -37,7 +37,7 @@ function Results({ ratio }: { ratio: number }) {
   );
 }
 
-export function ScA11y() {
+export function ScA11y({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.a11y;
   const [fg, setFg] = useState("accent.solid");
@@ -47,13 +47,15 @@ export function ScA11y() {
   const select = "w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 font-mono text-sm text-[#0A0A0A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#622FFD]";
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-white py-24 text-[#0A0A0A] md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
-        </div>
+    <section aria-label={c.ariaLabel} className={embedded ? "text-[#0A0A0A]" : "bg-white py-24 text-[#0A0A0A] md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         <p className="mt-12 font-mono text-[11px] uppercase tracking-[0.16em] text-[#0A0A0A]/60">{c.realLabel}</p>
         <ul className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-3">

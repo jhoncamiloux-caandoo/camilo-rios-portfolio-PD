@@ -43,6 +43,7 @@ type Case = CaseBase & {
   specialty: string;
   body: string;
   imageAlt?: string;
+  role?: string;
   stats: Stat[];
 };
 
@@ -104,7 +105,7 @@ const casesBase: CaseBase[] = [
     image: { src: "/cases/clint-site/page-home.webp", w: 1200, h: 750 },
     delivery: true,
     stats: [
-      { icon: Layers, value: "18" },
+      { icon: Layers, value: "+100" },
       { icon: Check, value: "14" },
       { icon: Repeat, value: "4" },
     ],
@@ -154,6 +155,7 @@ export function Cases() {
       specialty: dict.specialty,
       body: dict.body,
       imageAlt: dict.imageAlt,
+      role: dict.role,
       stats: base.stats.map((st, j) => ({ icon: st.icon, value: st.value, label: dict.stats[j] })),
     };
   });
@@ -212,7 +214,7 @@ export function Cases() {
                   <h3 className="mt-3 font-display text-[28px] font-semibold leading-[1.14] transition-colors duration-300 group-hover:text-link">{item.project}</h3>
                   <p className="mt-1 text-sm text-ink/65">
                     {item.company} · <span className="sr-only">{c.labels.role}: </span>
-                    {c.labels.roleValue}
+                    {item.role ?? c.labels.roleValue}
                   </p>
                   <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink/65">{c.labels.challenge}</p>
                   <p className="mt-1.5 text-sm leading-6 text-ink/80">{item.body}</p>

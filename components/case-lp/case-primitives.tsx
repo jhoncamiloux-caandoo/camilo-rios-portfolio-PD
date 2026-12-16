@@ -46,6 +46,19 @@ export function BlurTitle({
 
   const MotionTag = motion[Tag];
 
+  // h1 = abertura da página: a entrada é CSS para o título não esperar o JavaScript.
+  if (Tag === "h1") {
+    return (
+      <h1 className={className} aria-label={text}>
+        {words.map((word, i) => (
+          <span key={i} aria-hidden="true" className="title-in" style={{ marginRight: "0.24em", animationDelay: `${i * 35}ms` }}>
+            {word}
+          </span>
+        ))}
+      </h1>
+    );
+  }
+
   return (
     <MotionTag
       className={className}
@@ -82,18 +95,22 @@ export function BlurTitle({
   );
 }
 
-/* ── Reveal genérico: fade + translateY ao entrar na viewport ────── */
+/* ── Reveal genérico: fade + translateY ao entrar na viewport ──────
+   immediate: para o que já está na tela ao abrir; entra em CSS, sem esperar o JavaScript. */
 export function Reveal({
   children,
   delay = 0,
   y = 24,
   className = "",
+  immediate = false,
 }: {
   children: React.ReactNode;
   delay?: number;
   y?: number;
   className?: string;
+  immediate?: boolean;
 }) {
+  if (immediate) return <div className={`fade-in-up ${className}`} style={{ animationDelay: `${delay}s` }}>{children}</div>;
   return (
     <motion.div
       className={className}
@@ -159,6 +176,7 @@ export function BigNumber({
   decimals = 0,
   className = "",
   duration = 1600,
+  still = false,
 }: {
   value: number;
   prefix?: string;
@@ -166,6 +184,8 @@ export function BigNumber({
   decimals?: number;
   className?: string;
   duration?: number;
+  /** Abertura da página: mostra o valor final direto, sem zerar quando o JS carrega. */
+  still?: boolean;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
@@ -175,7 +195,7 @@ export function BigNumber({
   return (
     <span ref={ref} className={className} style={{ fontVariantNumeric: "tabular-nums" }}>
       {prefix}
-      {count.toLocaleString(LOCALE_HTML_LANG[locale], {
+      {(still ? value : count).toLocaleString(LOCALE_HTML_LANG[locale], {
         minimumFractionDigits: decimals,
         maximumFractionDigits: decimals,
       })}

@@ -22,7 +22,7 @@ function easingOf(e: Easing, d: number) {
   return { duration: d / 1000, ease: e === "ease" ? ("easeInOut" as const) : ([0.22, 1, 0.36, 1] as const) };
 }
 
-export function ScSystemInterface() {
+export function ScSystemInterface({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.wow;
   const u = c.ui;
@@ -46,13 +46,15 @@ export function ScSystemInterface() {
   const label = "font-mono text-[11px] uppercase tracking-[0.14em] text-white/60";
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-[#0A0A0A] py-24 text-white md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[56px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
-        </div>
+    <section aria-label={c.ariaLabel} className={embedded ? "text-white" : "bg-[#0A0A0A] py-24 text-white md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#A48BFF]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[56px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-white/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
           {/* Controles */}

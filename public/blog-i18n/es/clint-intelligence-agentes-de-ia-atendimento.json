@@ -14,6 +14,11 @@
   },
   "blocks": [
     {
+      "type": "case",
+      "id": "intelligence-crm",
+      "caption": "El agente acompaña las conversaciones y mueve los negocios en el embudo."
+    },
+    {
       "type": "p",
       "text": "Poner IA en un producto es fácil. Lo difícil es hacerlo sin que el producto quede más complicado que antes. Ese fue el problema que enfrenté en Clint, como uno de los dos product designers del proyecto: llevar agentes de IA a la atención sin quitarle a las personas el control sobre lo que le llega al cliente."
     },
@@ -36,6 +41,11 @@
     {
       "type": "p",
       "text": "La forma más común de poner IA en un producto sigue un camino corto. El usuario escribe un prompt, que es una instrucción en texto. La IA lo procesa. Sale un resultado. Entre la IA y el resultado queda un signo de interrogación: nadie sabe por qué llegó esa respuesta ni qué pasa si está equivocada."
+    },
+    {
+      "type": "case",
+      "id": "intelligence-problem",
+      "caption": "El camino común y la secuencia que diseñamos, con la persona validando antes de la acción."
     },
     {
       "type": "p",
@@ -63,17 +73,9 @@
       "text": "Mapeamos ocho estados, desde la intención del usuario hasta el feedback que mejora el siguiente ciclo. Cuando la interfaz no muestra en qué estado está la IA, el usuario queda adivinando. Y adivinar es carga cognitiva, el esfuerzo mental de entender qué está pasando. Los ocho estados quedaron así:"
     },
     {
-      "type": "ul",
-      "items": [
-        "Input: la persona describe lo que necesita en lenguaje natural, sin formulario y sin campos técnicos.",
-        "Contexto: el sistema reúne el historial de la conversación, los datos del CRM y la etapa del embudo antes de responder.",
-        "Procesamiento: el modelo interpreta la intención y decide qué acción, agente o flujo corresponde.",
-        "Resultado: lo que sale es una recomendación, nunca una acción irreversible tomada por su cuenta.",
-        "Confianza y explicación: la interfaz muestra por qué apareció esa recomendación, no solo qué hacer.",
-        "Validación humana: el vendedor aprueba, edita o rechaza antes de que algo llegue al cliente.",
-        "Acción: solo después de la validación se envía el mensaje, se agenda la reunión o avanza el negocio.",
-        "Feedback: el resultado de la acción vuelve al modelo y afina la siguiente recomendación."
-      ]
+      "type": "case",
+      "id": "intelligence-states",
+      "caption": "Toca un estado para ver qué aparece en pantalla. Ejemplo ilustrativo."
     },
     {
       "type": "p",
@@ -81,9 +83,19 @@
       "text": "Es el principio que se conoce como human in the loop: una persona sigue dentro del circuito de decisión. Ninguna automatización actúa sola en nombre del vendedor. La IA acelera la decisión, pero no reemplaza el criterio humano. En la práctica, eso se tradujo en tres caminos claros para cada sugerencia: aprobar, editar o rechazar. Editar es lo que marca la diferencia, porque la persona aprovecha lo que la IA acertó sin empezar de cero."
     },
     {
+      "type": "case",
+      "id": "intelligence-approve",
+      "caption": "Pruébalo: aprueba, edita o rechaza. Conversación ficticia."
+    },
+    {
       "type": "p",
       "lead": "3. Mostrar el porqué, no solo el qué.",
       "text": "Una recomendación sin explicación pide un acto de fe. Por eso la interfaz muestra por qué apareció la sugerencia. Cuando se puede revisar el razonamiento, la persona confía más rápido y también nota más rápido cuando la IA se equivocó."
+    },
+    {
+      "type": "case",
+      "id": "intelligence-why",
+      "caption": "Cada motivo apunta al mensaje que lo generó. Conversación ficticia."
     },
     {
       "type": "p",
@@ -91,14 +103,34 @@
       "text": "Pedir confirmación para todo también cansa. Por eso el nivel de autonomía de cada agente depende de la situación: las tareas de rutina avanzan directo, las decisiones de mayor riesgo siguen pasando por una persona. Seis criterios guiaron ese equilibrio: control, transparencia, confianza, feedback, error y reversibilidad, es decir, la posibilidad de deshacer."
     },
     {
+      "type": "case",
+      "id": "intelligence-autonomy",
+      "caption": "La rutina sigue directo. El riesgo mayor espera a una persona. Tareas de ejemplo."
+    },
+    {
       "type": "p",
       "lead": "5. Todo pasa en la misma pantalla.",
-      "text": "Piensa en una clínica. La paciente escribe por WhatsApp y el mensaje llega a la misma pantalla en la que trabaja la recepción, sin cambiar de pestaña y sin el celular en la mano. El contacto se convierte en una tarjeta en el CRM automáticamente. Aura, el copiloto de IA de Clint, lee la conversación y deja lista la siguiente tarea. La paciente elige el horario y la tarjeta pasa a Agendados. Los indicadores muestran la operación en lenguaje simple: quién agendó, quién vino, quién faltó. Cambiar de herramienta es donde se pierde la información, así que la idea fue eliminar esos cambios."
+      "text": "Cambiar de herramienta es donde se pierde la información, así que la idea fue eliminar esos cambios. Piensa en una clínica: la conversación, la tarjeta en el CRM, la próxima tarea, el turno y los indicadores viven juntos. Quien prepara la próxima tarea es Aura, el copiloto de IA de Clint. Haz scroll y acompaña a una paciente desde el primer hola hasta el indicador."
+    },
+    {
+      "type": "case",
+      "id": "intelligence-demo",
+      "caption": "Demostración del producto con datos ficticios."
     },
     {
       "type": "p",
       "lead": "6. Una arquitectura, diez roles.",
       "text": "El mismo sistema que acompaña la conversación de ventas cubre otros nueve frentes de la operación: atención, preventa, vendedor, consultor, cobranza, soporte, recepción, seguimiento, posventa y encuestas de satisfacción. Todos mantienen el mismo control humano en cada decisión, y cada agente se prueba y se configura antes de pasar a producción. Un único patrón de control significa que quien aprende a usar un agente ya entiende los demás."
+    },
+    {
+      "type": "case",
+      "id": "intelligence-agents",
+      "caption": "Recreación de la pantalla de creación de agentes y los diez roles."
+    },
+    {
+      "type": "case",
+      "id": "intelligence-real",
+      "caption": "Pantalla real: un agente en prueba antes de salir a producción."
     },
     {
       "type": "h2",
@@ -109,13 +141,9 @@
       "text": "Antes de los números, una aclaración importante. Son promedios comunicados por la propia plataforma Clint a sus clientes, no una medición mía. Y no son resultado de una sola persona: el comportamiento de cada agente fue diseñado por los diseñadores, programado por el equipo de ingeniería y configurado caso por caso con los datos que cada cliente traía en la implementación. Con ese origen claro, estos son los promedios:"
     },
     {
-      "type": "ul",
-      "items": [
-        "21x más probabilidad de calificar un lead. Calificar es confirmar si ese contacto tiene interés y perfil para comprar.",
-        "60% de las ventas después del quinto contacto.",
-        "+30% de reuniones agendadas en la propia conversación.",
-        "+10% de ingresos que ya se estaban perdiendo."
-      ]
+      "type": "case",
+      "id": "intelligence-metrics",
+      "caption": "Promedios comunicados por la propia plataforma Clint. Calificar es confirmar si el contacto tiene interés y perfil para comprar."
     },
     {
       "type": "p",

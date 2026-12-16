@@ -14,6 +14,7 @@ export const acquireArticle: Post = {
     "Landing Page",
     "WhatsApp"
   ],
+  "cover": "/blog/clint-acquire-landing-page-conversa-whatsapp.webp",
   "readMinutes": 6,
   "summary": [
     "No case Clint Acquire, desenhei uma landing page e um fluxo de conversa no WhatsApp para transformar tráfego pago em conversas qualificadas com o time comercial.",
@@ -36,6 +37,11 @@ export const acquireArticle: Post = {
       "text": "Neste artigo eu conto como fizemos isso, quais decisões tomei e por quê, e o que os números mostraram depois."
     },
     {
+      "type": "case",
+      "id": "acquire-path",
+      "caption": "O caminho que desenhei, do anúncio ao vendedor."
+    },
+    {
       "type": "h2",
       "text": "O contexto e o problema"
     },
@@ -45,7 +51,7 @@ export const acquireArticle: Post = {
     },
     {
       "type": "p",
-      "text": "Eu trabalhei como Product Designer, num time de dois product designers. O foco era produto, UX, CRO e growth. CRO é a otimização da taxa de conversão: fazer com que mais gente que chega à página realize a ação que importa."
+      "text": "Eu trabalhei como Senior Product Designer, num time de dois product designers. O foco era produto, UX, CRO e growth. CRO é a otimização da taxa de conversão: fazer com que mais gente que chega à página realize a ação que importa."
     },
     {
       "type": "p",
@@ -56,13 +62,9 @@ export const acquireArticle: Post = {
       "text": "A leitura inicial do funil mostrava quatro atritos, confirmados depois na pesquisa:"
     },
     {
-      "type": "ul",
-      "items": [
-        "Muita informação antes de qualquer benefício.",
-        "A proposta de valor não ficava clara nos primeiros segundos.",
-        "A hierarquia visual não ajudava a pessoa a decidir.",
-        "O botão de contato ficava longe dos trechos que geravam confiança."
-      ]
+      "type": "case",
+      "id": "acquire-friction",
+      "caption": "Onde a página travava a decisão. Desenho esquemático, não é a página original."
     },
     {
       "type": "p",
@@ -74,24 +76,40 @@ export const acquireArticle: Post = {
     },
     {
       "type": "p",
-      "text": "Antes de desenhar qualquer tela, eu e o outro designer levantamos o contexto do produto, do mercado e das pessoas. Entrevistamos o time comercial para ouvir as objeções reais de todos os dias. Olhamos concorrentes e categorias vizinhas para entender o que gera confiança. Usamos o Google Analytics para ver onde o funil das campanhas perdia gente, e o Microsoft Clarity para assistir a sessões gravadas e mapas de calor, que mostram onde as pessoas clicam e até onde rolam a página."
+      "text": "Antes de desenhar qualquer tela, eu e o outro designer juntamos cinco fontes: as objeções que o time comercial ouve todos os dias, o que gera confiança em concorrentes, onde o funil perdia gente, como as pessoas navegavam de verdade e as hipóteses que saíram disso. Tudo para responder quatro perguntas."
+    },
+    {
+      "type": "case",
+      "id": "acquire-discovery",
+      "caption": "Toque em cada fonte para ver o que ela trouxe."
     },
     {
       "type": "p",
-      "text": "Quatro perguntas guiaram essa fase:"
+      "text": "As respostas viraram três princípios. Daí em diante, cada insight virou uma hipótese clara, que dava para medir e revisar."
     },
     {
-      "type": "ul",
-      "items": [
-        "O que impede alguém de clicar?",
-        "O que gera confiança?",
-        "Quais informações realmente influenciam a decisão?",
-        "Em que momento convidar a pessoa para conversar?"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "As respostas viraram três princípios. Clareza: a pessoa precisa entender o valor rápido, antes de decidir. Hierarquia: o conteúdo segue a ordem em que as dúvidas aparecem na cabeça de quem decide, não a ordem técnica do produto. Conversão: o botão aparece como consequência da informação, não como interrupção. Cada insight virou uma hipótese clara, que dava para medir e revisar."
+      "type": "visual",
+      "data": {
+        "kind": "cards",
+        "items": [
+          {
+            "title": "Clareza",
+            "body": "A pessoa entende o valor rápido, antes de decidir.",
+            "icon": "eye"
+          },
+          {
+            "title": "Hierarquia",
+            "body": "O conteúdo segue a ordem das dúvidas, não a ordem técnica do produto.",
+            "icon": "layers"
+          },
+          {
+            "title": "Conversão",
+            "body": "O botão é consequência da informação, não interrupção.",
+            "icon": "target"
+          }
+        ]
+      },
+      "caption": "Os três princípios que guiaram a página."
     },
     {
       "type": "h2",
@@ -100,6 +118,11 @@ export const acquireArticle: Post = {
     {
       "type": "p",
       "text": "O trabalho não foi só o layout. Eu desenhei o comportamento do agente de IA que recebe o lead (a pessoa interessada que chega pela página), a estrutura, o texto e os componentes da landing page, editei os vídeos que aparecem nela e criei as animações que mostram o produto funcionando. Estas foram as decisões principais."
+    },
+    {
+      "type": "case",
+      "id": "acquire-video",
+      "caption": "Vídeo usado na landing page. Edição: Jhon Camilo Rios."
     },
     {
       "type": "p",
@@ -117,14 +140,29 @@ export const acquireArticle: Post = {
       "text": "Em vez de um texto sobre como o agente conversa, a página traz uma simulação de chat com a IA conversando de verdade, além dos vídeos e das animações. Ver o produto funcionando exige menos esforço do que ler sobre ele."
     },
     {
+      "type": "case",
+      "id": "acquire-annotated",
+      "caption": "A primeira dobra real da landing page, com as decisões marcadas em cima."
+    },
+    {
       "type": "p",
       "lead": "4. Prova específica antes do pedido.",
       "text": "Depoimentos com contexto de negócio, números reais e nomes reais. Antes do botão final, elementos de credibilidade como parceiros, resultados e presença de mercado. Prova genérica convence pouco. Quanto mais específica, mais ela reduz o risco que a pessoa sente ao decidir."
     },
     {
+      "type": "case",
+      "id": "acquire-sections",
+      "caption": "Toque em cada parte da página para ver a decisão e a hipótese por trás dela."
+    },
+    {
       "type": "p",
       "lead": "5. WhatsApp no lugar do formulário.",
       "text": "Esta foi a decisão que mais pesou no resultado. O formulário tradicional deu lugar a uma conversa imediata no WhatsApp, porque conversar parece dar menos trabalho do que preencher campos. Os botões de WhatsApp foram distribuídos ao longo da página, sempre logo depois de um trecho que responde uma objeção: depois da abertura, dos benefícios, da prova social e da autoridade."
+    },
+    {
+      "type": "case",
+      "id": "acquire-cta",
+      "caption": "Cada trecho responde uma dúvida. O botão aparece logo depois."
     },
     {
       "type": "quote",
@@ -136,9 +174,24 @@ export const acquireArticle: Post = {
       "text": "O clique abria uma nova etapa. No Typebot, uma ferramenta de fluxos de conversa, um agente de IA atendia o lead como um SDR, o pré-vendedor que faz as primeiras perguntas. Ele qualificava por perfil, faturamento e necessidade, oferecia a agenda do vendedor pelo Calendly e mandava a conversa para o vendedor certo dentro do CRM. Eu defini as perguntas, o tom e o momento de passar para o time humano. Para o lead, era uma conversa, não um cadastro."
     },
     {
+      "type": "case",
+      "id": "acquire-typebot",
+      "caption": "Cada resposta preenche um dado do lead. Conversa de exemplo, baseada no fluxo real."
+    },
+    {
+      "type": "case",
+      "id": "acquire-flow",
+      "caption": "O fluxo real no Typebot: cada bloco é uma pergunta ou um caminho até o vendedor certo."
+    },
+    {
       "type": "p",
       "lead": "7. Uma página que nunca ficou pronta.",
       "text": "Depois do lançamento, a página seguiu mudando com base no comportamento real. O ciclo era sempre o mesmo: observar, criar uma hipótese, implementar, medir e aprender. Os ajustes foram de texto, de posição dos elementos e de hierarquia visual, e nenhum partiu de opinião."
+    },
+    {
+      "type": "case",
+      "id": "acquire-loop",
+      "caption": "O ciclo que repetimos depois do lançamento. Gráfico e mapa de calor ilustrativos."
     },
     {
       "type": "h2",
@@ -149,14 +202,9 @@ export const acquireArticle: Post = {
       "text": "Os números abaixo foram medidos no Google Analytics e no Meta Ads, em um mês de uma campanha específica de IA no WhatsApp. Eles não são só do design: o gestor de tráfego acompanhava tudo toda semana, e todo mês os números eram revisados em reunião com tráfego pago, dados e os designers."
     },
     {
-      "type": "ul",
-      "items": [
-        "28.967 cliques nas campanhas de mídia paga.",
-        "10.722 conversas iniciadas pelo WhatsApp.",
-        "37% de conversão: mais de um terço de quem chegou à página clicou para conversar.",
-        "R$ 1,27 por conversa iniciada.",
-        "79% de toda a demanda da operação passou por esta experiência."
-      ]
+      "type": "case",
+      "id": "acquire-results",
+      "caption": "Um mês de uma campanha específica. Fonte: Google Analytics e Meta Ads."
     },
     {
       "type": "p",

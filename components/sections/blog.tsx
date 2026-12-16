@@ -3,23 +3,16 @@
 import { useRef, useState } from "react";
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { FadeIn } from "@/components/motion/fade-in";
-import { CATEGORIES, posts } from "@/lib/blog/posts";
+import { CATEGORIES } from "@/lib/blog/categories";
+import type { PostCard } from "@/lib/blog/posts";
 import { CoverArt } from "@/components/blog/visuals-kit";
 
-// Os 10 artigos mais recentes do blog próprio; "ver todos" leva a /blog.
-// Home mostra só artigos com capa ilustrada.
-// Destaques fixos primeiro; o restante segue por data.
-const FEATURED = ["12-metricas-de-ux", "acessibilidade-digital-melhora-a-experiencia-de-todos", "design-alem-do-design-produto-growth-negocio", "ia-acelera-mas-ate-que-ponto", "design-systems-como-criar-e-manter"];
-const withCover = posts.filter((p) => p.cover && !p.coverArt);
-const latest = [
-  ...FEATURED.map((s) => withCover.find((p) => p.slug === s)).filter((p): p is (typeof posts)[number] => !!p),
-  ...withCover.filter((p) => !FEATURED.includes(p.slug)).sort((a, b) => b.date.localeCompare(a.date)),
-].slice(0, 10);
 import { useLocale } from "@/lib/i18n/locale-context";
 
 const DRAG_THRESHOLD = 6;
 
-export function Blog() {
+/* Recebe só os cards: a seleção é feita no servidor (lib/blog/home-posts.ts). */
+export function Blog({ latest, total }: { latest: PostCard[]; total: number }) {
   const { t } = useLocale();
   const trackRef = useRef<HTMLDivElement>(null);
   const [atStart, setAtStart] = useState(true);
@@ -98,7 +91,7 @@ export function Blog() {
               {t.home.blog.title}
             </h2>
             <p className="max-w-md font-sans text-base leading-relaxed text-ink/65 md:text-lg">
-              {posts.length} {t.home.blog.descriptionSuffix}
+              {total} {t.home.blog.descriptionSuffix}
             </p>
           </div>
           <a

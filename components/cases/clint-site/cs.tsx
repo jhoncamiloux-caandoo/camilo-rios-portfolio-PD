@@ -74,6 +74,7 @@ function LoopVideo({ name, w, h, alt }: { name: string; w: number; h: number; al
   const ref = useRef<HTMLVideoElement>(null);
   const userPaused = useRef(false);
   const [playing, setPlaying] = useState(false);
+  // O vídeo só começa a baixar perto da tela e depois que a página terminou de abrir; até lá fica a capa.
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
@@ -82,8 +83,13 @@ function LoopVideo({ name, w, h, alt }: { name: string; w: number; h: number; al
       if (e.isIntersecting && !userPaused.current) v.play().catch(() => {});
       else if (!e.isIntersecting) v.pause();
     }, { threshold: 0.3 });
-    io.observe(v);
-    return () => io.disconnect();
+    const start = () => io.observe(v);
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => {
+      window.removeEventListener("load", start);
+      io.disconnect();
+    };
   }, []);
   const toggle = () => {
     const v = ref.current;
@@ -111,7 +117,7 @@ function LoopVideo({ name, w, h, alt }: { name: string; w: number; h: number; al
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="none"
         aria-label={alt}
       />
       <button
@@ -127,7 +133,8 @@ function LoopVideo({ name, w, h, alt }: { name: string; w: number; h: number; al
   );
 }
 
-function Eyebrow({ children, color = CS.lilac }: { children: React.ReactNode; color?: string }) {
+function Eyebrow({ children, color = CS.lilac, immediate = false }: { children: React.ReactNode; color?: string; immediate?: boolean }) {
+  if (immediate) return <p className="fade-in-up font-sans text-xs font-semibold uppercase tracking-[0.22em]" style={{ color }}>{children}</p>;
   return (
     <motion.p
       className="font-sans text-xs font-semibold uppercase tracking-[0.22em]"
@@ -198,16 +205,16 @@ export function CsHero() {
       <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-1/2 h-[520px] w-[520px] rounded-full opacity-30 blur-3xl" style={{ background: `radial-gradient(circle, ${CS.pink}55, transparent 65%)` }} />
       <div className="container relative grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
         <div className="flex flex-col gap-6">
-          <Eyebrow>{c.eyebrow}</Eyebrow>
+          <Eyebrow immediate>{c.eyebrow}</Eyebrow>
           <BlurTitle as="h1" text={c.title} className="font-display text-[40px] font-semibold leading-[1.02] tracking-tight md:text-[64px]" />
-          <Reveal delay={0.15}>
+          <Reveal immediate delay={0.15}>
             <p className="max-w-xl text-lg leading-relaxed" style={{ color: CS.muted }}>{c.subtitle}</p>
           </Reveal>
-          <Reveal delay={0.25}>
+          <Reveal immediate delay={0.25}>
             <div className="mt-2 grid grid-cols-1 gap-6 border-t pt-6 sm:grid-cols-3" style={{ borderColor: CS.line }}>
               {c.stats.map((s) => (
                 <div key={s.label} className="flex flex-col gap-1">
-                  <BigNumber value={s.value} prefix={s.prefix} suffix={s.suffix} className={`font-display text-5xl font-semibold tracking-tight md:text-6xl ${GRAD_TEXT}`} />
+                  <BigNumber still value={s.value} prefix={s.prefix} suffix={s.suffix} className={`font-display text-5xl font-semibold tracking-tight md:text-6xl ${GRAD_TEXT}`} />
                   <span className="text-sm font-medium leading-snug" style={{ color: CS.text }}>{s.label}</span>
                   <span className="text-xs leading-snug" style={{ color: CS.muted }}>{s.context}</span>
                 </div>
@@ -216,7 +223,7 @@ export function CsHero() {
           </Reveal>
         </div>
         <motion.div style={reduce ? undefined : { y }}>
-          <Reveal>
+          <Reveal immediate>
             <BrowserFrame>
               <LoopVideo name="hero" w={1280} h={800} alt={c.videoAlt} />
             </BrowserFrame>
@@ -224,7 +231,7 @@ export function CsHero() {
         </motion.div>
       </div>
       <div className="container relative mt-14">
-        <Reveal>
+        <Reveal immediate>
           <dl className="grid gap-6 rounded-2xl border p-6 sm:grid-cols-2 md:p-8 lg:grid-cols-4" style={{ borderColor: CS.line, background: "rgba(255,255,255,0.02)" }}>
             {c.meta.map((m) => (
               <div key={m.label} className="flex flex-col gap-1.5">
@@ -761,6 +768,12 @@ export function CsDecisions() {
                   {d.discarded}
                 </motion.p>
               </div>
+              {d.after && (
+                <div className="border-t pt-4" style={{ borderColor: CS.line }}>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em]" style={{ color: CS.lilac }}>{c.afterLabel}</p>
+                  <p className="mt-1 text-[15px] leading-relaxed" style={{ color: CS.text }}>{d.after}</p>
+                </div>
+              )}
             </article>
           </Reveal>
         ))}

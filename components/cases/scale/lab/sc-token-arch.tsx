@@ -30,7 +30,7 @@ function chainOf(id: string): string[] {
   return [...down, ...up];
 }
 
-export function ScTokenArch() {
+export function ScTokenArch({ embedded = false }: { embedded?: boolean } = {}) {
   const { t } = useLocale();
   const c = t.scaleLab.arch;
   const [active, setActive] = useState("button.primary.bg");
@@ -40,13 +40,15 @@ export function ScTokenArch() {
   const hit = (id: string) => comp === id;
 
   return (
-    <section aria-label={c.ariaLabel} className="bg-white py-24 text-[#0A0A0A] md:py-32">
-      <div className="container">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
-          <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
-          <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
-        </div>
+    <section aria-label={c.ariaLabel} className={embedded ? "text-[#0A0A0A]" : "bg-white py-24 text-[#0A0A0A] md:py-32"}>
+      <div className={embedded ? "[&>*:first-child]:mt-0" : "container"}>
+        {!embedded && (
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#622FFD]">{c.eyebrow}</p>
+            <h2 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] tracking-tight md:text-[52px]">{c.title}</h2>
+            <p className="mt-4 font-sans text-base leading-relaxed text-[#0A0A0A]/70 md:text-lg">{c.description}</p>
+          </div>
+        )}
 
         <div className="mt-12 grid grid-cols-1 gap-4 lg:grid-cols-4">
           {cols.map((col, ci) => (
@@ -64,12 +66,12 @@ export function ScTokenArch() {
                         type="button"
                         onClick={() => setActive(tk.id)}
                         aria-pressed={on}
-                        className={`flex w-full items-center gap-2.5 rounded-lg border px-3 py-2 text-left font-mono text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#622FFD] ${
+                        className={`flex w-full items-center gap-2 rounded-lg border px-2.5 py-2 text-left font-mono text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#622FFD] ${
                           on ? "border-[#622FFD] bg-white shadow-[0_0_0_3px_rgba(98,47,253,0.12)]" : "border-transparent hover:border-black/10 hover:bg-white"
                         }`}
                       >
                         <span className="h-4 w-4 shrink-0 rounded border border-black/10" style={{ background: tk.value }} aria-hidden="true" />
-                        <span className={`flex-1 ${on ? "font-semibold text-[#0A0A0A]" : "text-[#0A0A0A]/75"}`}>{tk.id}</span>
+                        <span className={`min-w-0 flex-1 truncate ${on ? "font-semibold text-[#0A0A0A]" : "text-[#0A0A0A]/75"}`}>{tk.id}</span>
                         <span className="text-[10px] text-[#0A0A0A]/50">{tk.value}</span>
                       </button>
                     </li>
